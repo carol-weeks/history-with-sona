@@ -1,12 +1,13 @@
 // Checks every course: node tests/test_content.js
 const fs = require("fs"), path = require("path"), root = path.join(__dirname, "..");
-const N = (0, eval)(fs.readFileSync(root + "/www/history.js", "utf8") + "\n;({ COURSES, LEVELS, levelCourses, examSize, loadContent, allLessons, lessonQuiz, finalExam, practice, makeRng, mergeProgress, newProgress, record, nextStep, courseStats, newBadges, studyCourse, bookPage, lessonPage, spoken, sentences, year, decade, HELP_TEXT })");
+const N = (0, eval)(fs.readFileSync(root + "/www/history.js", "utf8") + "\n;({ COURSES, LEVELS, levelCourses, sharedCourses, examSize, loadContent, allLessons, lessonQuiz, finalExam, practice, makeRng, mergeProgress, newProgress, record, nextStep, courseStats, newBadges, studyCourse, bookPage, lessonPage, spoken, sentences, year, decade, HELP_TEXT })");
 const files = fs.readdirSync(root + "/content").sort();
 N.loadContent(files.map(f => fs.readFileSync(root + "/content/" + f, "utf8")));
 let bad = 0; const check = (c, m) => { if (!c) { bad++; console.log("FAIL " + m); } };
 const eq = (a, b) => check(a === b, JSON.stringify(a) + " should be " + JSON.stringify(b));
-check(N.COURSES.length === 123, "123 courses, found " + N.COURSES.length); check(N.LEVELS.length === 13, "13 levels");
+check(N.COURSES.length === 126, "126 courses, found " + N.COURSES.length); check(N.LEVELS.length === 13, "13 levels");
 N.LEVELS.forEach((x, i) => check(N.levelCourses(i + 1).length >= 6 && [/Native/, /American/, /Middle Ages|Medieval/, /Renaissance/, /Scottish|Scotland/, /Irish|Ireland/].every(r => N.levelCourses(i + 1).some(c => r.test(c.title))), x + " has all six subjects"));
+eq(N.sharedCourses().map(c => c.id).join(), "braille,keller,raycharles");
 check(new Set(N.COURSES.map(c => c.id)).size === N.COURSES.length, "course ids differ");
 for (const c of N.COURSES) {
   const g = c.level, [min, heads, plus, words3, dates, picks] = g <= 2 ? [60, 2, 3, 3, 1, 3] : g === 3 ? [90, 2, 3, 4, 1, 3] : g <= 5 ? [130, 3, 3, 4, 1, 4] : g === 13 ? [200, 3, 4, 4, 2, 4] : [170, 3, 4, 4, 2, 4];

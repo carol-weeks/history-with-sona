@@ -18,7 +18,7 @@ const SELFTEST = GLib.getenv("HISTORY_SELFTEST"), SILENT = !!GLib.getenv("HISTOR
 const enc = new TextEncoder(), dec = new TextDecoder();
 function readText(path) { const [, bytes] = GLib.file_get_contents(path); return dec.decode(bytes); }
 function inRoot(...parts) { return GLib.build_filenamev([ROOT, ...parts]); }
-const NS = (0, eval)(readText(inRoot("www", "history.js")) + "\n;({ APP_NAME, VERSION, PASS_QUIZ, PASS_EXAM, COURSES, LEVELS, levelName, levelCourses, levelStats, examSize, loadContent, allLessons, nextLesson, makeRng, lessonQuiz, finalExam, practice, newProgress, fixProgress, mergeProgress, quizPassed, examPassed, record, courseStats, courseSummary, nextStep, overall, badgeList, newBadges, bookPage, lessonPage, studyPage, studyCourse, spoken, sentences, H, P, HELP_TEXT })");
+const NS = (0, eval)(readText(inRoot("www", "history.js")) + "\n;({ APP_NAME, VERSION, PASS_QUIZ, PASS_EXAM, COURSES, LEVELS, levelName, levelCourses, sharedCourses, levelOf, levelStats, examSize, loadContent, allLessons, nextLesson, makeRng, lessonQuiz, finalExam, practice, newProgress, fixProgress, mergeProgress, quizPassed, examPassed, record, courseStats, courseSummary, nextStep, overall, badgeList, newBadges, bookPage, lessonPage, studyPage, studyCourse, spoken, sentences, H, P, HELP_TEXT })");
 {
   const names = [], dir = Gio.File.new_for_path(inRoot("content")).enumerate_children("standard::name", 0, null);
   for (let f; (f = dir.next_file(null));) if (/\.txt$/.test(f.get_name())) names.push(f.get_name());
@@ -323,10 +323,11 @@ class Win {
     this.page("level", "Choose your level", [this.label(text), ...items, back ? this.button("_Back", back) : null], items[(p.level || 1) - 1], back, "courses");
     this.say((greet ? greet + " " : "") + text);
   }
-  // The courses to list: those of the learner's level, or all of them under a heading for each level.
+  // The courses to list: those of the learner's level, or all of them under a heading for each level. The courses for every level come last.
   listed(make) {
-    const p = this.prog(), buttons = [], out = [];
-    (this.every || !p.level ? NS.LEVELS.map((x, i) => i + 1) : [p.level]).forEach(n => { if (this.every) out.push(this.label(NS.levelName(n), "big")); NS.levelCourses(n).forEach(c => { const b = make(c); buttons.push(b); out.push(b); }); });
+    const p = this.prog(), buttons = [], out = [], add = c => { const b = make(c); buttons.push(b); out.push(b); };
+    (this.every || !p.level ? NS.LEVELS.map((x, i) => i + 1) : [p.level]).forEach(n => { if (this.every) out.push(this.label(NS.levelName(n), "big")); NS.levelCourses(n).forEach(c => { add(c); }); });
+    out.push(this.label("For every level", "big")); NS.sharedCourses().forEach(add);
     return [out, buttons];
   }
   levelButtons(again) {
@@ -338,14 +339,14 @@ class Win {
 
   // ---- courses
   coursesPage(greet) {
-    const p = this.prog(), o = this.every || !p.level ? NS.overall(p) : NS.levelStats(p, p.level), last = NS.COURSES.find(c => c.id === p.last), items = [];
+    const p = this.prog(), o = this.every || !p.level ? NS.overall(p) : NS.levelStats(p, p.level), last = NS.COURSES.find(c => c.id === p.last), items = [], more = this.every || !p.level ? "" : " There are also " + NS.sharedCourses().length + " courses for every level, at the end of the list.";
     if (last && NS.nextStep(p, last)) items.push(this.button("_Go on with " + last.title, () => this.coursePage(last)));
     const [list, buttons] = this.listed(c => { const s = NS.courseStats(p, c); return this.button(c.number + ". " + c.title + (s.percent ? ", " + s.percent + " percent done" : ""), () => this.coursePage(c), c.about); }), focus = items[0] || buttons[0];
-    this.page("courses", "Courses", [this.label("Level: " + this.here() + ". You have finished " + o.finished + " of " + o.courses + " courses. Choose a course."), ...items, ...list, ...this.levelButtons(() => this.coursesPage())], focus, null, "courses");
-    this.say((greet ? greet + " " : "") + "There are " + o.courses + " courses in " + this.here() + ". You have finished " + o.finished + ". Choose a course.");
+    this.page("courses", "Courses", [this.label("Level: " + this.here() + ". You have finished " + o.finished + " of " + o.courses + " courses." + more + " Choose a course."), ...items, ...list, ...this.levelButtons(() => this.coursesPage())], focus, null, "courses");
+    this.say((greet ? greet + " " : "") + "There are " + o.courses + " courses in " + this.here() + ". You have finished " + o.finished + "." + more + " Choose a course.");
   }
   coursePage(c) {
-    const p = this.prog(), next = NS.nextStep(p, c), items = [this.label(NS.levelName(c.level) + ". " + c.about), this.label(NS.courseSummary(p, c) + ".")]; p.last = c.id; this.persist();
+    const p = this.prog(), next = NS.nextStep(p, c), items = [this.label(NS.levelOf(c) + ". " + c.about), this.label(NS.courseSummary(p, c) + ".")]; p.last = c.id; this.persist();
     const word = { book: "Read chapter ", lesson: "Take lesson ", quiz: "Take the quiz for lesson " };
     const nextText = !next ? "" : next.kind === "exam" ? "Take the final exam" : word[next.kind] + next.lesson.number + ": " + next.lesson.title;
     const go = next ? this.button("_Next: " + nextText, () => (next.kind === "exam" ? this.examIntro(c) : next.kind === "book" ? this.bookPage(next.lesson) : next.kind === "lesson" ? this.lessonPage(next.lesson) : this.startQuiz("quiz", next.lesson))) : null;
@@ -548,7 +549,7 @@ function selfTest(w) {
   const check = (c, m) => { if (!c) throw new Error("self test: " + m); };
   const finish = wrong => { while (w.pageId === "question" || w.pageId === "answer") { if (w.pageId === "question") { const q = w.quiz.qs[w.quiz.i]; w.answer(w.quiz.i < wrong ? q.choices.find(c => c !== q.answer) : q.answer); } else w.win.get_focus().clicked(); } };
   w.store.users.Tester = { salt: "", hash: "", settings: {}, progress: NS.newProgress() }; w.useLearner("Tester", true); check(w.pageId === "level", "a new learner chooses a level");
-  NS.LEVELS.forEach((x, i) => { w.levelPage(); w.prog().level = i + 1; for (const t of ["courses", "books", "study"]) { w.every = false; w.openTab(t); check(w.win.get_focus(), x + " " + t); } }); w.every = true; for (const t of ["courses", "books", "study"]) w.openTab(t); w.every = false; w.prog().level = 6;
+  NS.LEVELS.forEach((x, i) => { w.levelPage(); w.prog().level = i + 1; for (const t of ["courses", "books", "study"]) { w.every = false; w.openTab(t); check(w.win.get_focus(), x + " " + t); const [, b] = w.listed(c => c.id); check(["braille", "keller", "raycharles"].every(id => b.filter(y => y === id).length === 1), x + " lists the courses for every level once"); } }); w.every = true; for (const t of ["courses", "books", "study"]) w.openTab(t); w.every = false; w.prog().level = 6;
   for (const t of TABS) { w.openTab(t[0]); check(w.win.get_focus(), t[0] + " has focus"); }
   for (const c of NS.COURSES) { w.coursePage(c); w.bookContents(c); w.studyCourse(c); w.studyAll(c); w.examIntro(c); for (const l of c.lessons) { w.bookPage(l); check(w.paras.length === w.blocks.length, "paragraphs"); w.lessonPage(l); w.studyLesson(l, () => w.studyTab()); } }
   const c = NS.levelCourses(6)[0], l = c.lessons[0], p = w.prog(), young = NS.levelCourses(1)[0];

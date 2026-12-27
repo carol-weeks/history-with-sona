@@ -2,16 +2,19 @@
 // History With Sona: the courses, textbooks, quizzes, exams, study guide and progress.
 // Plain JavaScript with no screen code, so other versions of the app can share it.
 // Copyright (C) 2026 Carol and Josh (jhdrummer3).
-var APP_NAME = "History With Sona", VERSION = "1.4.0";
+var APP_NAME = "History With Sona", VERSION = "1.5.0";
 var PASS_QUIZ = 60, PASS_EXAM = 70;
 var COURSES = [];
 // Level 1 is first grade, 12 is twelfth grade, and 13 is college.
 var LEVELS = "First,Second,Third,Fourth,Fifth,Sixth,Seventh,Eighth,Ninth,Tenth,Eleventh,Twelfth".split(",").map(function (n) { return n + " grade"; }).concat("College");
 function levelName(n) { return LEVELS[n - 1] || ""; }
-function levelCourses(n) { return COURSES.filter(function (c) { return c.level === n; }); }
+function levelCourses(n) { return COURSES.filter(function (c) { return c.level === n && !c.all; }); }
+// Courses written in plain words and listed for every learner, whatever the level.
+function sharedCourses() { return COURSES.filter(function (c) { return c.all; }); }
+function levelOf(c) { return c.all ? "For every level" : levelName(c.level); }
 
 // ---- Reading the course files ------------------------------------------------------------
-// = id | title | about | level (1 to 13)   a course
+// = id | title | about | level (1 to 13)   a course ("6 all": sixth grade size, listed at every level)
 // * word | meaning            a word to know
 // == title                    a chapter + lesson @ date | event         a date to know
 // > heading                   textbook heading   ? question | right | wrong | wrong | wrong | why
@@ -25,7 +28,7 @@ function loadContent(texts) {
       line = line.trim(); if (!line) return;
       var m = /^(==|[=>+*@?])\s+(.*)$/.exec(line), kind = m ? m[1] : "", rest = m ? m[2] : line, f = rest.split("|").map(function (x) { return x.trim(); });
       function need(count) { if (f.length !== count || f.some(function (x) { return !x; })) throw new Error("Line " + (n + 1) + " needs " + count + " parts: " + line); }
-      if (kind === "=") { need(4); c = { id: f[0], title: f[1], about: f[2], level: +f[3], number: 0, lessons: [] }; if (!levelName(c.level)) throw new Error("No such level: " + line); COURSES.push(c); l = null; return; }
+      if (kind === "=") { need(4); c = { id: f[0], title: f[1], about: f[2], level: parseInt(f[3], 10), all: / all$/.test(f[3]), number: 0, lessons: [] }; if (!levelName(c.level)) throw new Error("No such level: " + line); COURSES.push(c); l = null; return; }
       if (kind === "==") { need(1); l = { course: c, title: rest, number: c.lessons.length + 1, id: c.id + "-" + (c.lessons.length + 1), book: [], lesson: [], words: [], dates: [], quiz: [] }; c.lessons.push(l); return; }
       if (kind === ">") l.book.push({ head: true, text: rest });
       else if (kind === "+") l.lesson.push({ head: false, text: rest });
@@ -35,8 +38,9 @@ function loadContent(texts) {
       else l.book.push({ head: false, text: line });
     });
   });
-  COURSES.sort(function (a, b) { return a.level - b.level; });
+  COURSES.sort(function (a, b) { return a.all - b.all || a.level - b.level; });
   LEVELS.forEach(function (x, i) { levelCourses(i + 1).forEach(function (c, k) { c.number = k + 1; }); });
+  sharedCourses().forEach(function (c, k) { c.number = k + 1; });
   return COURSES;
 }
 function allLessons() { var out = []; COURSES.forEach(function (c) { out = out.concat(c.lessons); }); return out; }
@@ -177,8 +181,8 @@ function sentences(t) {
 
 var HELP_TEXT = [
   H("Welcome"), P("History With Sona, version " + VERSION + ". Every kind of history, for blind and sighted learners. Cristy and Marshall, the voices from Words with Cristy and Marshall, read everything to you."),
-  H("Your level"), P("There are thirteen levels, from first grade through college. Choose yours when you begin. The words, the chapters, the quizzes and the exams grow with the level. To choose another one, use the button Change my level, after the list of courses or in Settings. Your scores are kept. You can also show the courses of every level, and take any course you like."),
-  H("How a course works"), P("Choose a course. Each course has a textbook with one chapter for every lesson. Read the chapter, then the lesson, and then take the lesson quiz. Get 60 percent or more to pass. At the end of the course, study with the Study Guide, and take the final exam. It has 10 questions in first and second grade, 15 in third to fifth grade, 20 in sixth to twelfth grade, and 25 in college. You need 70 percent. You can try again as often as you like."),
+  H("Your level"), P("There are thirteen levels, from first grade through college. Choose yours when you begin. The words, the chapters, the quizzes and the exams grow with the level. To choose another one, use the button Change my level, after the list of courses or in Settings. Your scores are kept. You can also show the courses of every level, and take any course you like. The History of Braille, The History of Helen Keller and The History of Ray Charles are for every level. You find them at the end of every list."),
+  H("How a course works"), P("Choose a course. Each course has a textbook with one chapter for every lesson. Read the chapter, then the lesson, and then take the lesson quiz. Get 60 percent or more to pass. At the end of the course, study with the Study Guide, and take the final exam. It has 10 questions in first and second grade, 15 in third to fifth grade, 20 in sixth to twelfth grade, and 25 in college. The courses for every level have 20. You need 70 percent. You can try again as often as you like."),
   H("The tabs"), P("Courses has the courses of your level. Textbooks has the books by themselves. Study Guide has the words, dates and facts to remember, your own notes, and practice quizzes. My Progress has your scores and badges. Sign In and Save Progress keeps your progress under your name. Settings has the voices, the text size and the colors."),
   H("Saving your progress"), P("Choose Sign In and Save Progress at the top of any page, or press Control S. If you are signed in, it saves at once and tells you. Your progress also saves by itself. If you are a guest, you can make a learner, or sign in to your name, and keep what you have done."),
   H("Listening"), P("Pages are read aloud when they open. F6 pauses, and F6 again goes on. F7 goes back one paragraph, and F8 goes forward one. If you leave a textbook chapter, it remembers your place. Escape stops the voice. Press Escape again to go back a page."),
