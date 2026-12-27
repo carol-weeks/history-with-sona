@@ -18,7 +18,7 @@ const SELFTEST = GLib.getenv("HISTORY_SELFTEST"), SILENT = !!GLib.getenv("HISTOR
 const enc = new TextEncoder(), dec = new TextDecoder();
 function readText(path) { const [, bytes] = GLib.file_get_contents(path); return dec.decode(bytes); }
 function inRoot(...parts) { return GLib.build_filenamev([ROOT, ...parts]); }
-const NS = (0, eval)(readText(inRoot("www", "history.js")) + "\n;({ APP_NAME, VERSION, PASS_QUIZ, PASS_EXAM, COURSES, loadContent, allLessons, nextLesson, makeRng, lessonQuiz, finalExam, practice, newProgress, fixProgress, quizPassed, examPassed, record, courseStats, courseSummary, nextStep, overall, badgeList, newBadges, bookPage, lessonPage, studyPage, studyCourse, spoken, sentences, H, P, HELP_TEXT })");
+const NS = (0, eval)(readText(inRoot("www", "history.js")) + "\n;({ APP_NAME, VERSION, PASS_QUIZ, PASS_EXAM, COURSES, loadContent, allLessons, nextLesson, makeRng, lessonQuiz, finalExam, practice, newProgress, fixProgress, mergeProgress, quizPassed, examPassed, record, courseStats, courseSummary, nextStep, overall, badgeList, newBadges, bookPage, lessonPage, studyPage, studyCourse, spoken, sentences, H, P, HELP_TEXT })");
 {
   const names = [], dir = Gio.File.new_for_path(inRoot("content")).enumerate_children("standard::name", 0, null);
   for (let f; (f = dir.next_file(null));) if (/\.txt$/.test(f.get_name())) names.push(f.get_name());
@@ -130,7 +130,7 @@ class Track {
 }
 
 // ---- The window -----------------------------------------------------------------------------------
-const TABS = [["courses", "_Courses"], ["books", "Text_books"], ["study", "S_tudy Guide"], ["progress", "My _Progress"], ["account", "Sign _In"], ["settings", "Setti_ngs"]];
+const TABS = [["courses", "_Courses"], ["books", "Text_books"], ["study", "S_tudy Guide"], ["progress", "My _Progress"], ["account", "Sign _In and Save Progress"], ["settings", "Setti_ngs"]];
 class Win {
   constructor(app) {
     this.store = loadStore(); this.user = ""; this.signedIn = false; this.guest = NS.newProgress();
@@ -251,7 +251,7 @@ class Win {
     for (let k = i; k < this.blocks.length; k++) parts.push({ text: (this.blocks[k].say || this.blocks[k].text) + (this.blocks[k].head ? "." : ""), who: who, mark: k });
     if (o.after) parts.push({ text: o.after, who: who });
     this.nowAt = i;
-    this.tell(parts, k => { this.nowAt = k; if (o.place && k > 0) this.prog().place[o.place] = k; this.markPara(k); }, () => { this.nowAt = 0; if (o.place) delete this.prog().place[o.place]; if (o.done) o.done(); this.persist(); });
+    this.tell(parts, k => { this.nowAt = k; if (o.place && k > 0) { this.prog().place[o.place] = k; this.persist(); } this.markPara(k); }, () => { this.nowAt = 0; if (o.place) delete this.prog().place[o.place]; if (o.done) o.done(); this.persist(); });
   }
   markPara(k) {
     (this.paras || []).forEach((w, i) => { const c = w.get_style_context(); if (i === k) c.add_class("now"); else c.remove_class("now"); });
@@ -269,15 +269,17 @@ class Win {
   skip(d) { if (!this.pauseButton) return; let i = Math.max(0, Math.min(this.blocks.length - 1, (this.nowAt || 0) + d)); if (d < 0 && i > 0 && this.blocks[i].head) i--; this.readFrom(i); }
 
   // ---- sign in
-  signInPage(first) {
+  signInPage(first, carry) {
+    this.carry = carry || null;      // a guest's progress, to add to the name they choose
     this.signedIn = false;
     const names = Object.keys(this.store.users).sort((a, b) => (b === this.store.last) - (a === this.store.last) || a.localeCompare(b));
     const people = names.map(n => this.button(n.replace(/_/g, "__"), () => this.signIn(n), this.store.users[n].salt ? "Has a password" : null, "Learn as " + n));
     const fresh = this.button("_New learner", () => this.newLearnerPage(), "Your progress will be saved");
-    this.page("signin", "Welcome to " + NAME, [this.label(names.length ? "Who is learning today? Choose your name." : "Make a new learner to save your progress, or learn as a guest."), ...people, fresh,
+    this.page("signin", "Welcome to " + NAME, [this.label(carry ? "Choose your name. What you did as a guest will be added to it." : names.length ? "Who is learning today? Choose your name." : "Make a new learner to save your progress, or learn as a guest."), ...people, fresh,
       this.button("Learn as a _guest", () => this.useLearner(""), "Nothing is saved"), this.button("_Help", () => this.helpPage(() => this.signInPage())), this.button("_Quit", () => this.win.destroy())], people[0] || fresh, null, null);
     if (first) later(600, () => this.voices.effect("hello"));
-    this.show("Who is learning today?");
+    this.show(carry ? "Choose your name. What you did as a guest will be added to it." : "Who is learning today?");
+    if (carry) { this.say("Choose your name. What you did as a guest will be added to it."); return; }
     this.tell(first ? [{ text: "Welcome to " + NAME + "! I am Cristy.", who: "cristy" }, { text: "And I am Marshall. We will read everything to you.", who: "marshall" }, { text: "Choose your name, make a new learner, or learn as a guest. Press F1 for help.", who: this.who("menu") }] : [{ text: "Who is learning today? Choose your name, make a new learner, or learn as a guest.", who: this.who("menu") }]);
   }
   signIn(name) {
@@ -297,18 +299,18 @@ class Win {
       if (err) { this.voices.effect("wrong"); this.say(err); return; }
       const salt = pin.get_text() ? GLib.uuid_string_random() : "";
       this.store.users[n] = { salt: salt, hash: salt ? hashPin(pin.get_text(), salt) : "", settings: Object.assign({}, this.settings), progress: keep ? this.guest : NS.newProgress() };
-      this.useLearner(n, true);
+      this.useLearner(n, keep ? "kept" : true);
     });
     name.connect("activate", () => pin.grab_focus()); pin2.connect("activate", () => make.clicked());
     this.page("newlearner", "New learner", [nb, pb, pb2, make, this.button("_Back", back)], name, back, null);
     this.say("Type your name. A password is only needed if you want one. Then choose Make my learner.");
   }
   useLearner(name, fresh) {
-    this.user = name; this.signedIn = true; let saved = true;
-    if (name) { const u = this.store.users[name]; u.settings = fillSettings(u.settings); u.progress = NS.fixProgress(u.progress); this.settings = u.settings; this.store.last = name; saved = saveStore(this.store); }
+    const carry = this.carry; this.carry = null; this.user = name; this.signedIn = true; let saved = true;
+    if (name) { const u = this.store.users[name]; u.settings = fillSettings(u.settings); u.progress = NS.fixProgress(u.progress); if (carry && !fresh) NS.mergeProgress(u.progress, carry); this.settings = u.settings; this.store.last = name; saved = saveStore(this.store); }
     else { this.settings = fillSettings(this.settings); this.guest = NS.newProgress(); }
     this.voices.settings = this.settings; this.applyStyle();
-    this.coursesPage(!saved ? "Your progress could not be saved on this computer. The disk may be full." : name ? (fresh ? "Welcome, " : "Welcome back, ") + name + "!" : "Hello, guest! Your progress will not be saved.");
+    this.coursesPage(!saved ? "Your progress could not be saved on this computer. The disk may be full." : name ? (fresh ? "Welcome, " : "Welcome back, ") + name + "!" + (carry || fresh === "kept" ? " Your guest progress is saved under your name." : "") : "Hello, guest! Your progress will not be saved.");
   }
 
   // ---- courses
@@ -451,13 +453,22 @@ class Win {
     this.say("My Progress. " + text + (mine.length ? " Your badges are: " + mine.map(b => b.name).join(", ") + "." : ""));
   }
   accountPage() {
-    const items = []; let text;
+    const items = [], saved = this.persist(); let text;
+    if (this.user) this.voices.effect(saved ? "star" : "wrong");
     if (this.user) {
-      text = "You are signed in as " + this.user + ". Your progress saves by itself.";
+      text = (saved ? "Your progress is saved. " : "Your progress could not be saved. The disk may be full. ") + "You are signed in as " + this.user + ". It also saves by itself as you learn.";
       items.push(this.button("_Save now", () => { const ok = this.persist(); this.voices.effect(ok ? "star" : "wrong"); this.say(ok ? "Saved. Your progress is safe." : "It could not be saved. The disk may be full."); }), this.button("_Change my password", () => this.passwordPage()), this.button("S_witch learner", () => this.signInPage()), this.button("Make a _new learner", () => this.newLearnerPage()));
-    } else { text = "You are a guest, so your progress is not saved yet."; items.push(this.button("_Make a learner and keep my progress", () => this.newLearnerPage(true)), this.button("Sign _in as someone else", () => this.signInPage())); }
+    } else { text = "You are a guest, so your progress is not saved yet."; items.push(this.button("_Make a learner and keep my progress", () => this.newLearnerPage(true)), this.button("Sign _in to my name and keep my progress", () => this.signInPage(false, this.guest)), this.button("Sign in as someone _else", () => this.signInPage())); }
     this.page("account", "Sign In and Save Progress", [this.label(text), ...items, this.label("Your progress stays on this computer, in " + PROFILES)], items[0], () => this.coursesPage(), "account");
     this.say("Sign In and Save Progress. " + text);
+  }
+  // Control S: saves without leaving the page. A guest is taken to the page to sign in.
+  saveNow() {
+    if (!this.signedIn) { this.say("Choose your name first, or make a new learner. Then your progress can be saved."); return; }
+    if (!this.user) { this.accountPage(); return; }
+    const ok = this.persist(), text = ok ? "Your progress is saved." : "Your progress could not be saved. The disk may be full.";
+    this.voices.effect(ok ? "star" : "wrong"); this.show(text);
+    if (this.main && this.pauseButton) this.murmur(text); else this.say(text);
   }
   passwordPage() {
     const u = this.store.users[this.user], [ob, old] = this.entry("_Old password:", true), [pb, pin] = this.entry("_New password, or empty for none:", true), [pb2, pin2] = this.entry("_Type the new password again:", true), back = () => this.accountPage();
@@ -491,6 +502,7 @@ class Win {
   onKey(ev) {
     const name = Gdk.keyval_name(ev.get_keyval()[1]) || "", st = this.settings, mods = ev.get_state()[1], ctrl = mods & Gdk.ModifierType.CONTROL_MASK, alt = mods & Gdk.ModifierType.MOD1_MASK;
     const digit = /^(KP_)?([1-9])$/.exec(name), key = digit ? +digit[2] : 0;
+    if (ctrl && name.toLowerCase() === "s") { this.saveNow(); return true; }
     if (ctrl && name.toLowerCase() === "q") { this.win.destroy(); return true; }
     if (ctrl && key >= 1 && key <= TABS.length && this.signedIn) { this.openTab(TABS[key - 1][0]); return true; }
     if (!ctrl && !alt && this.pageId === "question" && key >= 1 && key <= 4) { this.answer(this.quiz.qs[this.quiz.i].choices[key - 1]); return true; }
@@ -519,6 +531,9 @@ function selfTest(w) {
   w.startQuiz("quiz", l); finish(0); check(w.pageId === "result" && p.quiz[l.id] === 100 && p.badges.includes("first"), "quiz saved with a badge");
   w.startQuiz("exam", c); finish(7); check(p.exam[c.id] === 65 && !NS.examPassed(p, c) && w.quiz.missed.length === 7, "exam failed at 65");
   w.startQuiz("exam", c); finish(6); check(NS.examPassed(p, c), "exam passed at 70"); w.startQuiz("practice", c); finish(1);
+  w.useLearner(""); w.startQuiz("quiz", c.lessons[1]); finish(0); w.openTab("account"); w.signInPage(false, w.guest); w.signIn("Tester");
+  check(w.prog().quiz[c.lessons[1].id] === 100 && w.prog().exam[c.id] === 70, "guest progress added to a name");
+  w.useLearner(""); check(!Object.keys(w.guest.quiz).length, "a new guest starts empty"); w.startQuiz("quiz", l); finish(0); w.signInPage(); w.signIn("Tester"); w.saveNow();
   w.newLearnerPage(); w.passwordPage(); w.helpPage(() => w.coursesPage()); w.settings.large = w.settings.contrast = true; w.applyStyle(); w.progressPage();
   check(JSON.parse(readText(PROFILES)).users.Tester.progress.exam[c.id] === 70, "saved on disk");
   print("SELFTEST OK " + NS.COURSES.length + " courses");

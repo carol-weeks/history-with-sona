@@ -1,6 +1,6 @@
 // Checks every course: node tests/test_content.js
 const fs = require("fs"), path = require("path"), root = path.join(__dirname, "..");
-const N = (0, eval)(fs.readFileSync(root + "/www/history.js", "utf8") + "\n;({ COURSES, loadContent, allLessons, lessonQuiz, finalExam, practice, makeRng, newProgress, record, nextStep, courseStats, newBadges, studyCourse, bookPage, lessonPage, spoken, sentences, year, decade, HELP_TEXT })");
+const N = (0, eval)(fs.readFileSync(root + "/www/history.js", "utf8") + "\n;({ COURSES, loadContent, allLessons, lessonQuiz, finalExam, practice, makeRng, mergeProgress, newProgress, record, nextStep, courseStats, newBadges, studyCourse, bookPage, lessonPage, spoken, sentences, year, decade, HELP_TEXT })");
 const files = fs.readdirSync(root + "/content").sort();
 N.loadContent(files.map(f => fs.readFileSync(root + "/content/" + f, "utf8")));
 let bad = 0; const check = (c, m) => { if (!c) { bad++; console.log("FAIL " + m); } };
@@ -32,6 +32,8 @@ const p = N.newProgress(), c = N.COURSES[0];
 eq(N.nextStep(p, c).kind, "book"); p.read[c.lessons[0].id] = true; eq(N.nextStep(p, c).kind, "lesson"); p.seen[c.lessons[0].id] = true; eq(N.nextStep(p, c).kind, "quiz");
 check(!N.record(p, "quiz", c.lessons[0].id, 2, 5).passed, "2 of 5 fails"); check(N.record(p, "quiz", c.lessons[0].id, 3, 5).passed, "3 of 5 passes"); N.record(p, "quiz", c.lessons[0].id, 1, 5); eq(p.quiz[c.lessons[0].id], 60);
 check(!N.record(p, "exam", c.id, 13, 20).passed && N.record(p, "exam", c.id, 14, 20).passed, "exam needs 70"); check(N.newBadges(p).length === 2, "badges");
+{ const a = N.newProgress(), b = N.newProgress(); a.quiz.x = 80; b.quiz.x = 60; b.quiz.y = 0; a.notes.x = "one"; b.notes.x = "two"; a.points = 3; b.points = 4; N.mergeProgress(a, b);
+  check(a.quiz.x === 80 && a.quiz.y === 0 && a.notes.x === "one\ntwo" && a.points === 7, "merge keeps the best"); }
 const allWords = N.allLessons().reduce((n, l) => n + N.bookPage(l).map(b => b.text).join(" ").split(/\s+/).length, 0);
 console.log(bad ? bad + " problems" : "OK: " + N.COURSES.length + " courses, " + N.allLessons().length + " chapters and lessons, " + N.allLessons().reduce((n, l) => n + l.quiz.length, 0) + " questions, " + allWords + " textbook words");
 process.exit(bad ? 1 : 0);
