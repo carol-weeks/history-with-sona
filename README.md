@@ -1,6 +1,6 @@
 # History With Sona
 
-Every kind of history, for blind and sighted learners. 49 courses in 13 levels, from first grade through college, read aloud by Cristy and Marshall, the voices from Words with Cristy & Marshall.
+Every kind of history, for blind and sighted learners. 97 courses in 13 levels, from first grade through college, read aloud by Cristy and Marshall, the voices from Words with Cristy & Marshall.
 
 Every course has:
 
@@ -14,6 +14,8 @@ Every course has:
 ## Levels
 
 You choose your level when you begin, and you can change it at any time without losing your scores. The youngest grades have short chapters, simple words and three answers to choose from. The college courses are about historians, evidence and debates. The levels are our own and do not follow the plan of any one school or state.
+
+Every level has Native American, American, Medieval and Renaissance history. The levels also have:
 
 - First grade: Me, My Family and Long Ago; Special Days and Special People
 - Second grade: How People Lived Together; People Who Changed the World

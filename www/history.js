@@ -2,7 +2,7 @@
 // History With Sona: the courses, textbooks, quizzes, exams, study guide and progress.
 // Plain JavaScript with no screen code, so other versions of the app can share it.
 // Copyright (C) 2026 Carol and Josh (jhdrummer3).
-var APP_NAME = "History With Sona", VERSION = "1.2.0";
+var APP_NAME = "History With Sona", VERSION = "1.3.0";
 var PASS_QUIZ = 60, PASS_EXAM = 70;
 var COURSES = [];
 // Level 1 is first grade, 12 is twelfth grade, and 13 is college.
