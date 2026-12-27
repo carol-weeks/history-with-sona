@@ -155,7 +155,9 @@ def main():
                 f.write(wav)
             files.append(path)
             while len(files) > KEEP:
-                os.unlink(files.popleft())
+                old = files.popleft()
+                if os.path.exists(old):
+                    os.unlink(old)
         except Exception as e:  # noqa: BLE001 - the app goes on with the next piece
             print("voice:", e, file=sys.stderr)
             path = ""

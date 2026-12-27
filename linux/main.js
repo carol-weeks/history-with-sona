@@ -53,58 +53,74 @@ function fillSettings(s) {
 }
 
 // ---- The voices --------------------------------------------------------------------------------
+// Plays sound files, one at a time. Each player is made once and used again and again:
+// a new one for every sentence ran out of open files after a while, and the voices stopped.
+class Player {
+  constructor() {
+    this.pb = Gst.ElementFactory.make("playbin", null); this.now = null; if (!this.pb) return;
+    if (FAKE) { const k = Gst.ElementFactory.make("fakesink", null); k.set_property("sync", GLib.getenv("HISTORY_FAKE_AUDIO") !== "fast"); this.pb.set_property("audio-sink", k); }
+    const bus = this.pb.get_bus(); bus.add_signal_watch();
+    bus.connect("message", (_b, m) => { if (this.now && (m.type === Gst.MessageType.EOS || m.type === Gst.MessageType.ERROR)) { const n = this.now; this.stop(); n.done(m.type === Gst.MessageType.EOS); } });
+  }
+  // done(true) when it has been played to the end, done(false) if it could not be played.
+  play(path, volume, done) {
+    this.stop(); const n = { done: done, pause: () => { if (this.now === n) this.pb.set_state(Gst.State.PAUSED); }, resume: () => { if (this.now === n) this.pb.set_state(Gst.State.PLAYING); }, finish: () => { if (this.now === n) this.stop(); } };
+    this.now = n; this.pb.set_property("uri", GLib.filename_to_uri(path, null)); this.pb.set_property("volume", volume); this.pb.set_state(Gst.State.PLAYING); return n;
+  }
+  stop() { if (this.now) { this.now = null; this.pb.set_state(Gst.State.NULL); } }
+}
 // Asks voice_helper.py for sound files, and plays them.
 class Voices {
   constructor(settings) {
-    this.settings = settings; this.waiting = new Map(); this.id = 0; this.kind = ""; this.ok = false; this.effects = new Set();
+    this.settings = settings; this.waiting = new Map(); this.id = 0; this.kind = ""; this.ok = false; this.effects = {}; this.starts = 0;
     if (SILENT || !Gst) return;
     this.dir = GLib.dir_make_tmp("history-XXXXXX");
     this.soundDir = GLib.build_filenamev([GLib.get_user_cache_dir(), SHORT, "sounds-" + NS.VERSION]);
     try { Gio.Subprocess.new(["gjs", inRoot("linux", "makesounds.js"), this.soundDir, inRoot("www")], Gio.SubprocessFlags.NONE); } catch (e) {}
     let argv = ["python3", inRoot("linux", "voice_helper.py"), this.dir];
     try { const c = {}; readText(inRoot("linux", "natural_voices.cfg")).split("\n").forEach(l => { const i = l.indexOf("="); if (i > 0) c[l.slice(0, i)] = l.slice(i + 1); }); argv = [c.helper, this.dir, c.cristy, c.marshall]; } catch (e) {}
+    if (GLib.getenv("HISTORY_ESPEAK")) argv = ["python3", inRoot("linux", "voice_helper.py"), this.dir];   // quick voices, for tests
+    this.argv = argv; this.reader = new Player(); this.namer = new Player(); this.begin();
+  }
+  begin() {
+    this.starts++;
     try {
-      this.proc = Gio.Subprocess.new(argv, Gio.SubprocessFlags.STDIN_PIPE | Gio.SubprocessFlags.STDOUT_PIPE);
+      this.proc = Gio.Subprocess.new(this.argv, Gio.SubprocessFlags.STDIN_PIPE | Gio.SubprocessFlags.STDOUT_PIPE);
       this.pipe = this.proc.get_stdin_pipe(); this.out = new Gio.DataInputStream({ base_stream: this.proc.get_stdout_pipe() }); this.ok = true; this.listen();
     } catch (e) { this.ok = false; }
   }
   listen() {
     this.out.read_line_async(GLib.PRIORITY_DEFAULT, null, (src, res) => {
       let line = null; try { [line] = src.read_line_finish(res); } catch (e) {}
-      if (line === null) { this.ok = false; const all = [...this.waiting.values()]; this.waiting.clear(); all.forEach(fn => fn("")); return; }
-      try { const m = JSON.parse(dec.decode(line)); if (m.voices) this.kind = m.voices; else { const fn = this.waiting.get(m.id); this.waiting.delete(m.id); if (fn) fn(m.path); } } catch (e) {}
+      if (line === null) {
+        this.ok = false; if (this.closing) return;
+        if (this.starts < 6) { this.begin(); if (this.ok) { this.waiting.forEach(w => this.send(w.ask)); return; } }   // start the helper again, and ask again
+        const all = [...this.waiting.values()]; this.waiting.clear(); all.forEach(w => w.fn("")); return;
+      }
+      try { const m = JSON.parse(dec.decode(line)); if (m.voices) this.kind = m.voices; else { const w = this.waiting.get(m.id); this.waiting.delete(m.id); if (w) w.fn(m.path); } } catch (e) { logError(e); }
       this.listen();
     });
   }
-  send(o) { try { this.pipe.write_all(enc.encode(JSON.stringify(o) + "\n"), null); return true; } catch (e) { this.ok = false; return false; } }
+  send(o) { try { this.pipe.write_all(enc.encode(JSON.stringify(o) + "\n"), null); return true; } catch (e) { return false; } }
   make(who, text, fn) {
     if (!this.ok) { fn(""); return; }
-    this.waiting.set(++this.id, fn);
-    if (!this.send({ id: this.id, who: who, speed: this.settings.speed, text: NS.spoken(text) })) { this.waiting.delete(this.id); fn(""); }
+    const ask = { id: ++this.id, who: who, speed: this.settings.speed, text: NS.spoken(text) };
+    this.waiting.set(ask.id, { fn: fn, ask: ask }); this.send(ask);
   }
   forget() { if (this.ok && this.waiting.size) this.send({ drop: this.id }); this.waiting.clear(); }
-  play(path, volume, done) {
-    const pb = Gst.ElementFactory.make("playbin", null); if (!pb) { done(); return null; }
-    if (FAKE) { const s = Gst.ElementFactory.make("fakesink", null); s.set_property("sync", true); pb.set_property("audio-sink", s); }
-    pb.set_property("uri", GLib.filename_to_uri(path, null)); pb.set_property("volume", volume);
-    const bus = pb.get_bus(); bus.add_signal_watch();
-    pb.finish = () => { if (pb.over) return; pb.over = true; pb.set_state(Gst.State.NULL); bus.remove_signal_watch(); };
-    bus.connect("message", (_b, m) => { if (!pb.over && (m.type === Gst.MessageType.EOS || m.type === Gst.MessageType.ERROR)) { pb.finish(); done(); } });
-    pb.set_state(Gst.State.PLAYING); return pb;
-  }
   effect(name) {
-    if (!this.soundDir || !this.settings.sounds || this.effects.size > 8) return;
+    if (!this.soundDir || !this.settings.sounds) return;
     const path = GLib.build_filenamev([this.soundDir, name + ".wav"]); if (!GLib.file_test(path, GLib.FileTest.EXISTS)) return;
-    const pb = this.play(path, this.settings.soundVolume / 100, () => this.effects.delete(pb)); if (pb) this.effects.add(pb);
+    (this.effects[name] = this.effects[name] || new Player()).play(path, this.settings.soundVolume / 100, () => {});
   }
-  close() { this.effects.forEach(pb => pb.finish()); if (this.proc) this.proc.force_exit(); if (this.dir) { try { const d = Gio.File.new_for_path(this.dir), e = d.enumerate_children("standard::name", 0, null); for (let f; (f = e.next_file(null));) d.get_child(f.get_name()).delete(null); d.delete(null); } catch (e) {} } }
+  close() { this.closing = true; for (const n in this.effects) this.effects[n].stop(); if (this.reader) { this.reader.stop(); this.namer.stop(); } if (this.proc) this.proc.force_exit(); if (this.dir) { try { const d = Gio.File.new_for_path(this.dir), e = d.enumerate_children("standard::name", 0, null); for (let f; (f = e.next_file(null));) d.get_child(f.get_name()).delete(null); d.delete(null); } catch (e) {} } }
 }
 // A list of things to say, one after the other. parts: [{ text, who, mark }].
 // The next pieces are made while one plays, so there is no gap.
 class Track {
-  constructor(voices, parts, onMark, onEnd) {
-    this.v = voices; this.onMark = onMark; this.onEnd = onEnd; this.bits = []; this.paused = false; this.over = false; this.pb = null;
-    parts.forEach(p => NS.sentences(p.text).forEach(s => this.bits.push({ text: s, who: p.who, mark: p.mark, path: null, asked: false })));
+  constructor(voices, parts, onMark, onEnd, player) {
+    this.v = voices; this.player = player; this.failed = 0; this.onMark = onMark; this.onEnd = onEnd; this.bits = []; this.paused = false; this.over = false; this.pb = null;
+    parts.forEach(p => NS.sentences(p.text).forEach(s => this.bits.push({ text: s, who: p.who, mark: p.mark, path: null, asked: false, tries: 0 })));
     this.at = -1; this.mark = undefined; this.step();
   }
   fetch(i) { const b = this.bits[i]; if (!b || b.asked) return; b.asked = true; this.v.make(b.who, b.text, path => { b.path = path; if (!this.over && i === this.at && !this.pb) this.start(); }); }
@@ -120,12 +136,22 @@ class Track {
   start() {
     if (this.paused || this.over || this.pb) return;
     const b = this.bits[this.at];
-    if (!b.path) { this.stop(); if (this.onEnd) this.onEnd("no voice"); return; }
-    if (LOG) { const f = Gio.File.new_for_path(LOG).append_to(0, null); f.write_all(enc.encode(b.who + ": " + b.text + "\n"), null); f.close(null); }
-    this.pb = this.v.play(b.path, this.v.settings.voiceVolume / 100, () => { this.pb = null; this.step(); });
+    if (!b.path || !GLib.file_test(b.path, GLib.FileTest.EXISTS)) { this.again(); return; }
+    this.pb = this.player.play(b.path, this.v.settings.voiceVolume / 100, played => {
+      this.pb = null; if (!played) { this.again(); return; }
+      this.failed = 0; if (LOG) { const f = Gio.File.new_for_path(LOG).append_to(0, null); f.write_all(enc.encode(b.who + ": " + b.text + "\n"), null); f.close(null); }
+      this.step();
+    });
   }
-  pause() { if (this.over) return; this.paused = true; if (this.pb) this.pb.set_state(Gst.State.PAUSED); }
-  resume() { if (this.over || !this.paused) return; this.paused = false; if (this.pb) this.pb.set_state(Gst.State.PLAYING); else if (this.bits[this.at] && this.bits[this.at].path !== null) this.start(); }
+  // A piece that could not be made or played is made again, so that nothing is left out.
+  again() {
+    const b = this.bits[this.at];
+    if (++b.tries < 4) { b.path = null; b.asked = false; this.fetch(this.at); return; }
+    if (++this.failed < 3) { this.step(); return; }
+    this.stop(); if (this.onEnd) this.onEnd("no voice");
+  }
+  pause() { if (this.over) return; this.paused = true; if (this.pb) this.pb.pause(); }
+  resume() { if (this.over || !this.paused) return; this.paused = false; if (this.pb) this.pb.resume(); else if (this.bits[this.at] && this.bits[this.at].path !== null) this.start(); }
   stop() { this.over = true; if (this.pb) { this.pb.finish(); this.pb = null; } }
 }
 
@@ -154,20 +180,35 @@ class Win {
   hush() { if (this.aside) { this.aside.stop(); this.aside = null; } if (this.main) { this.main.stop(); this.main = null; } this.voices.forget(); this.held = false; this.markPara(-1); this.pauseLabel(); }
   // Says a list of parts, and stops whatever was being said.
   tell(parts, onMark, onEnd) {
-    this.hush(); this.lastTold = parts.filter(p => p.mark === undefined);
+    this.hush(); this.lastTold = parts.filter(p => p.mark === undefined); this.listing = false;
+    if (SELFTEST) this.told = parts.map(p => p.text).join(" ");
     if (!this.settings.voice || SILENT) return;
-    const t = new Track(this.voices, parts, onMark, why => { if (this.main === t || !this.main) { this.main = null; this.markPara(-1); this.pauseLabel(); if (why) this.show("The voices are not working on this computer. You can still read everything on the page."); else if (onEnd) onEnd(); } });
+    const t = new Track(this.voices, parts, onMark, why => { if (this.main === t || !this.main) { this.main = null; this.markPara(-1); this.pauseLabel(); if (why) this.show("The voices are not working on this computer. You can still read everything on the page."); else if (onEnd) onEnd(); } }, this.voices.reader);
     if (!t.over) this.main = t;
     this.pauseLabel();
   }
   show(text) { this.status.set_text(text); }
   say(text, kind) { this.show(text); this.tell([{ text: text, who: this.who(kind || "menu") }]); }
+  // Says a page: the text, and then everything else on it, such as every course or lesson in a
+  // list. Moving to a button stops the list. A screen reader user hears the list from the screen reader.
+  sayPage(text, kind) {
+    this.show(text); const who = this.who(kind || "menu"), parts = [{ text: text, who: who }];
+    if (this.settings.speakMenus) this.widgets.forEach(w => { const t = this.wordsOf(w); if (t && !text.includes(t.replace(/\.$/, ""))) parts.push({ text: t + (/[.!?]$/.test(t) ? "" : "."), who: who }); });
+    this.tell(parts); this.listing = parts.length > 1;
+  }
+  wordsOf(w) {
+    if (w instanceof Gtk.Label) return w.get_text();
+    if (w instanceof Gtk.Button) { const t = Atk.Object.prototype.get_name.call(w.get_accessible()) || ""; return w instanceof Gtk.RadioButton ? t + (w.get_active() ? ", chosen" : "") : w instanceof Gtk.CheckButton ? t + (w.get_active() ? ", on" : ", off") : t; }
+    if (w instanceof Gtk.Box) return w.get_children().map(c => (c instanceof Gtk.Scale ? String(Math.round(c.get_value())) : c instanceof Gtk.Label ? c.get_text() : "")).filter(x => x).join(" ");
+    return "";
+  }
   // Says the name of a button. A page that is being read waits, and then goes on.
   murmur(text) {
     if (!this.settings.voice || SILENT) return;
     if (this.aside) this.aside.stop();
+    if (this.listing && this.main) { this.main.stop(); this.main = null; this.listing = false; }
     if (this.main && !this.main.paused) { this.main.pause(); this.held = true; }
-    const t = new Track(this.voices, [{ text: text, who: this.who("menu") }], null, () => { if (this.aside === t || !this.aside) this.aside = null; if (this.held && this.main) this.main.resume(); this.held = false; });
+    const t = new Track(this.voices, [{ text: text, who: this.who("menu") }], null, () => { if (this.aside === t || !this.aside) this.aside = null; if (this.held && this.main) this.main.resume(); this.held = false; }, this.voices.namer);
     this.aside = t.over ? null : t;
   }
 
@@ -193,7 +234,7 @@ class Win {
     box.pack_start(l, false, false, 0); box.pack_start(e, true, true, 0); return [box, e];
   }
   page(id, title, widgets, focus, back, tab) {
-    this.hush(); this.paras = []; this.pauseButton = null;
+    this.hush(); this.paras = []; this.pauseButton = null; this.widgets = widgets.filter(w => w);
     const box = new Gtk.Box({ orientation: Gtk.Orientation.VERTICAL, spacing: 8, margin: 18 });
     if (this.signedIn && tab !== null) box.pack_start(this.row(...TABS.map(([t, label], i) => {
       const b = this.button(label, () => this.openTab(t), "Control " + (i + 1), plain(label) + " tab" + (t === tab ? ", open" : "")); if (t === tab) b.get_style_context().add_class("current"); return b;
@@ -321,7 +362,7 @@ class Win {
     const items = NS.LEVELS.map((name, i) => { const n = i + 1, s = NS.levelStats(p, n); return this.button(name + (n === p.level ? ", your level now" : "") + (s.finished ? ", " + s.finished + " of " + s.courses + " courses finished" : ""), () => { p.level = n; this.every = false; const ok = this.persist(); this.coursesPage(name + "." + (ok ? "" : " It could not be saved.")); }, NS.levelCourses(n).map(c => c.title).join(", ")); });
     const text = "Choose your level, from first grade through college. You can change it at any time, and your scores are kept.";
     this.page("level", "Choose your level", [this.label(text), ...items, back ? this.button("_Back", back) : null], items[(p.level || 1) - 1], back, "courses");
-    this.say((greet ? greet + " " : "") + text);
+    this.sayPage((greet ? greet + " " : "") + text);
   }
   // The courses to list: those of the learner's level, or all of them under a heading for each level. The courses for every level come last.
   listed(make) {
@@ -343,7 +384,7 @@ class Win {
     if (last && NS.nextStep(p, last)) items.push(this.button("_Go on with " + last.title, () => this.coursePage(last)));
     const [list, buttons] = this.listed(c => { const s = NS.courseStats(p, c); return this.button(c.number + ". " + c.title + (s.percent ? ", " + s.percent + " percent done" : ""), () => this.coursePage(c), c.about); }), focus = items[0] || buttons[0];
     this.page("courses", "Courses", [this.label("Level: " + this.here() + ". You have finished " + o.finished + " of " + o.courses + " courses." + more + " Choose a course."), ...items, ...list, ...this.levelButtons(() => this.coursesPage())], focus, null, "courses");
-    this.say((greet ? greet + " " : "") + "There are " + o.courses + " courses in " + this.here() + ". You have finished " + o.finished + "." + more + " Choose a course.");
+    this.sayPage((greet ? greet + " " : "") + "There are " + o.courses + " courses in " + this.here() + ". You have finished " + o.finished + "." + more + " Choose a course.");
   }
   coursePage(c) {
     const p = this.prog(), next = NS.nextStep(p, c), items = [this.label(NS.levelOf(c) + ". " + c.about), this.label(NS.courseSummary(p, c) + ".")]; p.last = c.id; this.persist();
@@ -355,20 +396,20 @@ class Win {
     c.lessons.forEach(l => items.push(this.button("Lesson " + l.number + ": " + l.title + (NS.quizPassed(p, l) ? ", quiz passed with " + p.quiz[l.id] + " percent" : p.quiz[l.id] !== undefined ? ", quiz best " + p.quiz[l.id] + " percent" : ""), () => this.lessonPage(l))));
     items.push(this.label("Before you finish", "big"), this.button("_Study guide for this course", () => this.studyCourse(c)), this.button("_Final exam" + (p.exam[c.id] !== undefined ? ", best " + p.exam[c.id] + " percent" : ""), () => this.examIntro(c)), this.button("Back to _all courses", () => this.coursesPage()));
     this.page("course", c.title, items, go || book, () => this.coursesPage(), "courses");
-    this.say(c.title + ". " + c.about + " " + NS.courseSummary(p, c) + "." + (next ? " Next: " + nextText + "." : " You have finished this course!"));
+    this.sayPage(c.title + ". " + c.about + " " + NS.courseSummary(p, c) + "." + (next ? " Next: " + nextText + "." : " You have finished this course!"));
   }
 
   // ---- textbooks
   booksPage() {
     const p = this.prog(), [list, buttons] = this.listed(c => this.button(c.title + (NS.courseStats(p, c).read ? ", " + NS.courseStats(p, c).read + " of " + c.lessons.length + " chapters read" : ""), () => this.bookContents(c, true), c.about));
     this.page("books", "Textbooks", [this.label("There is a textbook for every course. These are for " + this.here() + "."), ...list, ...this.levelButtons(() => this.booksPage())], buttons[0], () => this.coursesPage(), "books");
-    this.say("Textbooks for " + this.here() + ". There is one for every course. Choose a book.");
+    this.sayPage("Textbooks for " + this.here() + ". There is one for every course. Choose a book.");
   }
   bookContents(c, fromTab) {
     const p = this.prog(), back = () => (fromTab ? this.booksPage() : this.coursePage(c));
     const items = c.lessons.map(l => this.button("Chapter " + l.number + ": " + l.title + (p.place[l.id] ? ", begun" : p.read[l.id] ? ", read" : ""), () => this.bookPage(l, fromTab)));
     this.page("contents", "Textbook: " + c.title, [...items, this.button("Go to the _course", () => this.coursePage(c)), this.button("_Back", back)], items[0], back, "books");
-    this.say("The " + c.title + " textbook. " + c.lessons.length + " chapters. Choose a chapter.");
+    this.sayPage("The " + c.title + " textbook. " + c.lessons.length + " chapters. Choose a chapter.");
   }
   bookPage(l, fromTab) {
     const nx = NS.nextLesson(l), back = () => this.bookContents(l.course, fromTab), done = () => { this.prog().read[l.id] = true; };
@@ -389,7 +430,7 @@ class Win {
     const text = "The final exam has " + NS.examSize(c) + " questions from every lesson of this course. You need " + NS.PASS_EXAM + " percent to pass. You will hear your score, and the answers you missed, at the end. " + (left ? "You have not passed " + left + " of the lesson quizzes yet, so you may want to study first." : "You have passed every lesson quiz. You are ready!");
     const study = this.button("_Study first", () => this.studyCourse(c)), start = this.button("Start the _final exam", () => this.startQuiz("exam", c));
     this.page("examintro", "Final exam: " + c.title, [this.label(text), start, study, this.button("_Back to the course", back)], left ? study : start, back, "courses");
-    this.say("Final exam for " + c.title + ". " + text, "question");
+    this.sayPage("Final exam for " + c.title + ". " + text, "question");
   }
   startQuiz(kind, obj) {
     const qs = kind === "quiz" ? NS.lessonQuiz(obj, this.rng) : kind === "exam" ? NS.finalExam(obj, this.rng) : NS.practice(obj, this.rng);
@@ -433,8 +474,8 @@ class Win {
     }
     const parts = [{ text: text, who: this.who("question") }];
     if (z.kind === "exam" && z.missed.length) {
-      items.push(this.label("Questions you missed", "big")); parts.push({ text: "Here are the questions you missed.", who: this.who("question") });
-      z.missed.forEach(m => { const l = this.label(m.q.q + " You said: " + m.said + ". The answer is: " + m.q.answer + ". " + m.q.why + " See lesson " + m.q.lesson.number + ", " + m.q.lesson.title + "."); l.set_selectable(true); l.get_style_context().add_class("para"); items.push(l); parts.push({ text: m.q.q, who: this.who("question") }, { text: "The answer is " + m.q.answer + ". " + m.q.why, who: this.who("answer") }); });
+      items.push(this.label("Questions you missed", "big")); parts.push({ text: "Questions you missed.", who: this.who("question") });
+      z.missed.forEach(m => { const l = this.label(m.q.q + " You said: " + m.said + ". The answer is: " + m.q.answer + ". " + m.q.why + " See lesson " + m.q.lesson.number + ", " + m.q.lesson.title + "."); l.set_selectable(true); l.get_style_context().add_class("para"); items.push(l); parts.push({ text: m.q.q, who: this.who("question") }, { text: "You said: " + m.said + ". The answer is: " + m.q.answer + ". " + m.q.why + " See lesson " + m.q.lesson.number + ", " + m.q.lesson.title + ".", who: this.who("answer") }); });
     }
     this.page("result", "Your score", items, focus, () => (z.kind === "quiz" ? this.coursePage(z.obj.course) : z.back()), z.kind === "practice" ? "study" : "courses");
     this.show(text); this.tell(parts);
@@ -444,14 +485,14 @@ class Win {
   studyTab() {
     const p = this.prog(), [list, buttons] = this.listed(c => this.button(c.title + (NS.examPassed(p, c) ? ", exam passed" : ""), () => this.studyCourse(c)));
     this.page("study", "Study Guide", [this.label("Use the study guide before your final exam. These are for " + this.here() + ". Choose a course."), ...list, ...this.levelButtons(() => this.studyTab())], buttons[0], () => this.coursesPage(), "study");
-    this.say("Study Guide for " + this.here() + ". Use it before your final exam. It has the words, dates and facts to remember, and practice questions. Choose a course.");
+    this.sayPage("Study Guide for " + this.here() + ". Use it before your final exam. It has the words, dates and facts to remember, and practice questions. Choose a course.");
   }
   studyCourse(c) {
     const p = this.prog(), all = this.button("Read the _whole study guide", () => this.studyAll(c));
     const items = [all, this.button("_Practice quiz, 10 questions", () => this.startQuiz("practice", c), "It does not count toward your score"), this.label("One lesson at a time", "big"),
       ...c.lessons.map(l => this.button("Lesson " + l.number + ": " + l.title + (p.notes[l.id] ? ", with my notes" : ""), () => this.studyLesson(l, () => this.studyCourse(c)))), this.button("Take the _final exam", () => this.examIntro(c)), this.button("Go to the _course", () => this.coursePage(c)), this.button("_Back to every study guide", () => this.studyTab())];
     this.page("studycourse", "Study Guide: " + c.title, items, all, () => this.studyTab(), "study");
-    this.say("Study guide for " + c.title + ". Read the whole guide, take a practice quiz, or choose one lesson.");
+    this.sayPage("Study guide for " + c.title + ". Read the whole guide, take a practice quiz, or choose one lesson.");
   }
   studyAll(c) {
     const back = () => this.studyCourse(c);
@@ -474,7 +515,7 @@ class Win {
     const more = [this.label("My badges", "big"), this.label(mine.length ? mine.map(b => b.name).join(", ") + "." : "None yet. Pass your first lesson quiz to earn one."), this.label("Badges to earn", "big"), this.label(badges.filter(b => !mine.includes(b) && !/^(course|level)-/.test(b.id)).map(b => b.name + ": " + b.about).join("\n") + "\nAlso a badge for each final exam you pass, and for each level you finish.")];
     const back = this.button("_Back to all courses", () => this.coursesPage());
     this.page("progress", "My Progress", [this.label(text), this.label("Courses you have begun", "big"), ...(items.length ? items : [this.label("None yet.")]), ...more, back], items[0] || back, () => this.coursesPage(), "progress");
-    this.say("My Progress. " + text + (mine.length ? " Your badges are: " + mine.map(b => b.name).join(", ") + "." : ""));
+    this.sayPage("My Progress. " + text + (mine.length ? " Your badges are: " + mine.map(b => b.name).join(", ") + "." : ""));
   }
   accountPage() {
     const items = [], saved = this.persist(); let text;
@@ -484,7 +525,7 @@ class Win {
       items.push(this.button("_Save now", () => { const ok = this.persist(); this.voices.effect(ok ? "star" : "wrong"); this.say(ok ? "Saved. Your progress is safe." : "It could not be saved. The disk may be full."); }), this.button("_Change my password", () => this.passwordPage()), this.button("S_witch learner", () => this.signInPage()), this.button("Make a _new learner", () => this.newLearnerPage()));
     } else { text = "You are a guest, so your progress is not saved yet."; items.push(this.button("_Make a learner and keep my progress", () => this.newLearnerPage(true)), this.button("Sign _in to my name and keep my progress", () => this.signInPage(false, this.guest)), this.button("Sign in as someone _else", () => this.signInPage())); }
     this.page("account", "Sign In and Save Progress", [this.label(text), ...items, this.label("Your progress stays on this computer, in " + PROFILES)], items[0], () => this.coursesPage(), "account");
-    this.say("Sign In and Save Progress. " + text);
+    this.sayPage("Sign In and Save Progress. " + text);
   }
   // Control S: saves without leaving the page. A guest is taken to the page to sign in.
   saveNow() {
@@ -518,7 +559,7 @@ class Win {
     const first = check("The _voices are on", "voice", () => { if (!st.voice) this.hush(); });
     this.page("settings", "Settings", [first, check("_Read pages aloud when they open", "autoRead"), check("Say the _buttons as I move", "speakMenus"), this.label("Who reads", "big"), ...radios.map(r => r[1]), scale("Voice s_peed", "speed", 60, 180, true), scale("Voice vo_lume", "voiceVolume", 20, 100, true),
       this.label("Sounds", "big"), check("Sound _effects", "sounds"), scale("Sound effects vol_ume", "soundVolume", 5, 100), this.label("Screen", "big"), check("Large te_xt", "large", () => this.applyStyle()), check("High _contrast colors", "contrast", () => this.applyStyle()), this.label("Level", "big"), this.button("Change my _level", () => this.levelPage(), "Your level is " + (NS.levelName(this.prog().level) || "not chosen yet")), this.button("_Help", () => this.helpPage(() => this.settingsPage()))], first, () => this.coursesPage(), "settings");
-    this.say("Settings. The voices, the sounds, the text size and the colors.");
+    this.sayPage("Settings. The voices, the sounds, the text size and the colors.");
   }
   helpPage(back) { this.readingPage("help", "Help", NS.HELP_TEXT, { kind: "menu" }, [this.button("_Back", back)], back, this.signedIn ? "" : null); }
 
@@ -565,11 +606,59 @@ function selfTest(w) {
   delete kept.level; w.store.users.Older = { salt: "", hash: "", settings: {}, progress: kept }; w.useLearner("Older"); check(w.pageId === "level" && w.prog().exam[c.id] === 70, "a learner from an older version keeps the scores and chooses a level");
   print("SELFTEST OK " + NS.COURSES.length + " courses in " + NS.LEVELS.length + " levels");
 }
+// Is everything on every page of every course spoken?
+function wordsTest(w) {
+  const flat = t => t.replace(/[.!?:]+(?=\s|$)/g, "").replace(/\s+/g, " ").trim(); let pages = 0, missing = 0;
+  const heard = (what, texts) => { pages++; const told = flat(w.told || ""); texts.forEach(t => { if (t && !told.includes(flat(t)) && missing++ < 10) print("NOT SPOKEN on " + what + ": " + t); }); };
+  const whole = what => heard(what, w.widgets.filter(x => !(x instanceof Gtk.FlowBox || x instanceof Gtk.ScrolledWindow)).map(x => w.wordsOf(x)));
+  const text = what => { heard(what, [w.title, ...w.blocks.map(b => b.say || b.text)]); if (w.paras.length !== w.blocks.length) missing++; };
+  w.store.users.Tester = { salt: "", hash: "", settings: { speakMenus: true }, progress: NS.newProgress() }; w.useLearner("Tester", true); whole("levels");
+  NS.LEVELS.forEach((x, i) => { w.prog().level = i + 1; for (const t of ["courses", "books", "study"]) { w.openTab(t); whole(x + " " + t); } });
+  for (const t of ["progress", "account", "settings"]) { w.openTab(t); whole(t); }
+  w.helpPage(() => w.coursesPage()); text("help");
+  const part = +GLib.getenv("HISTORY_PART") || 0;     // three runs side by side, a third of the courses each
+  for (const c of NS.COURSES.filter((x, i) => i % 3 === part)) {
+    w.coursePage(c); whole(c.title); w.bookContents(c); whole("textbook of " + c.title); w.studyCourse(c); whole("study guide of " + c.title); w.studyAll(c); text("whole study guide of " + c.title); w.examIntro(c); whole("exam of " + c.title);
+    const ask = (kind, obj, name) => {
+      w.startQuiz(kind, obj);
+      while (w.pageId === "question" || w.pageId === "answer") {
+        const q = w.quiz.qs[w.quiz.i];
+        if (w.pageId === "question") { heard(name + " question", [q.q, ...q.choices]); w.answer(q.choices.find(x => x !== q.answer)); }
+        else { heard(name + " answer", [q.answer, q.why]); w.win.get_focus().clicked(); }
+      }
+      heard(name + " result", w.widgets.filter(x => x instanceof Gtk.Label).map(x => x.get_text()));
+    };
+    for (const l of c.lessons) { w.bookPage(l); text(l.id + " chapter"); w.lessonPage(l); text(l.id + " lesson"); w.studyLesson(l, () => {}); text(l.id + " notes"); ask("quiz", l, l.id + " quiz"); }
+    ask("exam", c, c.title + " exam"); ask("practice", c, c.title + " practice");
+  }
+  print(missing ? "WORDS FAILED, " + missing + " texts are not spoken" : "WORDS OK: every text on " + pages + " pages is spoken");
+}
+// Do the voices go on and on? Reads whole study guides, stops the helper once, and takes away sound files.
+function soakTest(w, done) {
+  const files = () => { let n = 0; const e = Gio.File.new_for_path("/proc/self/fd").enumerate_children("standard::name", 0, null); while (e.next_file(null)) n++; e.close(null); return n; };
+  w.store.users.Tester = { salt: "", hash: "", settings: { speakMenus: true }, progress: NS.newProgress() }; w.useLearner("Tester", true);
+  const end = Date.now() + 45000, said = []; let i = 0, wrong = 0, first = 0, most = 0; const real = w.voices.reader.play.bind(w.voices.reader);
+  const old = GLib.getenv("HISTORY_VOICE_LOG"); let from = 0;
+  const next = () => {
+    if (i) { const want = said.length, got = readText(old).split("\n").filter(x => x).length - from; if (want !== got) { wrong++; print("page " + i + ": " + want + " pieces, " + got + " spoken"); } }
+    most = Math.max(most, files()); if (i === 2) first = files();
+    if (Date.now() > end || i >= NS.COURSES.length) { print((wrong || most > first + 40 ? "SOAK FAILED" : "SOAK OK") + ": " + i + " pages, " + readText(old).split("\n").length + " pieces spoken, open files " + first + " at first, " + most + " at most"); done(); return; }
+    if (i === 3) w.voices.proc.force_exit();
+    const c = NS.COURSES[i++]; w.voices.effect("page"); w.voices.effect("star");
+    try { from = readText(old).split("\n").filter(x => x).length; } catch (e) { from = 0; }
+    said.length = 0; NS.studyCourse(c, w.prog()).forEach(b => NS.sentences(b.text).forEach(x => said.push(x)));
+    const parts = NS.studyCourse(c, w.prog()).map(b => ({ text: b.text, who: "cristy" })); let n = 0;
+    w.voices.reader.play = (path, v, d) => { if (++n % 25 === 0) Gio.File.new_for_path(path).delete(null); return real(path, v, d); };
+    w.tell(parts, null, next);
+  };
+  next();
+}
 const app = new Gtk.Application({ application_id: APP_ID, flags: Gio.ApplicationFlags.FLAGS_NONE });
 let main = null;
 app.connect("activate", () => {
   if (main) { main.win.present(); return; }
   main = new Win(app);
-  if (SELFTEST) later(500, () => { try { selfTest(main); } catch (e) { print("SELFTEST FAILED " + e.message + "\n" + e.stack); } main.win.destroy(); });
+  if (SELFTEST === "soak") { later(1500, () => soakTest(main, () => main.win.destroy())); return; }
+  if (SELFTEST) later(500, () => { try { (SELFTEST === "words" ? wordsTest : selfTest)(main); } catch (e) { print("SELFTEST FAILED " + e.message + "\n" + e.stack); } main.win.destroy(); });
 });
 app.run([System.programInvocationName].concat(ARGV));

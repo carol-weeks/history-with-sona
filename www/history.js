@@ -2,7 +2,7 @@
 // History With Sona: the courses, textbooks, quizzes, exams, study guide and progress.
 // Plain JavaScript with no screen code, so other versions of the app can share it.
 // Copyright (C) 2026 Carol and Josh (jhdrummer3).
-var APP_NAME = "History With Sona", VERSION = "1.6.0";
+var APP_NAME = "History With Sona", VERSION = "1.6.1";
 var PASS_QUIZ = 60, PASS_EXAM = 70;
 var COURSES = [];
 // Level 1 is first grade, 12 is twelfth grade, and 13 is college.
@@ -185,7 +185,7 @@ var HELP_TEXT = [
   H("How a course works"), P("Choose a course. Each course has a textbook with one chapter for every lesson. Read the chapter, then the lesson, and then take the lesson quiz. Get 60 percent or more to pass. At the end of the course, study with the Study Guide, and take the final exam. It has 10 questions in first and second grade, 15 in third to fifth grade, 20 in sixth to twelfth grade, and 25 in college. The courses for every level have 20. You need 70 percent. You can try again as often as you like."),
   H("The tabs"), P("Courses has the courses of your level. Textbooks has the books by themselves. Study Guide has the words, dates and facts to remember, your own notes, and practice quizzes. My Progress has your scores and badges. Sign In and Save Progress keeps your progress under your name. Settings has the voices, the text size and the colors."),
   H("Saving your progress"), P("Choose Sign In and Save Progress at the top of any page, or press Control S. If you are signed in, it saves at once and tells you. Your progress also saves by itself. If you are a guest, you can make a learner, or sign in to your name, and keep what you have done."),
-  H("Listening"), P("Pages are read aloud when they open. F6 pauses, and F6 again goes on. F7 goes back one paragraph, and F8 goes forward one. If you leave a textbook chapter, it remembers your place. Escape stops the voice. Press Escape again to go back a page."),
+  H("Listening"), P("Pages are read aloud when they open. On a page with a list, such as the courses or the lessons, the voices say the whole list. Press Tab to stop the list and move to a choice. In a chapter or a lesson, F6 pauses, and F6 again goes on. F7 goes back one paragraph, and F8 goes forward one. If you leave a textbook chapter, it remembers your place. Escape stops the voice. Press Escape again to go back a page."),
   H("Quizzes and exams"), P("Press the number of an answer, 1 to 4, or 1 to 3 in the youngest grades, or move to an answer with Tab and press Enter. F5 says the question again. In a lesson quiz you hear at once if you were right, and why. In a final exam you hear your score at the end, with every question you missed and the right answer."),
   H("All the keys"), P("F1 is help. F2 turns the voices on or off. F3 turns sound effects on or off. F5 repeats. F6 pauses or goes on. F7 is back, and F8 is forward. Control with 1 to 6 opens a tab. Control S saves your progress. Control Q closes the app. Tab and Shift Tab move. Enter or Space chooses. Escape stops the voice, or goes back."),
   H("With a screen reader"), P("Every page is made of real headings, text and buttons. If you would rather hear only your screen reader, press F2 to turn the voices off."),
