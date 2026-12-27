@@ -1,0 +1,424 @@
+= braille | The History of Braille | How six dots opened the world of reading, from Paris to the braille display. | 6 all
+== Before Braille
+> A world without books
+Before braille, most blind people had no way to read or write by themselves. Some learned by listening, and some became great poets, singers and teachers. But if you wanted to know what was in a book or a letter, someone had to read it to you. Most blind children never went to school. Many families were poor, and many blind people had to beg.
+> A school in Paris
+In 1784 a Frenchman, Valentin Hauy, began to teach a blind boy named Francois Lesueur, who had been begging at a church door. Hauy had seen people laugh at blind men who were made to act like fools at a fair. It made him angry. He wanted to show that blind people could learn. His school in Paris was the first of its kind in the world.
+> Big, slow letters
+Hauy made books with raised print letters. Wet paper was pressed hard onto large metal letters, so that their shapes stood up. Students could feel them, but it was slow. The curves of print are made for eyes, not for fingers. The books were huge and heavy, and the school had only a few of them. And there was one more problem. Students could read a little this way, but they could not easily write.
++ Goal: explain how blind people learned before braille, and what was wrong with raised print.
++ Raised print was a real step forward. It proved that fingers can read. But it was made by sighted people, who began with what they knew: the look of letters.
++ A good reading system has to do two jobs. It must let you read what others wrote, and it must let you write for yourself.
++ Try it: put a coin in your hand and feel the letters on it. How many can you read with one finger? Now think about a whole book like that.
+* Valentin Hauy | The man who began the first school for blind children
+* Raised print | Ordinary letters pressed into paper so that they can be felt
+* Francois Lesueur | The first student of the Paris school
+* Literacy | Being able to read and write
+@ 1784 | Hauy begins to teach blind students in Paris
+@ 1786 | Hauy prints a book in raised letters
+? What did Valentin Hauy begin in Paris? | A school for blind children | A church | A circus | A hospital for soldiers | It was the first of its kind.
+? What did Hauy want to show? | That blind people could learn | That books were too long | That Paris was rich | That print was old | He had seen blind men being laughed at.
+? What was raised print? | Print letters that could be felt | A kind of cloth | A code of sounds | A loud voice | Wet paper was pressed onto metal letters.
+? Why was raised print slow to read? | Print shapes are made for eyes, not fingers | It was written in Greek | The letters were too small to feel | It had no words | The curves are hard to tell apart by touch.
+? What could students not easily do with raised print? | Write for themselves | Hold a book | Hear a story | Go to school | A good system must work for writing, too.
+== The Boy from Coupvray
+> A workshop accident
+Louis Braille was born on January 4, 1809, in Coupvray, a village about twenty miles east of Paris. His father, Simon-Rene, made harnesses and saddles for horses. When Louis was three, he was playing in the workshop with a sharp tool, and it hurt his eye. The eye became infected, and the infection spread to the other one. No doctor then could stop it. By the time he was five, he was completely blind.
+> A family that believed in him
+His parents did not hide him away. His father made him a cane, and Louis learned to find his way around the village. It is said that his father also hammered nails into wood in the shape of letters, so that the boy could feel the alphabet. The village priest gave him lessons. Then he went to the village school with the other children, and he was one of the best students there, just by listening.
+> Off to Paris
+When Louis was ten, he won a place at the Royal Institute for Blind Youth in Paris, the school that Hauy had begun. He went there in February of 1819. The building was old, damp and cold, and the food was poor. But there were friends, lessons and music. Louis learned the piano and the cello. Later he played the organ in churches in Paris. He read every raised book the school had, and he wanted more.
++ Goal: tell how Louis Braille lost his sight, and what helped him to learn.
++ Many retellings say which tool it was. Most call it an awl, a sharp point for making holes in leather. Remember that shape, for a pointed tool is also what writes braille by hand.
++ Notice who helped: parents, a priest, a village teacher and a school. Talent needs a chance.
++ Try it: listen to one page of a book, and then tell it back to someone. That is how Louis did his schoolwork at first.
+* Coupvray | The village in France where Louis Braille was born
+* Awl | A sharp, pointed tool for making holes in leather
+* Harness | The straps that a horse wears to pull a load
+* Royal Institute for Blind Youth | The Paris school that Louis Braille went to
+@ 1809 | Louis Braille is born in Coupvray
+@ 1812 | A tool in the workshop hurts his eye
+@ 1819 | Louis goes to school in Paris
+? How did Louis Braille lose his sight? | An accident with a sharp tool, and then an infection | He was born blind | A fall from a horse | A fire | He was only three when it happened.
+? What was his father's work? | Making harnesses and saddles | Printing books | Baking bread | Teaching music | The accident was in his workshop.
+? How old was Louis when he went to school in Paris? | Ten | Three | Twenty | Forty | It was in 1819.
+? What instrument did Louis play in churches in Paris? | The organ | The drum | The harp | The trumpet | He also learned the piano and the cello.
+? How did Louis learn at the village school? | By listening | With braille books | With a computer | By reading ink with a lens | He was one of the best students.
+== Six Dots
+> Night writing
+Charles Barbier had been an officer in the French army. He invented a code of raised dots and dashes. It is often said that he meant it for soldiers who had to read orders in the dark, and it was called night writing. He brought it to the school in Paris in about 1821. The students liked the dots, for dots are easy to feel. But the code stood for sounds, not letters. It had no spelling, no numbers and no music. And a sign could be up to twelve dots, too tall for one fingertip.
+> A teenager finds the answer
+Louis was about twelve. He worked on the idea at night and on his vacations, pricking dots into paper again and again. By 1824, when he was only fifteen, he had it. He made the sign small, just six dots, two across and three down. It fits under one finger. And each sign stood for a letter, so a blind person could spell just as a sighted person does. In 1829 he published a book that explained his system, with signs for music, too.
+> How it works
+The dots have numbers. On the left, from the top, are 1, 2 and 3. On the right are 4, 5 and 6. The letter A is dot 1. B is dots 1 and 2. C is dots 1 and 4. The first ten letters use only the top four dots. The next ten are the same signs with dot 3 added. That makes the pattern easy to learn. The letter W stands outside the pattern, because French at that time hardly used it.
++ Goal: explain how Louis Braille changed Barbier's idea, and how a braille cell is made.
++ Louis did not start from nothing. He took a good idea and asked what was wrong with it. Many inventions happen in just that way.
++ Six dots can make 63 patterns, not counting the empty cell. That is enough for letters, commas, numbers and music.
++ To write by hand, you use a slate, which is a frame with small windows, and a stylus, which is a pointed tool. You press the dots from the back of the paper, so you write from right to left. When you turn the page over, you read from left to right.
++ Try it: use an egg carton with six cups and some balls or socks. Make A, B and C. Then make the first letter of your name.
+* Cell | The space of six dots that makes one braille sign
+* Charles Barbier | The former officer who invented a code of raised dots
+* Slate | A frame with small windows for writing braille by hand
+* Stylus | The pointed tool that presses the dots
+@ 1821 | Barbier's code comes to the Paris school
+@ 1824 | Louis Braille, fifteen years old, works out his system
+@ 1829 | He publishes a book about it
+? What did Barbier's signs stand for? | Sounds | Letters | Animals | Colors | So it could not teach spelling.
+? What was wrong with the size of Barbier's signs? | They were too tall for one fingertip | They were too small | They were made of glass | They could not be felt | A sign could be up to twelve dots.
+? How old was Louis when he had worked out his system? | Fifteen | Five | Thirty | Sixty | It was in 1824.
+? Which dots make the letter B? | Dots 1 and 2 | Dot 6 | Dots 3 and 6 | All six dots | The letter A is dot 1 alone.
+? Why does the letter W not follow the pattern? | French hardly used it at that time | Louis did not like it | It was too wide | Barbier owned it | The other letters come in neat groups.
+== The Fight for the Dots
+> Loved and unwelcome
+The students loved the new writing. At last they could take notes, write letters and copy music. Louis became a teacher at the school, and his students called him kind and patient. But some sighted teachers did not like a writing that they could not read by eye. They said that it would cut blind people off from everyone else. In the 1840s the school went back to raised print for a time. Accounts say that dotted books were taken away. The students went on using braille in secret, with whatever sharp thing they could find.
+> The dots win in Paris
+In 1844 the school opened a new building, and braille was shown to the public there. One student wrote down a text as it was read aloud. Another, who had not heard it, read it back from the dots. People were amazed. Louis was already very ill with tuberculosis, a disease of the lungs. He had invented more, too: a way to write print letters with dots, so that blind people could write to sighted friends. His friend Pierre Foucault, who was also blind, built a machine for it.
+> After his death
+Louis Braille died on January 6, 1852, two days after he turned 43. The newspapers of Paris took no notice. Two years later, in 1854, his system became the official one at the school. In 1878 a meeting in Paris backed it for use in other countries. In 1952, a hundred years after his death, France moved his body to the Pantheon, where its greatest people are buried. Helen Keller was there and spoke in French. His hands, by the wish of his village, were to stay in Coupvray.
++ Goal: explain why some people fought against braille, and how it won.
++ Ask who decides. The people who used braille every day were sure that it worked. The people who did not need it had the power to say no.
++ The test in 1844 was clever. It did not argue. It showed.
++ Try it: test it the same way. If you know braille, have a friend say a sentence for you to write, and let a second braille reader read it. If you do not, plan how you would prove that a new code works.
+* Tuberculosis | A disease of the lungs that killed Louis Braille
+* Pierre Foucault | The blind inventor who built a writing machine with Louis Braille
+* Pantheon | The building in Paris where France honors its greatest people
+* Official | Accepted by the people in charge
+@ 1844 | Braille is shown to the public in Paris
+@ 1852 | Louis Braille dies
+@ 1854 | Braille becomes official at the Paris school
+@ 1952 | He is honored in the Pantheon
+? Why did some sighted teachers dislike braille? | They could not read it by eye | It was too loud | It cost too much gold | It came from England | They said it would set blind people apart.
+? What did students do when braille was not allowed? | They used it in secret | They gave it up | They left France | They went to court | They knew that it worked.
+? How was braille proved to the public in 1844? | One student wrote a text and another read it back | A king ordered it | A teacher gave a speech | A machine printed it | The second student had not heard the text.
+? When did braille become official at the school? | Two years after Louis died | When he was fifteen | Before he was born | In 1952 | Louis died in 1852.
+? Who spoke in Paris when Braille was honored in 1952? | Helen Keller | Ray Charles | Charles Barbier | Valentin Hauy | She spoke in French.
+== The War of the Dots
+> Too many codes
+Braille came to the United States in about 1860, to the school for the blind in St. Louis, Missouri. But other people had other ideas. William Bell Wait, the head of the school in New York, made New York Point. Its signs were two dots tall and from one to four dots wide. Joel Smith, a blind teacher in Boston, made American Braille, which gave the signs with the fewest dots to the most common letters. Some schools still used raised print. A person who wanted to read everything had to learn several codes. Helen Keller learned five kinds of raised reading.
+> The hearings
+Blind people grew tired of it. Money for books was wasted, for the same book was made again and again in different codes. In 1909 the school board of New York City held hearings about which code to use in its classes. People argued fiercely. Helen Keller wrote in favor of braille. The board chose braille. New York Point slowly died out.
+> One code for English
+American readers still did not use the same braille as the British. In the years after 1918 American schools moved to a code closer to the British one. In 1932 people from both sides agreed on Standard English Braille. Now a blind person in Chicago could read a book from London. A long quarrel, which people called the War of the Dots, was over.
++ Goal: explain why there were many codes, and why one was better.
++ Each code had good points. New York Point saved paper, and American Braille was quick to write. But the best code is often the one that everyone shares.
++ Listen for who was in the room. More and more, blind people themselves spoke up at the meetings. They were the ones who had to live with the answer.
++ Try it: think of two chargers or two apps that do not work together. Who loses? How could people agree on one?
+* New York Point | A dot code two dots tall, made by William Bell Wait
+* Joel Smith | The blind teacher who made American Braille
+* War of the Dots | The long quarrel over which dot code to use
+* Standard English Braille | The code that American and British readers agreed on in 1932
+@ About 1860 | Braille is taught at the school in St. Louis
+@ 1909 | The New York hearings choose braille
+@ 1932 | Standard English Braille is agreed on
+? Where in the United States was braille first taught? | St. Louis | Hollywood | Miami | Denver | It was in about 1860.
+? What was New York Point? | Another dot code | A lighthouse | A street | A newspaper | William Bell Wait made it.
+? Why was it bad to have many codes? | The same books had to be made again and again | There were too many dots in the world | Children liked it | Ink ran out | Readers had to learn several codes.
+? What did the New York school board choose in 1909? | Braille | Raised print | New York Point | Sign language | Helen Keller had written in favor of it.
+? What was agreed on in 1932? | One braille code for English readers on both sides of the ocean | A new school | An end to braille | A law about paper | It was called Standard English Braille.
+== Braille in Our Time
+> Machines that write dots
+In 1892 Frank Hall, the head of the school for the blind in Illinois, showed a braille writer with six keys, one for each dot. In 1951 the Perkins Brailler came on the market. David Abraham, a teacher at the Perkins School, had designed it, and it was so strong that many old ones still work. Abraham Nemeth, a blind professor, made a braille code for mathematics. Then came computers. From about 1980 people could use refreshable displays, with small pins that move up and down to make each line of braille.
+> Braille around the world
+Braille is not a language. It is a way to write any language. There is braille for Spanish, Arabic, Hindi, Chinese, Japanese and many more. There is braille for music and for numbers. In 2016 the United States began to use Unified English Braille, the same code that is used in Britain, Australia and other lands. January 4, the birthday of Louis Braille, is World Braille Day.
+> Is braille still needed?
+Books on records came in the 1930s, and now phones and computers talk. Some people thought that braille would die, and fewer children were taught it. Blind people fought back. They said that listening is good, but reading shows you how words are spelled, where commas go and how a page is built. Many studies link early braille with better reading and with jobs. A law of 1997 told schools to teach braille to blind children unless it is shown that a child does not need it. You can find braille today on elevators, medicine boxes, bank machines and playing cards.
++ Goal: explain how braille changed with new machines, and why people still use it.
++ Talking and touching are not enemies. A braille display can show in dots what a screen reader says aloud. Many people use both.
++ There are two main ways to write English braille. In one, each word is spelled out. In the other, called contracted braille, short signs stand for common words or parts of words, such as the and ing.
++ It is never too late. Many adults who lose their sight learn braille, and even a little is useful for labels, cards and phone numbers.
++ Try it: find three places near you where there is braille, or where there should be.
+* Perkins Brailler | A strong braille writing machine sold since 1951
+* Abraham Nemeth | The blind professor who made a braille code for mathematics
+* Refreshable display | A machine with moving pins that show braille
+* Contracted braille | Braille with short signs for common words and parts of words
+@ 1892 | Frank Hall shows his braille writer
+@ 1951 | The Perkins Brailler is sold
+@ 2016 | Unified English Braille begins in the United States
+? How many keys for dots did Hall's braille writer have? | Six | Twenty-six | One | Ninety | There was one for each dot.
+? What did Abraham Nemeth make? | A braille code for mathematics | The first school | A guide dog school | A talking book | He was a blind professor.
+? Is braille a language? | No, it is a way to write any language | Yes, it is spoken in France | Yes, it is a kind of Latin | No, it is only for music | There is braille for Arabic, Chinese and many more.
+? What happens on January 4? | World Braille Day | The end of the War of the Dots | The Paris school closes | Helen Keller's birthday | It is the birthday of Louis Braille.
+? What does reading braille show that listening may not? | Spelling and commas | The voice of the writer | The weather | The price | Many people use both ways.
+= keller | The History of Helen Keller | Her childhood, her teacher, her college years, her fight for justice and her travels. | 6 all
+== A Child in the Dark and the Silence
+> Tuscumbia, Alabama
+Helen Keller was born on June 27, 1880, in Tuscumbia, a small town in Alabama. The family home was called Ivy Green. Her father, Arthur, had been a captain in the army of the South in the Civil War and ran a newspaper. Her mother, Kate, was well read and loved her garden. When Helen was nineteen months old, she had a high fever. The doctor thought that she would die. She lived, but she could no longer see or hear. No one knows for sure what the illness was.
+> Signs of her own
+Helen was not without thoughts. She made up signs, about sixty of them. If she wanted bread, she acted as if she were cutting a slice. She knew people by the feel of their clothes and faces. Her playmate was Martha Washington, the young daughter of the family's cook, a Black girl who understood her signs. But Helen often could not make herself understood, and then she kicked and screamed. She once locked her mother in the pantry and laughed as she felt the pounding on the door.
+> Looking for help
+Some relatives said that she should be sent away. Her mother would not have it. She had read a book by Charles Dickens about Laura Bridgman, a deafblind girl who had learned to read at the Perkins school in Boston many years before. In 1886 Helen's father took her to a doctor in Baltimore, who sent them to Alexander Graham Bell. Bell, the inventor of the telephone, was also a teacher of deaf people. He told them to write to Perkins and ask for a teacher.
++ Goal: tell what Helen's life was like before she had a teacher.
++ Deafblind means that a person has lost much or all of both hearing and sight. Many deafblind people can see or hear a little. Helen could do neither.
++ Laura Bridgman is often forgotten. She learned words by touch in 1837, fifty years before Helen. Her story opened the door for Helen's.
++ Helen grew up in the South after slavery. Later she would speak out against the way that Black people were treated, even though it upset people in her home state.
++ Try it: make up signs for three things: water, tired and thank you. Use them with a friend, with no words.
+* Tuscumbia | The town in Alabama where Helen Keller was born
+* Ivy Green | The Keller family home
+* Laura Bridgman | A deafblind girl who learned at Perkins long before Helen
+* Deafblind | Having lost much or all of both hearing and sight
+@ 1880 | Helen Keller is born
+@ 1882 | An illness takes her sight and hearing
+@ 1886 | The Kellers meet Alexander Graham Bell
+? How old was Helen when she became ill? | Nineteen months | Ten years | One day | Seven years | The doctor thought that she would die.
+? How did Helen ask for bread? | She acted as if she were cutting a slice | She wrote a note | She said the word | She rang a bell | She had about sixty signs of her own.
+? Who was Martha Washington in Helen's story? | Her playmate, the cook's daughter | The wife of a president | Her teacher | Her aunt | She understood Helen's signs.
+? What gave Helen's mother hope? | A book that told about Laura Bridgman | A dream | A letter from the king | A song | Charles Dickens had written it.
+? Who told the Kellers to write to Perkins? | Alexander Graham Bell | Mark Twain | Louis Braille | Thomas Edison | He was a teacher of deaf people as well as an inventor.
+== The Teacher
+> Anne Sullivan
+Anne Sullivan was born in 1866 to poor Irish immigrants in Massachusetts. An eye disease made her nearly blind when she was small. Her mother died, and her father left. She and her little brother Jimmie were sent to a poorhouse in Tewksbury, where he soon died. When a group of visitors came, she cried out to them that she wanted to go to school. She entered Perkins at fourteen, not able to read or write. Operations gave her back part of her sight. In 1886 she finished first in her class.
+> A hard beginning
+On March 3, 1887, Anne came to Tuscumbia. She was twenty years old. Helen was six. Anne gave her a doll and spelled doll into her hand with finger letters. Helen copied the shapes, but did not know that they meant anything. At meals Helen took food from everyone's plate. When Anne stopped her, there was a long battle. On another day Helen knocked out one of Anne's teeth. Anne asked to live alone with Helen for a while in a small house nearby. There Helen began to trust her.
+> Water
+On April 5, 1887, they went to the pump house. Anne held Helen's hand under the cool water and spelled water into the other hand, first slowly and then fast. Helen stood still. Suddenly she understood that the shapes in her hand were the name of the cool thing that was flowing over it. Everything had a name! She learned about thirty words before the day was over. One of them was teacher. That was what she called Anne for the rest of her life.
++ Goal: explain how Anne Sullivan taught Helen her first words.
++ The spelling into the hand is called the manual alphabet, or fingerspelling. Each letter is a shape made with the fingers. A deafblind person can feel the shapes.
++ Anne talked to Helen in whole sentences in her hand all day long, as people talk to a baby. She did not wait for Helen to know every word.
++ Remember that Anne had been a disabled child in a terrible place. She knew what it meant to be written off.
++ Try it: draw the letters of a word with your finger in a friend's palm. Can your friend read it without looking?
+* Anne Sullivan | The teacher who came to Helen in 1887
+* Poorhouse | A place where people with no money were sent to live
+* Manual alphabet | Letters made with the shapes of the fingers
+* Pump house | The place where Helen understood her first word
+@ 1866 | Anne Sullivan is born
+@ March 3, 1887 | Anne comes to Tuscumbia
+@ April 5, 1887 | Helen understands the word water
+? Where did Anne Sullivan live as a child after her mother died? | In a poorhouse | In a palace | On a ship | In Paris | Her brother Jimmie died there.
+? What did Anne cry out to the visitors? | That she wanted to go to school | That she was hungry | That she could sing | That she was lost | She went to Perkins at fourteen.
+? How did Anne give words to Helen? | She spelled them into her hand | She wrote them on a board | She shouted them | She drew pictures | She used the manual alphabet.
+? What did Helen understand at the pump? | That everything has a name | That water is cold | That Anne was angry | That it was raining | The shapes in her hand meant the water.
+? What did Helen call Anne all her life? | Teacher | Captain | Mother | Doctor | It was one of the first words she learned.
+== School, College and a Book
+> Learning everything
+Soon Helen could read raised print and braille, and she wrote letters with a pencil and a grooved board. In 1888 she and Anne went to Boston, to Perkins. For the first time she met other children who knew the finger alphabet. When she was ten, she took lessons in speech. She learned to follow what people said by putting her fingers on their lips, nose and throat. She spoke, but strangers found it hard to understand her. She was sorry about that all her life.
+> The Frost King
+When she was eleven, Helen wrote a story, The Frost King, as a gift for the head of Perkins. It was printed. Then someone noticed that it was very much like a story by another writer, Margaret Canby. It must have been read to Helen years before, and she had forgotten it. She was questioned by a group of teachers without Anne beside her. She cried that night as few children have cried, she wrote later. For a long time she was afraid that her thoughts were not her own. Miss Canby herself was kind about it.
+> Radcliffe College
+Helen wanted to go to college, and in 1900 she was admitted to Radcliffe, the women's college beside Harvard. Few of her books were in braille. Anne sat beside her in class and spelled the lectures into her hand, and read to her for hours, though it hurt her own weak eyes. While she was a student, Helen wrote The Story of My Life. It came out in 1903 and has been translated into many languages. In 1904 she finished with honors, the first deafblind person to earn a Bachelor of Arts degree.
++ Goal: describe how Helen studied, and what made it hard.
++ In college Helen could not take notes during class, for her hands were busy listening. She wrote down what she remembered when she got home. For examinations she used a typewriter.
++ Her friend Mark Twain was angry about the Frost King affair. He wrote to her that nearly all ideas are secondhand. He also got a rich friend, Henry Rogers, to help pay for college.
++ Try it: listen to a talk or a radio program for ten minutes without taking notes. Then write down all you remember.
+* The Frost King | The story that brought young Helen into trouble
+* Radcliffe | The women's college where Helen studied
+* The Story of My Life | The book that Helen wrote as a student
+* Mark Twain | The famous writer who was Helen's friend
+@ 1888 | Helen goes to Perkins in Boston
+@ 1903 | The Story of My Life is published
+@ 1904 | Helen finishes college with honors
+? How did Helen follow speech? | With her fingers on the speaker's lips, nose and throat | With a telephone | By watching | With a bell | Her hands did the listening.
+? What was the trouble with The Frost King? | It was like a story she had once been read and forgotten | It was too long | It was rude | It was never finished | She was only eleven.
+? How did Helen hear the lectures in college? | Anne spelled them into her hand | She read them on a screen | She had a hearing aid | A machine wrote them in braille | It was tiring for Anne's weak eyes, too.
+? What did Helen write while she was in college? | The Story of My Life | A cookbook | A play about Paris | A song book | It came out in 1903.
+? What was Helen the first deafblind person to do? | Earn a Bachelor of Arts degree | Ride a train | Learn braille | Write a letter | She finished in 1904.
+== Speaking Her Mind
+> Why are people blind?
+After college Helen began to ask why so many poor people went blind. She learned that many babies lost their sight from an infection at birth that could be prevented with cheap eye drops. It was passed on by a disease that polite people did not mention. She wrote about it in a magazine for women in 1907, which took courage. She also learned that workers were blinded in unsafe factories. She decided that poverty was often the real cause of blindness.
+> A radical
+In 1909 she joined the Socialist Party, which wanted the wealth of the country to be shared by those who work. She marched and wrote for votes for women. She spoke against the First World War. She supported the NAACP, which fought for the rights of Black Americans, and in 1920 she helped to start the American Civil Liberties Union, which defends free speech. Newspapers that had praised her now said that she did not understand politics because of her disabilities. She answered them sharply. The editor of one paper, she said, was socially blind and deaf.
+> A hard page
+Not everything that she wrote was just. In 1915 a doctor in Chicago let a badly disabled baby die, and Helen defended him in print. Such ideas belonged to eugenics, a false science that said that some people should not live or have children. Many famous people believed in it at that time. In later years she moved away from that view. The next year, 1916, she herself wished to marry Peter Fagan, a young man who worked for her. Her family put a stop to it. They thought that a woman like her should not marry.
++ Goal: describe what Helen Keller fought for, and think honestly about where she was wrong.
++ Most children's books stop at the water pump, when Helen was six. She lived to be 87. Ask yourself why the rest is so often left out.
++ When people agreed with Helen, they called her wise. When they did not, they said that she could not know. Many disabled people still meet that trick today.
++ We can admire a person and still say, here she was wrong. That is fairer than making her a saint.
++ Think about it: the family stopped Helen from marrying. Who should have decided?
+* Socialist Party | A party that wanted wealth to be shared by those who work
+* American Civil Liberties Union | A group that defends free speech and other rights
+* Eugenics | A false science that said some people should not live or have children
+* Peter Fagan | The young man whom Helen wished to marry
+@ 1909 | Helen joins the Socialist Party
+@ 1916 | Her family stops her marriage
+@ 1920 | She helps to start the American Civil Liberties Union
+? What did Helen learn about blindness in babies? | Much of it could be prevented | It came from reading | It was caused by cold | Nothing could be done | Cheap eye drops could stop the infection.
+? What did Helen think was often the real cause of blindness? | Poverty | Bad luck | Old age only | Too much light | Workers were hurt in unsafe factories, too.
+? What did some newspapers say when they did not like her politics? | That her disabilities kept her from understanding | That she was too young | That she was a spy | That she was right | She answered them sharply.
+? What did Helen defend in 1915 that we now see as wrong? | Letting a disabled baby die | Votes for women | Free speech | Eye drops | She later moved away from that view.
+? Why did Helen not marry Peter Fagan? | Her family put a stop to it | He went to sea | She did not like him | She was already married | It was in 1916.
+== On Stage and at Work
+> Making a living
+Fame did not pay the bills. Helen and Anne earned money by giving talks. Anne told how she had taught Helen, and then Helen spoke and answered questions. A young Scottish woman, Polly Thomson, came to help them in 1914 and stayed for the rest of her life. In 1919 they made a silent film, called Deliverance. It earned little. From 1920 they worked in vaudeville, stage shows with singers, jugglers and trained animals. Some people were shocked. Helen enjoyed it. She could feel the warmth and the movement of the crowd.
+> The American Foundation for the Blind
+In 1924 Helen began to work for the new American Foundation for the Blind. She traveled across the country, raised money, and spoke to lawmakers. She asked for schools, for jobs, for one braille code and for talking books. In 1925 she asked the Lions Clubs to become knights of the blind, and they have worked for blind people ever since. In 1935 the Social Security Act included money to help poor blind people. She had worked for such help.
+> Losing Teacher
+In Germany in 1933 the Nazis burned books that they hated, and one by Helen was among them. She wrote to the German students that they could burn her books, but that ideas would live on. By then Anne was almost fully blind. She died in October of 1936, with Helen holding her hand. They had been together for nearly fifty years. Many people thought that Helen could not go on without her. She did.
++ Goal: tell how Helen supported herself, and what she did for blind people.
++ On the stage people could ask Helen questions. Asked if she thought that women were men's equals or better, she liked to give quick and funny answers. She was witty, and audiences were often surprised.
++ Helen, Anne and Polly depended on one another. Helen's fame paid for the household. Being independent does not mean doing it all alone.
++ Try it: plan a two-minute talk that would make people want to help a cause you care about. What is your first sentence?
+* Vaudeville | Stage shows with many different short acts
+* Polly Thomson | The helper who came in 1914 and stayed for life
+* American Foundation for the Blind | The group for which Helen worked for more than forty years
+* Lions Clubs | A service group that Helen asked to help blind people
+@ 1924 | Helen begins her work for the American Foundation for the Blind
+@ 1925 | She speaks to the Lions Clubs
+@ 1936 | Anne Sullivan dies
+? What was vaudeville? | A stage show with many short acts | A braille code | A college | A kind of train | Helen enjoyed working in it.
+? Whom did Helen ask to become knights of the blind? | The Lions Clubs | The king of England | The army | The Boy Scouts | It was in 1925.
+? What did the Social Security Act of 1935 include? | Help for poor blind people | Free pianos | A new college | A film | Helen had worked for such help.
+? What did Helen tell the German students in 1933? | They could burn her books, but ideas would live on | She would come to visit | She agreed with them | They should buy more books | The Nazis had burned one of her books.
+? Who stayed with Helen after Anne died? | Polly Thomson | Laura Bridgman | Martha Washington | Peter Fagan | She had come to help in 1914.
+== Around the World
+> Japan and Hachiko
+In 1937 Helen went to Japan, where huge crowds came to hear her. She learned of Hachiko, a dog of the Akita breed, who had waited every day at a train station for his dead master. She said that she would love to have such a dog, and she was given a puppy named Kamikaze. He was the first Akita known to live in the United States. He soon died, and Japan sent his brother.
+> War and peace
+In the Second World War Helen visited soldiers in hospitals who had been blinded, deafened or hurt. She called it one of the greatest experiences of her life. In 1948 she went back to Japan and visited Hiroshima, the city destroyed by an atomic bomb in 1945. She touched the burned face of a man there. She wrote that she would fight against such bombs. From 1946 to 1957 she traveled to dozens of countries on five continents. She asked governments in South Africa, Egypt, India and Israel to open schools for blind and deaf people.
+> Her last years
+A play about her childhood, The Miracle Worker, opened in 1959, and a film followed in 1962. In 1961 Helen had a stroke and left public life. In 1964 President Lyndon Johnson gave her the Presidential Medal of Freedom. She died in her sleep at home in Connecticut on June 1, 1968, a few weeks before she would have been 88. Her ashes are in the National Cathedral in Washington, beside those of Anne and Polly. In 2003 Alabama put her on its quarter, with her name in braille.
++ Goal: tell about Helen's work in the world, and think about how we remember her.
++ The title The Miracle Worker means Anne, not Helen. Mark Twain had called Anne that. Yet many people think that it means Helen. What does that tell you?
++ Some disabled people are tired of hearing about Helen Keller as a perfect example. They say that it makes others feel that they must be amazing before they are respected. Helen herself asked for something plainer: work, schools and fair laws.
++ Try it: write three sentences about Helen Keller that do not mention the water pump.
+* Hachiko | The dog in Japan who waited for his dead master
+* Akita | A breed of dog from Japan
+* Hiroshima | The Japanese city destroyed by an atomic bomb
+* The Miracle Worker | The play and film about Anne and young Helen
+@ 1937 | Helen visits Japan for the first time
+@ 1948 | She visits Hiroshima
+@ 1964 | She receives the Presidential Medal of Freedom
+@ 1968 | Helen Keller dies
+? What was Helen given in Japan? | An Akita puppy | A horse | A gold watch | A ship | He was the first Akita known to live in the United States.
+? Whom did Helen visit in hospitals during the war? | Wounded soldiers | Film stars | Kings | Her cousins | She called it one of the greatest experiences of her life.
+? What did Helen promise after she had been in Hiroshima? | To fight against such bombs | To stay in Japan | To stop writing | To become a nurse | She had touched the face of a man who was burned.
+? What did Helen ask governments around the world for? | Schools for blind and deaf people | New railways | Money for herself | Statues | She traveled to dozens of countries.
+? Whom does the title The Miracle Worker mean? | Anne Sullivan | Helen Keller | Polly Thomson | President Johnson | Mark Twain had called her that.
+= raycharles | The History of Ray Charles | The blind boy from Florida who mixed gospel, blues, jazz and country, and changed music. | 6 all
+== A Boy in Greenville
+> Mother and son
+Ray Charles Robinson was born on September 23, 1930, in Albany, Georgia. When he was a baby, his mother, Aretha, took him to Greenville, a small town in north Florida. They were very poor. Even compared to other Black people in town, he said later, they were at the bottom of the ladder. Aretha washed clothes for a living. His father was mostly away. Another woman, Mary Jane, who had been married to his father, helped to raise him and spoiled him.
+> The piano at the Red Wing
+There was a small store and cafe in Greenville called the Red Wing. Its owner, Wylie Pitman, played boogie-woogie on an old piano. When little Ray heard it, he dropped what he was doing and ran in. Mr. Pitman put the boy on his lap and showed him how to pick out a tune with one finger. There was a jukebox, too, with blues and big bands. On Sundays there was singing in the Baptist church. On Saturday nights the radio played country music. Ray loved it all.
+> Loss
+When Ray was about five, his little brother George fell into a big washtub full of water. Ray tried to pull him out, but he was too small, and George drowned. Not long afterward Ray's eyes began to fail. By seven he was blind. Doctors later thought that the cause was glaucoma, a disease in which pressure harms the eye. His mother would not pity him. She made him wash, cook, sweep and chop wood. You have lost your sight, she told him, not your mind.
++ Goal: tell about Ray's early childhood, and what he learned from his mother.
++ Neighbors were shocked that Aretha let a blind boy chop wood. She knew that she would not always be there. She was teaching him to live without her.
++ In the 1930s the South was segregated. Black and white people had separate schools, churches and seats on the bus. Ray grew up under those rules.
++ Try it: listen for music for one day. Make a list of every kind you hear, as young Ray did.
+* Greenville | The small Florida town where Ray grew up
+* Wylie Pitman | The cafe owner who first showed Ray the piano
+* Glaucoma | A disease in which pressure harms the eye
+* Boogie-woogie | A fast blues piano style with a rolling left hand
+@ 1930 | Ray Charles Robinson is born in Albany, Georgia
+@ About 1935 | His brother George drowns
+@ 1937 | Ray is blind by the age of seven
+? Who first showed Ray how to play the piano? | Wylie Pitman | Quincy Jones | His father | A movie star | He owned the Red Wing cafe.
+? What work did Ray's mother do? | She washed clothes | She taught school | She sang in clubs | She drove a bus | They were very poor.
+? What happened to Ray's brother George? | He drowned in a washtub | He moved to Seattle | He became a doctor | He joined the band | Ray tried to save him.
+? What did his mother make Ray do after he lost his sight? | Chores such as chopping wood | Stay in bed | Give up music | Nothing at all | She wanted him to live on his own one day.
+? What kinds of music did Ray hear as a boy? | Blues, church songs, big bands and country | Only opera | Only marches | None | He loved it all.
+== School and the Road
+> St. Augustine
+In 1937 Ray was sent to the state school for deaf and blind children in St. Augustine, Florida. The state paid. It was about 160 miles from home. He cried for days. The school was segregated: Black children and white children had separate buildings, even though the blind children could not see each other's skin. Ray learned to read braille, to type, to make brooms and to carve wood. He became known as a singer and a piano player.
+> Music in the fingers
+He learned to read and write braille music. You cannot read braille notes and play them at the same time with the same hand. So he read a few bars with one hand while he played with the other, then changed hands, learned it by heart, and put it all together. His teachers gave him Bach, Mozart and Chopin. He wanted to play jazz. He also learned the clarinet, since he admired the band leader Artie Shaw. In his head he could write out music for a whole band, each part, and call the notes aloud for someone to write down.
+> Alone at fourteen
+In the spring of 1945 his mother died. He was fourteen, and he was so shocked that he could not cry or eat. An old woman in Greenville, Ma Beck, told him that his mother had wanted him to carry on. He did not go back to school for long. He went to Jacksonville to live with friends of the family and played wherever anyone would pay. Then he went to Orlando, where he sometimes had nothing to eat but sardines and crackers, and to Tampa, where he even played with a white country band.
++ Goal: explain how Ray learned music by touch and by ear.
++ Learning a piece by heart, bar by bar, takes time. But afterward you own it. Ray said that it trained his memory.
++ Ray did not use a cane or a guide dog. He listened to his footsteps and to echoes and remembered the way. Many blind people choose a cane or a dog, and those are good tools. Each person finds out what works.
++ Think about it: why was it foolish as well as cruel to segregate a school for blind children?
+* St. Augustine | The Florida city where Ray went to school
+* Segregated | Kept apart by race
+* Braille music | Notes written in raised dots
+* Artie Shaw | The band leader who made Ray want to play the clarinet
+@ 1937 | Ray enters the school in St. Augustine
+@ 1945 | His mother dies, and he begins to work as a musician
+? Where did Ray go to school? | The state school for deaf and blind children in St. Augustine | Harvard | A school in Paris | A school in Seattle | He went there in 1937.
+? How did Ray read braille music at the piano? | He read with one hand and played with the other, then learned it by heart | He read with his feet | A friend sang it | He never read music | He learned it a few bars at a time.
+? What made the school unfair? | Black and white children were kept apart | There was no music | It was only for girls | It was too close to home | It was segregated.
+? What did Ma Beck tell Ray? | His mother had wanted him to carry on | He should give up | He should learn to cook | He must go to Georgia | He was fourteen and in shock.
+? What could Ray do in his head? | Write music for a whole band | Print books | Draw maps of the moon | Talk to animals | He called out each part for someone to write down.
+== From Seattle to Soul
+> As far away as possible
+In 1948 Ray wanted a new start. It is told that he asked a friend to find the big city on the map that was farthest from Florida. It was Seattle. He took a bus across the whole country. He was seventeen. There he formed a trio, and he became friends with a boy of about fifteen who wanted to write music, Quincy Jones. Ray showed him how to write for horns. Quincy Jones became one of the most famous music producers in the world, and the two stayed friends for life. In 1949 Ray had his first hit, Confession Blues.
+> A voice of his own
+Ray dropped his last name, for there was already a famous Ray Robinson, the boxer Sugar Ray. At first he sang like Nat King Cole, smooth and soft. People liked it, but he began to ask who knew his own name. In 1952 the company Atlantic Records signed him. The men there let him try things. He began to sing as people sang in church, with shouts and cries, but about love and trouble.
+> Soul is born
+In 1954 he recorded I Got a Woman. It had the feel of a gospel song with the words of the blues. It was a big hit. Some church people were angry. They said that he was mixing God's music with the devil's. Ray said that he was only being himself. That mix came to be called soul music. In 1959 came What'd I Say. He had made it up on stage one night when the band had run out of songs and still had time to fill. His singers, the Raelettes, answered him line by line, as a church answers a preacher. Some radio stations would not play it. It sold a million copies.
++ Goal: explain what soul music is, and how Ray Charles helped to make it.
++ In call and response one voice sings a line and others answer. It came from Africa with enslaved people, lived on in work songs and churches, and is at the heart of soul.
++ Ray learned by copying others first. That is a good way to begin. The hard part is to stop.
++ Try it: listen to a gospel song and a blues song, and then to I Got a Woman. What came from each?
+* Quincy Jones | Ray's friend from Seattle who became a famous producer
+* Atlantic Records | The company that signed Ray in 1952
+* Soul music | A mix of gospel sound and the blues
+* Raelettes | The women singers who worked with Ray
+@ 1948 | Ray goes to Seattle
+@ 1954 | He records I Got a Woman
+@ 1959 | What'd I Say is a hit
+? Why did Ray choose Seattle? | It was far away from Florida | His mother lived there | It had a school for the blind | He had won a ticket | He wanted a new start.
+? Why did Ray drop the name Robinson? | There was a famous boxer named Sugar Ray Robinson | It was hard to spell | A judge told him to | It was not his real name | So he became Ray Charles.
+? What did Ray mix to make soul? | Gospel sound and the blues | Opera and marches | Polka and jazz | Drums and silence | I Got a Woman was an early example.
+? Why were some church people angry? | He used the sound of church music for songs about love | He sang too softly | He did not play the organ | He sang in French | Ray said that he was being himself.
+? How did What'd I Say begin? | Ray made it up on stage to fill time | It was an old school song | Quincy Jones sold it to him | It was written for a film | The band had run out of songs.
+== Georgia and Country Songs
+> A better deal
+In 1959 Ray left Atlantic for a larger company, ABC. He was a careful businessman. He asked for something that very few artists had, and hardly any Black artist: in time he would own the master recordings, the originals from which all copies are made. That meant that he would go on earning from his work. Later he had his own studio and office building in Los Angeles. He knew the machines there by touch and mixed his own records.
+> Georgia on My Mind
+In 1960 he recorded Georgia on My Mind. The song was thirty years old then. Hoagy Carmichael had written the music, and Stuart Gorrell the words. Ray's driver had heard him humming it in the car and told him to record it. It went to number one and won Grammy Awards. The next year Hit the Road Jack, by Percy Mayfield, went to number one, too. The singer Margie Hendrix gives as good as she gets on it.
+> Country music, his way
+In 1962 Ray told his company that he wanted to make an album of country songs. People warned him that he would lose his fans. Country was thought to be music for white people. He remembered the radio on Saturday nights in Greenville. Modern Sounds in Country and Western Music, with strings and a big band, became one of the best-selling records of the year. I Can't Stop Loving You was number one for five weeks. The record brought country songs to people who had never listened to them, and it showed that music does not belong to one color.
++ Goal: explain why the deal with ABC and the country album mattered.
++ The words of country songs, Ray said, were plain and about real life, much like the blues. He listened for what is the same where others heard only what is different.
++ Owning your work is a kind of freedom. Many great Black musicians of his time died poor, while companies grew rich on their songs.
++ Try it: take a song you know well and sing it in another style, slow, fast, sad or funny. What changes?
+* Master recording | The original from which all copies of a record are made
+* Hoagy Carmichael | The composer of Georgia on My Mind
+* Percy Mayfield | The songwriter of Hit the Road Jack
+* Grammy Award | A famous prize for recorded music
+@ 1960 | Ray records Georgia on My Mind
+@ 1961 | Hit the Road Jack is number one
+@ 1962 | His country album is a great success
+? What did Ray ask for in his deal with ABC? | To own his master recordings in time | A new car | A house in Paris | Free braille books | Very few artists had such a deal.
+? Who wrote the music of Georgia on My Mind? | Hoagy Carmichael | Ray Charles | Percy Mayfield | Artie Shaw | The song was thirty years old when Ray recorded it.
+? Why did people warn Ray about the country album? | They thought he would lose his fans | Country songs were banned | He could not sing | It cost nothing | It became a great success.
+? How did Ray know country music? | He had heard it on the radio as a boy | He learned it in Seattle | He read about it | Quincy Jones taught it to him | It was on Saturday nights in Greenville.
+? How did Ray work in his own studio? | He knew the machines by touch and mixed records himself | He only sang there | He never went in | He used a guide dog | He was a careful businessman.
+== Justice and Trouble
+> The show in Augusta
+In March of 1961 Ray was to play in Augusta, Georgia. He heard from students that the dance floor would be only for white people, and that Black people would have to sit upstairs. He refused to play and left. The promoter took him to court, and Ray had to pay several hundred dollars for breaking his contract. That same year he played for a mixed audience in Memphis, Tennessee, where everyone could sit where they liked. He also gave money to the movement of Dr. Martin Luther King Junior.
+> A story that is not quite true
+The film Ray, from 2004, says that Georgia banned him for life after that, and later said that it was sorry. Newspaper people in Georgia looked for proof of a ban and found none. The canceled show and the court case are real. The ban seems to have been made up for the film. In 1979 he sang Georgia on My Mind before the lawmakers of Georgia, and they made it the official state song. That part is true, and it is a good enough story by itself.
+> The drug
+When he was a teenager, Ray began to take heroin, a very dangerous drug that takes over a person's life. He used it for about seventeen years. In 1964 he was arrested at the airport in Boston. He could have gone to prison. In 1965 he went into a hospital in California and stopped. He did not play concerts for about a year. The judge had him tested, found that he was clean, and let him stay free under watch. Ray never went back to heroin. His family had paid a price as well. He had twelve children, was often away, and both of his marriages ended.
++ Goal: tell the truth about a hero: his courage, his mistakes, and what the movies change.
++ How do we check a film? Look for something written at the time, such as a newspaper or a court paper. If no one can find it, say so.
++ Refusing to play cost Ray money. It showed that an artist has power, and that he can use it.
++ If you or someone you know has trouble with drugs, tell a person you trust or a doctor. Ray needed help to stop, too.
++ Think about it: why might the makers of a film invent a ban? Does it make the true story stronger or weaker?
+* Augusta | The Georgia city where Ray refused to play in 1961
+* Promoter | A person who sets up and sells a show
+* Heroin | A very dangerous drug that takes over a person's life
+* State song | A song chosen by law to stand for a state
+@ 1961 | Ray refuses to play for a segregated crowd
+@ 1965 | He goes into a hospital and gives up heroin
+@ 1979 | Georgia on My Mind becomes the state song
+? Why did Ray refuse to play in Augusta? | The crowd was to be segregated | He was ill | The piano was broken | It was too far | Students had told him about it.
+? What did it cost him? | He had to pay for breaking his contract | He lost his voice | He lost his house | Nothing at all | The promoter took him to court.
+? What part of the film's story has no proof? | That Georgia banned him for life | That he canceled the show | That there was a court case | That he sang in 1979 | Newspaper people looked and found nothing.
+? What did Ray do in 1965? | He went into a hospital and stopped taking heroin | He left music for good | He moved to France | He went to college | He never went back to the drug.
+? What did Georgia do in 1979? | It made his recording's song the state song | It banned him | It built a school | It arrested him | He sang it before the lawmakers.
+== The Genius
+> Loved everywhere
+People called Ray Charles the Genius. He said that he would rather be called a good musician. He toured the world almost every year. His slow version of America the Beautiful, recorded in 1972, made many people hear that old song as if for the first time. He played himself, or someone like him, in the film The Blues Brothers in 1980. In 1985 he sang on We Are the World, a record made to help hungry people in Africa, with Quincy Jones in charge. He did make a choice in 1981 that many people criticized. He played in South Africa while Black people there had no vote.
+> Honors and gifts
+In 1986 he was in the first group of musicians in the Rock and Roll Hall of Fame, and he received the Kennedy Center Honors. In the same year he started a foundation to help people who have hearing loss. Going blind, he said, had not kept him from music, but losing his hearing would have been far worse. He gave millions to schools, among them Black colleges. He loved chess, and he played on a special board with pegs, so that he could feel the pieces.
+> The last songs
+Ray Charles died of liver disease on June 10, 2004, at his home in Beverly Hills, California. He was 73. He had just finished an album of duets with friends such as Norah Jones, B. B. King and Willie Nelson. It was called Genius Loves Company. It came out that summer, and in 2005 it won eight Grammy Awards, among them Album of the Year. The film Ray came out in the same autumn. Jamie Foxx, who can play the piano himself, won an Academy Award for the part. Ray had been given the script in braille.
++ Goal: explain why Ray Charles is remembered, and what he gave to others.
++ Listen for his children in music. Aretha Franklin, Stevie Wonder, Joe Cocker, Van Morrison and Norah Jones all learned from him.
++ Ray did not want to be called a great blind musician. He wanted to be a musician who was blind. Turn the two phrases over in your mind. Which word comes first?
++ Try it: listen to two songs by Ray Charles from different years. Write down three words for his voice in each.
+* Rock and Roll Hall of Fame | The place that honors great popular musicians
+* Genius Loves Company | Ray's last album, made with friends
+* Jamie Foxx | The actor who played Ray in the film of 2004
+* Duet | A song for two singers
+@ 1972 | Ray records America the Beautiful
+@ 1986 | He enters the Rock and Roll Hall of Fame
+@ 2004 | Ray Charles dies
+@ 2005 | His last album wins eight Grammy Awards
+? What did people call Ray Charles? | The Genius | The King | The Duke | The Count | He said he would rather be a good musician.
+? Whom did his foundation help? | People with hearing loss | Race car drivers | Film actors | Chess players | He thought that losing his hearing would have been far worse.
+? What did many people criticize in 1981? | He played in South Africa while Black people there had no vote | He sang too loudly | He gave up the piano | He made a film | Even heroes make choices that people question.
+? How did Ray play chess? | On a board with pegs, so he could feel the pieces | On a screen | He only listened | With giant pieces outdoors | He loved the game.
+? What did his last album win in 2005? | Eight Grammy Awards | A race | A chess prize | Nothing | It was called Genius Loves Company.

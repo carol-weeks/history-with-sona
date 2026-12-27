@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=History With Sona
+Comment=History courses from first grade through college, with textbooks, lessons, quizzes, study guides and final exams, read aloud. For blind and sighted learners.
+Exec=history-with-sona
+Icon=org.sona.History
+Terminal=false
+Categories=Education;History;
+Keywords=history;lessons;textbook;quiz;exam;study;accessible;

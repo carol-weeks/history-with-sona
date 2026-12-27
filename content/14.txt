@@ -1,0 +1,363 @@
+= historiography | Historiography and Method | College: how historians have thought about evidence, truth and narrative. | 13
+== From Ranke to the Annales
+> The professional discipline
+History became a university discipline in nineteenth-century Germany. Leopold von Ranke taught in seminars built around the critical reading of archival documents. His phrase wie es eigentlich gewesen, usually translated as how it actually was, has often been read as a naive claim to perfect objectivity. In its original context, a preface of 1824, it was more modest. He declined to judge the past or instruct the future, and wished only to show what had essentially happened. The Rankean model favored states, diplomacy and the official archive. The choice of archive shaped the choice of subject.
+> The Annales revolt
+In 1929 Marc Bloch and Lucien Febvre founded the journal Annales in Strasbourg. They attacked a history of events and called for a total history that drew on geography, sociology, economics and psychology. Bloch, who was shot by the Gestapo in 1944 for his part in the French Resistance, left an unfinished defense of the discipline, known in English as The Historian's Craft. Fernand Braudel's study of the Mediterranean, published in 1949, distinguished three speeds of time: the almost motionless history of the environment, the slow rhythms of economies and societies, and the quick surface of events, which he compared to foam on the tide.
+> Gains and costs
+The longue duree made climate, prices and mentalities into proper subjects. Critics replied that it left little room for politics, conflict or human agency. The debate over structure and agency, that is, over how far people make their own history under conditions they did not choose, has never been closed.
++ Goal: explain how method and subject shape each other, using Ranke, Bloch and Braudel.
++ Notice the circular effect of an archive. States keep records about states. If the archive defines what counts as evidence, then the powerful define what counts as history.
++ Seminar question: Braudel drafted much of his book from memory in a German prison camp. He later said that he had to outdistance and reject events. Does that biographical fact help to explain the work, or is it a distraction?
++ Try it: take one event you know well and describe it at each of Braudel's three speeds, in three sentences.
+* Historiography | The study of how history has been written
+* Longue duree | The long, slow time of environment and deep structures
+* Annales school | French historians who sought a total history beyond events
+* Agency | The capacity of people to act and make choices
+@ 1824 | Ranke publishes his first book, with its famous preface
+@ 1929 | Bloch and Febvre found the journal Annales
+@ 1949 | Braudel publishes his study of the Mediterranean
+? In context, what was Ranke's famous phrase meant to express? | A modest aim to show the past without judging it | A claim to know the future | A rejection of archives | A call for social history | It comes from a preface of 1824.
+? How did the Rankean archive shape its subject? | It favored states and diplomacy | It favored peasants | It favored climate | It favored oral tradition | States keep records about states.
+? What did Braudel compare to foam on the tide? | Events | Geography | Prices | Archives | He valued slower kinds of time.
+? What is the main criticism of the longue duree? | It leaves little room for politics and agency | It relies on diplomacy | It is too short | It ignores geography | The debate over structure and agency continues.
+? What did the Annales founders want? | A total history that drew on other disciplines | A return to royal biography | An end to journals | Purely military history | They founded the journal in 1929.
+== Marxism, Social History and History from Below
+> Base, superstructure and beyond
+Historical materialism holds that the way a society produces its living conditions shapes its politics, law and ideas. Crude versions treat culture as a mere reflection of the economy. The British Marxist historians, among them Christopher Hill, Eric Hobsbawm and Rodney Hilton, used the tradition far more flexibly.
+> E. P. Thompson
+Thompson's The Making of the English Working Class, published in 1963, argued that class is not a thing but a relationship and a happening, something that people make through experience and struggle. He set out to rescue the poor stockinger, the Luddite cropper and even the deluded follower of Joanna Southcott from the enormous condescension of posterity. In a later essay he explained eighteenth-century food riots by a moral economy, a shared popular view of what was fair in the marketplace.
+> Criticisms and extensions
+Joan Wallach Scott pointed out that Thompson's class was largely coded as male. In an article of 1986 she proposed gender as a useful category of historical analysis: not a synonym for women, but a way in which relations of power are signified. In South Asia the Subaltern Studies group, led by Ranajit Guha from 1982, criticized both colonial and nationalist elites for writing the peasant out of politics. Gayatri Chakravorty Spivak then asked whether the subaltern can speak at all in archives made by others.
++ Goal: trace the line from Marxist social history to gender and subaltern studies.
++ Follow the pattern of critique. Each group asks its predecessors the same question: who is still missing, and what in your categories hid them?
++ Seminar question: Thompson's phrase about condescension is a moral claim as well as a method. Can history from below be written without taking a side?
++ Try it: define class, gender and subaltern without using the words themselves. Then name one kind of source for each.
+* Historical materialism | The view that how a society produces its living shapes its politics and ideas
+* Moral economy | A shared popular view of what is fair in the marketplace
+* Subaltern | People outside the structures of elite power
+* History from below | History written from the viewpoint of ordinary people
+@ 1963 | Thompson publishes The Making of the English Working Class
+@ 1982 | The first volume of Subaltern Studies appears
+@ 1986 | Scott's article on gender as a category of analysis
+? How did Thompson define class? | As a relationship that people make through experience | As an income bracket | As a legal rank | As a biological fact | He called it something that happens.
+? What does moral economy explain? | Food riots grounded in ideas of fairness | The invention of banking | The rise of the archive | Royal charity | Crowds defended customary prices.
+? What did Scott mean by gender as a category of analysis? | A way in which relations of power are signified | Another word for women | A stage of production | A legal document | Her article appeared in 1986.
+? Whom did Subaltern Studies criticize? | Both colonial and nationalist elite histories | Only Marxists | Only peasants | Only geographers | Both had written the peasant out of politics.
+? What problem did Spivak raise? | Whether the subaltern can be heard in archives made by others | Whether peasants paid rent | Whether class exists in France | Whether archives should be closed | It concerns representation as well as evidence.
+== The Linguistic Turn and Its Critics
+> Narrative and truth
+In Metahistory, published in 1973, Hayden White argued that historians do not simply find stories in the past. They emplot events as romance, tragedy, comedy or satire, and the choice cannot be dictated by the evidence alone. From another direction Michel Foucault treated knowledge and power as inseparable, and studied how discourses produce the very objects, such as madness or delinquency, that they claim to describe.
+> Limits of representation
+If plots are chosen, may any event be told in any way? The question became urgent over the Holocaust. At a conference in 1990 Carlo Ginzburg and Saul Friedlander pressed White on whether his position left any defense against denial. White gave some ground. In 2000 a British court rejected David Irving's libel suit against Deborah Lipstadt. Richard Evans had testified for the defense, and showed by tracing footnotes that Irving had deliberately distorted documents. The case demonstrated that professional standards of evidence can distinguish interpretation from falsification.
+> Microhistory
+Ginzburg's The Cheese and the Worms, published in 1976, rebuilt the cosmos of Menocchio, a sixteenth-century miller tried by the Inquisition. Microhistory reduces the scale in order to test large generalizations. Its critics ask how typical such a case can be. Edoardo Grendi's paradoxical answer was the exceptional normal: a strange case may reveal the ordinary rules that it broke.
++ Goal: evaluate the claim that history is a kind of narrative without giving up on truth.
++ Distinguish three claims. The past existed. Our access to it is through traces. Our accounts have literary form. One can accept all three and still hold that some accounts are false.
++ Seminar question: Evans did not defeat Irving with theory but with footnotes. What does that suggest about where historical truth resides?
++ Try it: tell the fall of the Berlin Wall in two sentences as a comedy, and then in two as a tragedy. What did each version have to leave out?
+* Emplotment | Arranging events into a kind of story
+* Discourse | A system of language and practice that shapes what can be known
+* Microhistory | The intensive study of a small case to test large claims
+* Exceptional normal | A strange case that reveals ordinary rules
+@ 1973 | Hayden White publishes Metahistory
+@ 1976 | Ginzburg publishes The Cheese and the Worms
+@ 2000 | Irving loses his case against Lipstadt
+? What does White mean by emplotment? | Casting events as a type of story | Digging a site | Printing a map | Hiding a source | He named romance, tragedy, comedy and satire.
+? How did Richard Evans show that Irving had falsified? | By tracing his footnotes to the documents | By a theory of narrative | By an opinion poll | By a confession | Standards of evidence decided the matter.
+? What is the purpose of microhistory? | To test large generalizations through a small case | To avoid evidence | To write short books | To study microscopes | The miller Menocchio is a famous example.
+? What did Foucault argue about knowledge? | It is inseparable from power | It is always neutral | It began in 1973 | It comes only from archives | Discourses help to produce what they describe.
+? What is the exceptional normal? | A strange case that reveals ordinary rules | An average person | A royal exception | A common error | Edoardo Grendi used the phrase.
+== Silences, Archives and Digital History
+> Where silences enter
+In Silencing the Past, published in 1995, Michel-Rolph Trouillot showed that silence enters history at four moments: when sources are made, when they are gathered into archives, when they are retrieved to make narratives, and when significance is finally assigned. His central case was the Haitian Revolution, which contemporaries in Europe found unthinkable even as it happened, and which later historians long reduced to a footnote.
+> Reading damaged archives
+Marisa Fuentes and Saidiya Hartman work with records of slavery in which women appear only as property, as punishments, or as deaths. Hartman's critical fabulation uses disciplined imagination to point to lives that the archive destroyed, and marks openly where evidence ends. Some historians admire the honesty of the method. Others fear for the line between history and fiction. Disability historians, following the lead of Douglas Baynton, ask in the same spirit how claims about disability were used to justify inequality, even against groups who were not disabled.
+> Digital methods
+Databases such as SlaveVoyages, which gathers records of more than thirty-six thousand slaving voyages, allow questions that no single scholar could once have asked. Distant reading finds patterns across thousands of texts. Yet digital archives have silences of their own. What is scanned is what someone chose to fund. Badly scanned text misleads searches, and image-only files shut out blind researchers entirely. Access is a methodological question, not merely a technical one.
++ Goal: apply Trouillot's four moments, and judge new methods critically.
++ Use the four moments as a checklist: making, gathering, retrieving, valuing. For any topic, ask at which moment the loss occurred. The remedy differs in each case.
++ Seminar question: where, if anywhere, should the line fall between informed inference and invention? Compare Hartman with a historian who writes probably or perhaps.
++ Try it: search for a local event in a digital newspaper archive. What would you have missed if you had trusted the first page of results?
+* Archival silence | An absence created when sources are made, kept, found or valued
+* Critical fabulation | Disciplined imagination that marks where the evidence ends
+* Distant reading | Finding patterns across very many texts by computer
+* Provenance | The origin and history of custody of a source
+@ 1995 | Trouillot publishes Silencing the Past
+@ 2008 | The SlaveVoyages database goes online
+? What are Trouillot's four moments of silence? | Making, gathering, retrieving and valuing sources | Reading, writing, printing and selling | War, peace, trade and law | Birth, work, age and death | Each calls for a different remedy.
+? Why did Trouillot study the Haitian Revolution? | It was treated as unthinkable and then minimized | It left no sources at all | It was the first war in Europe | It was well known everywhere | It shows how significance is assigned.
+? What distinguishes critical fabulation from fiction, for its defenders? | It openly marks where evidence ends | It uses no imagination | It has no author | It is written in verse | The dispute over the line continues.
+? Why are digital archives not neutral? | Someone chose what to fund and scan | Computers have opinions | They contain everything | They are always wrong | They have silences of their own.
+? Why is accessibility a question of method? | It determines who can do research and what is found | It concerns only fonts | It is a legal detail | It affects only libraries | Image-only files shut out blind researchers.
+= atlantic | The Atlantic World and Slavery | College: Africa, Europe and the Americas in one frame, 1450 to 1888. | 13
+== The Making of an Atlantic System
+> A frame, not a place
+Atlantic history treats the ocean as a zone of connection between four continents, in place of a set of separate national stories. Bernard Bailyn helped to give the field its institutional form. Its critics observe that early versions centered on Britain and its colonies, and that the Atlantic was always tied to the Indian Ocean. The cloth that bought captives in West Africa was very often made in India.
+> African actors
+John Thornton argued that Africans were active partners in early trade and that African states, not European ones, controlled the terms of commerce on the coast until late in the period. That position corrects a story of passive victims, but it raises difficult questions about responsibility. Walter Rodney, in 1972, emphasized how the trade distorted African economies and politics over the long run. The two claims operate at different scales and need not exclude each other. A ruler may gain from a trade that ruins a region.
+> The plantation complex
+Philip Curtin used the phrase plantation complex for a system that moved from the eastern Mediterranean to the Atlantic islands, then to Brazil, and then to the Caribbean. Its features were export monoculture, enslaved labor that did not reproduce itself and had to be constantly replaced, and control from distant capitals. By the middle of the seventeenth century Barbados was, in proportion to its size, among the richest and deadliest places in the English world.
++ Goal: explain what an Atlantic frame reveals and what it may conceal.
++ A frame is a decision about scale. It creates visibility and blindness together. National history hides the voyage. Atlantic history may hide the Indian weaver.
++ Seminar question: does emphasizing African agency in the slave trade restore dignity, shift blame, or both? What wording would let you be accurate on both counts?
++ Try it: choose an ordinary object of the eighteenth century, such as a sugar bowl, and trace its Atlantic connections aloud.
+* Atlantic history | The study of the ocean as a zone linking four continents
+* Plantation complex | A system of export monoculture with enslaved labor and distant control
+* Monoculture | Growing a single crop over a wide area
+* Walter Rodney | The historian who stressed the damage done by the trade to Africa
+@ 1441 | Portuguese ships take captives from the coast of West Africa
+@ 1640s | Sugar transforms Barbados
+@ 1972 | Rodney publishes How Europe Underdeveloped Africa
+? What is one limit of the Atlantic frame? | It can hide ties to the Indian Ocean | It includes too few oceans to exist | It ignores trade | It begins in 1900 | Indian cloth bought many captives.
+? What did Thornton argue? | African states long controlled the terms of trade on the coast | Africans took no part in trade | Europeans conquered Africa in 1500 | The trade was tiny | This corrects a story of passivity.
+? How can Thornton and Rodney both be right? | They make claims at different scales | They studied the same village | One wrote fiction | They disagree on dates only | A ruler may gain while a region loses.
+? Which was a feature of the plantation complex? | Constant replacement of enslaved workers | Mixed family farming | Local political control | Equal wages | Death rates exceeded birth rates in many places.
+? What does choosing a frame do? | It reveals some things and hides others | It settles the truth | It removes bias | It changes the past | Scale is a decision.
+== Numbers and Lives
+> The numbers game
+Philip Curtin's census of the trade, published in 1969, replaced guesswork with method. The present estimate, developed by David Eltis, David Richardson and many others, is that about twelve and a half million people were embarked and about ten million seven hundred thousand survived the crossing. About forty-five percent arrived in Brazil. Fewer than four percent of the whole came to mainland North America, where the enslaved population nevertheless grew by natural increase.
+> What counting cannot do
+Stephanie Smallwood, in Saltwater Slavery, shows how the ledger itself did violence, by turning persons into quantities. Historians who rely on the same ledgers risk repeating the act. Numbers are indispensable for scale and comparison, and for answering denial, but they need to be set beside other forms of testimony. The life story of Olaudah Equiano, published in 1789, is among the most famous. Vincent Carretta found records that suggest a birth in South Carolina and not in Africa. Others defend Equiano's own account. The debate shows that a text can be a reliable witness to a collective experience even where a single fact is uncertain.
+> Resistance on board
+Researchers estimate that some form of collective resistance took place on about one voyage in ten. David Eltis and others argue that the cost of guarding against revolt raised the price of captives and thereby reduced the total number carried. Those who rose, even when they failed, may have spared a very large number of others.
++ Goal: use quantitative evidence without losing sight of persons.
++ Learn the proportions, since they correct common errors. Brazil and the Caribbean together received the vast majority. The United States received a small share, yet by 1860 it had the largest enslaved population in the Americas.
++ Seminar question: does it matter for our use of the Narrative whether Equiano was born in Africa? Matter for what, exactly?
++ Try it: say the figure twelve and a half million, and then name one person. Notice what each does that the other cannot.
+* Embarked | Put on board a ship
+* Natural increase | Growth when births are greater than deaths
+* Olaudah Equiano | The author of a famous 1789 account of enslavement
+* Ledger | A book of accounts
+@ 1789 | Equiano publishes his Narrative
+@ 1969 | Curtin publishes his census of the trade
+? About how many people were embarked in the Atlantic trade? | Twelve and a half million | One million | One hundred million | Four hundred thousand | About ten million seven hundred thousand survived the crossing.
+? Which region received the largest share? | Brazil | Mainland North America | Britain | Mexico | It was about forty-five percent.
+? What danger does Smallwood see in ledgers? | They turn persons into quantities | They are written in code | They are too short | They have no dates | Historians may repeat the act.
+? What effect did shipboard resistance have, according to Eltis? | It raised costs and reduced the number carried | It had no effect | It ended the trade in 1600 | It lowered prices | Even failed revolts may have spared others.
+? What does the debate about Equiano's birthplace show? | A text can witness collective experience despite an uncertain fact | All memoirs are false | Records are never wrong | He wrote no book | The value of evidence depends on the question.
+== Capitalism and Slavery
+> The Williams thesis
+In Capitalism and Slavery, published in 1944, Eric Williams, later the first prime minister of Trinidad and Tobago, made two linked claims. Profits from slavery helped to finance British industrialization, and Britain abolished the trade when the West Indian colonies were in economic decline and not chiefly from humanitarian feeling. Seymour Drescher answered the second claim with evidence that the slave colonies were still valuable in 1807. Abolition was, in his word, econocide. The first claim has worn better in modified form. Joseph Inikori stressed the role of Atlantic markets, and recent economic work finds measurable links between slave wealth and local industrial growth.
+> The American argument
+In the 2010s a group of works known as the new history of capitalism, among them books by Edward Baptist, Sven Beckert and Walter Johnson, placed cotton slavery at the center of American capitalism. Economic historians Alan Olmstead and Paul Rhode challenged some of the figures, above all the claim that torture was the main source of rising productivity. They pointed to better cotton varieties. Few on either side now doubt that slavery was modern, profitable and expanding in 1860.
+> Defining the terms
+Part of the disagreement is conceptual. If capitalism means free wage labor, slavery lies outside it by definition. If it means production for profit in a world market with credit and property rights, then plantations were highly capitalist. Definitions are not neutral preliminaries. They do much of the work.
++ Goal: separate the empirical claims from the conceptual ones in a major debate.
++ When a debate seems endless, list the claims and label each one: a matter of fact, a matter of cause, or a matter of definition. Only the first two can be settled by more archives.
++ Seminar question: must one choose between moral and economic explanations of abolition? Construct an account that requires both.
++ Try it: state the Williams thesis in two sentences. Then give the best single objection to each sentence.
+* Williams thesis | The claim linking slavery to British industry and abolition to economic decline
+* Econocide | Drescher's word for ending a trade that was still profitable
+* New history of capitalism | Recent work that puts slavery at the center of American capitalism
+* Humanitarian | Moved by concern for human suffering
+@ 1807 | Britain abolishes its slave trade
+@ 1944 | Eric Williams publishes Capitalism and Slavery
+? What were Williams's two main claims? | Slavery helped to finance industry, and abolition followed economic decline | Slavery was unprofitable and brief | Industry ended slavery in 1700 | Religion alone caused abolition | He published them in 1944.
+? What does Drescher's word econocide mean? | Ending a trade that was still valuable | A stock market crash | A failed harvest | The murder of a banker | He challenged Williams on abolition.
+? What did Olmstead and Rhode stress in explaining cotton productivity? | Better cotton varieties | Steam engines alone | Shorter hours | Free labor | They questioned some of Baptist's figures.
+? Why does the definition of capitalism matter here? | It decides in advance whether slavery can count as capitalist | It changes the dates | It is only a matter of spelling | It settles the facts | Definitions do much of the work.
+? Which kind of claim cannot be settled by more archives alone? | A matter of definition | A date | A number of ships | A price | Label each claim before you argue.
+== Haiti, Abolition and Afterlives
+> The Black Jacobins
+C. L. R. James's The Black Jacobins, published in 1938, presented the enslaved people of Saint-Domingue as makers of world history. James wrote with an eye on the coming liberation of Africa. Laurent Dubois and others have since shown how insurgents reshaped the meaning of universal rights, by insisting that the word universal be taken literally. France abolished slavery in 1794, under pressure from the revolt. Napoleon's attempt to restore it led to the war that made Haiti independent in 1804.
+> The price of freedom
+In 1825 France, with warships offshore, forced Haiti to pay an indemnity of 150 million francs, later reduced to 90 million, to compensate former slaveholders. The debt burdened the country for generations. Britain also paid compensation in 1833: twenty million pounds, to owners and not to the enslaved, who were obliged to go on working for years as so-called apprentices. The Legacies of British Slavery project at University College London has traced who was paid.
+> After slavery
+Emancipation opened a struggle about what freedom would mean. Freed people sought land, family and self-government. Planters and states sought a disciplined labor force. Thomas Holt called this the problem of freedom. Brazil ended slavery in 1888 without land or compensation for the freed. The present debate on reparations rests upon this history. Its advocates point to unpaid labor and later discrimination. Its opponents raise questions about responsibility across generations and about practical design.
++ Goal: connect revolution, abolition and present debates with precision.
++ Compensation tells you whom a state regards as having lost something. In 1833 the answer was the owner of property and not the person who had been treated as property.
++ Seminar question: James rewrote his conclusions as his politics changed. David Scott argued that the 1963 edition turns romance into tragedy. Recall Hayden White. What is gained by reading James in that way?
++ Try it: set out, fairly and in under a minute each, the strongest case for reparations and the strongest case against.
+* Indemnity | A payment demanded for a loss
+* The Black Jacobins | C. L. R. James's history of the Haitian Revolution
+* Apprenticeship system | Forced work after formal emancipation in British colonies
+* Reparations | Payment or repair for a historical wrong
+@ 1794 | France abolishes slavery under pressure from the revolt
+@ 1825 | France forces Haiti to pay an indemnity
+@ 1938 | James publishes The Black Jacobins
+? How did the insurgents change the idea of universal rights? | By insisting that universal be taken literally | By rejecting rights altogether | By limiting them to France | By leaving them to Napoleon | They were makers of world history.
+? What did France demand of Haiti in 1825? | An indemnity for former slaveholders | The return of its flag | A royal marriage | A share of its ships | The debt lasted for generations.
+? Who received British compensation in 1833? | Slave owners | The enslaved | The sailors | The abolitionists | The freed had to work on as apprentices.
+? What does Holt's phrase the problem of freedom refer to? | The struggle over what freedom would mean in practice | The lack of any emancipation | The cost of ships | The design of flags | Land, labor and family were at stake.
+? Why did James write in 1938 with Africa in mind? | He saw the revolution as a model for coming liberation | He had never read about Haiti | Africa was already independent | He was a planter | History and politics met in the book.
+= divergence | The Great Divergence | College: why some economies grew rich first, and how we know. | 13
+== Framing the Question
+> A puzzle and its dangers
+In 1500 average living standards across the most productive regions of Eurasia did not differ greatly. By 1900 income per person in Britain was many times that in China or India. How and when this gap opened is the question of the Great Divergence, a phrase given currency by Kenneth Pomeranz in 2000. Older answers assumed a unique European virtue, whether rationality, freedom or religion. They often began from the result and read it backward. This error is called teleology.
+> Weber and after
+In 1905 Max Weber connected the spirit of capitalism with ascetic Protestantism. His argument was subtler than its popular version, since he spoke of an affinity and not of a sole cause. Later tests have been mixed. Sascha Becker and Ludger Woessmann found that Protestant regions of Prussia were richer largely because they had higher literacy. Religion may matter through reading.
+> Measuring the past
+Everything depends on evidence for wages, prices, heights and output. Angus Maddison's estimates of historical income made comparison possible, but many early figures are informed guesses. Robert Allen and colleagues built baskets of goods to compare real wages in London, Amsterdam, Beijing and Delhi. Their results suggest that the gap with northwestern Europe had opened by the eighteenth century, earlier than Pomeranz first proposed.
++ Goal: state the puzzle without assuming the answer.
++ Test every explanation with a simple question: did other places have it too? If the Yangtze delta also had markets, secure property and active merchants, then those things alone cannot explain the difference.
++ Seminar question: is it possible to ask why not China without making Europe the norm? R. Bin Wong suggests asking the question from both sides. What would the second question be?
++ Try it: a real wage is what your pay can buy. Work out how many minutes of the minimum wage buy a loaf of bread today.
+* Great Divergence | The opening of a wide income gap between northwestern Europe and the rest
+* Teleology | Reading history backward from its result
+* Real wage | What pay can buy, once prices are counted
+* Counterfactual | A what if question used to test a cause
+@ 1905 | Weber publishes his essay on the Protestant ethic
+@ 2000 | Pomeranz publishes The Great Divergence
+? What is teleology? | Reading history backward from its result | The study of telescopes | A type of wage | A Chinese dynasty | It assumes what should be explained.
+? What did Becker and Woessmann suggest about Protestant regions? | Their wealth was linked to literacy | They had more coal | They worked less | They were poorer | Religion may have mattered through reading.
+? What is a real wage? | What pay can buy after counting prices | Pay in gold only | A king's income | Pay before tax | Allen compared baskets of goods.
+? Why ask whether other places had the same feature? | A shared feature cannot alone explain a difference | To make a longer list | To avoid theory | To praise Europe | It is a basic test of cause.
+? What did the work of Allen and his colleagues suggest about timing? | The gap had opened by the eighteenth century | There was never a gap | It opened in 1950 | It opened in Roman times | This is earlier than Pomeranz first proposed.
+== Coal, Colonies and Institutions
+> Pomeranz
+Pomeranz compared England with the Yangtze delta and not with China as a whole. He found similar life expectancy, consumption, and market development well into the eighteenth century. Both faced ecological limits, since food, fuel, fiber and building materials all needed land. Britain escaped through two pieces of good fortune: coal that lay near its centers of industry, and the New World, whose slave-grown cotton and sugar supplied millions of ghost acres that Britain did not have at home.
+> Institutions
+Douglass North and Barry Weingast argued that the settlement of 1689 made the English state a credible borrower and so secured property. Daron Acemoglu, Simon Johnson and James Robinson extended the case, and claimed that inclusive institutions explain long-term growth. They shared a Nobel Prize in 2024. Critics answer that English property rights were secure long before 1689, that the state grew by heavy taxation, and that it secured some people's property by taking that of others, through enclosure, empire and slavery.
+> Deindustrialization
+Prasannan Parthasarathi showed that Indian cotton cloth dominated world markets in the eighteenth century, and that British inventors were trying to imitate it. Tariffs kept Indian cloth out while the infant British industry grew. In the nineteenth century colonial India was opened to machine-made goods. How far this caused the decline of Indian weaving is still disputed, but free trade was plainly preached by those who had first climbed by other means.
++ Goal: compare ecological, institutional and imperial explanations.
++ Make a table in your mind. For each explanation ask: what is the mechanism, what evidence would refute it, and which cases fit badly? The Dutch had good institutions and little coal. What follows?
++ Seminar question: Pomeranz calls coal and colonies fortunate. Coal was luck. Were colonies?
++ Try it: explain ghost acres to someone in two sentences, with an example from your own kitchen.
+* Ghost acres | Land overseas that supplied what a country lacked at home
+* Institutions | The formal and informal rules of a society
+* Tariff | A tax on imported goods
+* Deindustrialization | The decline of manufacturing in a region
+@ 1689 | A settlement limits the English crown
+@ 1700 and 1721 | British laws restrict Indian cotton cloth
+? What are ghost acres? | Overseas land that supplied what Britain lacked | Haunted farms | Unused fields in China | Imaginary maps | Cotton and sugar needed land elsewhere.
+? Why did Pomeranz compare England with the Yangtze delta? | They were regions of similar scale and development | They were the same size as Europe | Both had coal nearby | Both were republics | Units of comparison must be chosen with care.
+? What did North and Weingast stress? | Credible limits on the crown after 1689 | The weather | Religion alone | Population decline | They tied it to public borrowing.
+? What did British laws of 1700 and 1721 do? | Restricted Indian cotton cloth | Ended slavery | Opened free trade | Abolished tariffs | They sheltered a growing industry.
+? What makes the Dutch case awkward for a simple institutional view? | They had good institutions but little coal | They had no trade | They were ruled by China | They industrialized first | Test each theory with cases that fit badly.
+== Knowledge, Wages and Invention
+> High wages, cheap energy
+Robert Allen argues that the Industrial Revolution was British because it paid to invent it there. Wages were high and coal was cheap, so machines that saved labor and burned fuel were profitable in Lancashire but not in Paris or Beijing. Critics such as Jane Humphries question the wage evidence. She points out that many early mill workers were women and children on low pay, and that spinners in the countryside earned very little.
+> An industrial enlightenment
+Joel Mokyr locates the cause in culture and knowledge. An industrial enlightenment linked savants, who asked why, with fabricants, who knew how, through societies, journals, lectures and letters. The belief that useful knowledge could and should improve life spread among artisans as well as gentlemen. Margaret Jacob has traced Newtonian lectures among engineers and manufacturers. The difficulty lies in measuring culture without circular argument.
+> Industrious households
+Jan de Vries proposed an industrious revolution that came before the industrial one. Households in northwestern Europe worked longer and sent more members out to paid work in order to buy new goods, such as tea, sugar, clocks and printed cotton. The term was adapted from Akira Hayami, who had used it of Japan, where land was scarce and labor abundant. That loan is a reminder that concepts travel in more than one direction.
++ Goal: weigh economic incentive against culture as causes of invention.
++ Allen explains demand for invention. Mokyr explains supply. A full account may need both, just as a fire needs fuel and a spark.
++ Seminar question: if most of the first factory workers were poorly paid women and children, how should we restate the high-wage argument?
++ Try it: name a new product for which people you know work extra hours. Is that an industrious revolution?
+* Industrial enlightenment | Mokyr's term for links between scholars and makers
+* Industrious revolution | Households working more in order to buy new goods
+* Incentive | Something that makes an action worth doing
+* Savant | A learned person who seeks to explain
+@ 1769 | Watt's patent, and Arkwright's for a spinning frame
+@ 1967 | Hayami's idea of an industrious revolution takes shape in Japan
+? Why, for Allen, was the Industrial Revolution British? | High wages and cheap coal made machines pay | The British were cleverer | Paris had more coal | Labor was cheapest there | He stresses incentives.
+? What is Humphries's objection? | Many mill workers were low-paid women and children | Coal was unknown | Machines never worked | Wages were the same everywhere | It bears on the wage evidence.
+? What did Mokyr's industrial enlightenment link? | Those who asked why with those who knew how | Kings and priests | Farmers and soldiers | Britain and Rome | Societies and journals joined them.
+? What was de Vries's industrious revolution? | Households working more in order to buy new goods | A strike | A machine | A religious revival | The term was adapted from Hayami.
+? How can Allen and Mokyr be combined? | Demand for invention and its supply may both be needed | They cannot be compared | One wrote about art | Both deny invention | Think of fuel and a spark.
+== Convergence and Its Costs
+> Catching up
+Alexander Gerschenkron argued in the 1950s and 1960s that latecomers do not repeat the British path. They use banks, states and borrowed technology to leap. Meiji Japan is a leading case. After 1950 Japan, South Korea, Taiwan and Singapore grew at rates without precedent. Alice Amsden and Robert Wade showed how states guided credit and demanded export performance in return, against the view that markets alone had done it.
+> China since 1978
+China's reforms have reduced extreme poverty by close to eight hundred million people by the World Bank's measure. That is one of the largest improvements in welfare ever recorded. Explanations stress rural reform, foreign investment, local competition, earlier gains in health and literacy, and a vast supply of workers. The costs include deep inequality, harsh labor conditions, pollution and political repression. The growth of sub-Saharan Africa has been far more uneven. Scholars debate the weight of colonial legacies, geography, debt and policy.
+> Limits
+Dipesh Chakrabarty has argued that climate change brings together human history and the history of the Earth, which used to be kept apart. Growth on the British model released the carbon that now threatens those who gained least from it. Whether prosperity can be separated from fossil energy is no longer only a question about the past.
++ Goal: evaluate development since 1950, and connect it to the climate question.
++ Be careful with averages. A national average can rise while a region or group falls behind. Ask about distribution every time you meet a mean.
++ Seminar question: should a historian of growth assign historical responsibility for emissions? If so, to states, to companies, or to consumers?
++ Try it: explain in one minute why the word catching up may itself be teleological.
+* Late development | Growth by countries that industrialize after others, often with state help
+* Convergence | The narrowing of income gaps between countries
+* Colonial legacy | The lasting effect of colonial rule
+* Distribution | How income or harm is shared among people
+@ 1868 | Japan's Meiji restoration
+@ 1978 | China begins economic reform
+? What did Gerschenkron say about latecomers? | They leap by using banks, states and borrowed technology | They must copy Britain exactly | They cannot grow | They need no capital | Meiji Japan is a leading case.
+? What did Amsden and Wade show about East Asia? | States guided credit and demanded results | Governments did nothing | Growth was slow | Exports were banned | They challenged a purely market account.
+? Why be careful with national averages? | They can hide unequal distribution | They are always false | They exclude cities | They use the wrong money | Ask who gained and who did not.
+? What does Chakrabarty say about climate change? | It joins human history with the history of the Earth | It ended in 1978 | It concerns only scientists | It has no history | The two used to be kept apart.
+? Why might catching up be a teleological phrase? | It assumes one path with a known end | It is too modern | It is about sport | It refers to China only | The British path becomes the measure for all.
+= nations | Nations, Empire and Decolonization | College: how nations are imagined, and what empire left behind. | 13
+== Imagining the Nation
+> Modernists
+Is the nation ancient or modern? Ernest Gellner argued in 1983 that industrial society needed a mobile, literate population that shared a standard culture, and that nationalism engenders nations, not the other way round. Benedict Anderson, in the same year, defined the nation as an imagined political community, imagined as both limited and sovereign. Print capitalism allowed people who would never meet to read the same newspaper on the same morning and to feel that they moved together through time. Imagined does not mean false. All communities larger than a village are imagined in some way.
+> Ethnic roots and invented traditions
+Anthony Smith replied that modern nations are built upon older ethnic cores of myth, memory and symbol. Eric Hobsbawm and Terence Ranger, also in 1983, collected cases of invented tradition: customs that seem ancient but are recent. Hugh Trevor-Roper's essay on the Scottish kilt became notorious for its overstatement. The volume's lasting point is that the appeal to antiquity is often itself a modern act.
+> Whose imagination?
+Partha Chatterjee asked in 1993 whose imagined community this was. If the rest of the world had only to choose among models already made in Europe and the Americas, what was left for it to imagine? In Bengal, he argued, nationalists claimed sovereignty first in a spiritual and domestic sphere, long before they challenged the state. That move gave women a place of honor and, with it, new constraints.
++ Goal: compare four theories of the nation, and use one to analyze a case.
++ Be exact about Anderson. His word is imagined, not imaginary. He is asking about the style in which a community is imagined, not whether it is genuine.
++ Seminar question: Anderson stressed print. What does radio, and then the internet, do to his argument? Consider also people who could not read print at all.
++ Try it: listen to a national anthem. Identify a claim about land, a claim about ancestors and a claim about sacrifice.
+* Imagined community | Anderson's term for a nation whose members feel linked though they never meet
+* Print capitalism | The market in printed works that spread common languages
+* Invented tradition | A recent custom presented as ancient
+* Ethnic core | Older myths, memories and symbols beneath a modern nation
+@ 1983 | Anderson, Gellner, and Hobsbawm with Ranger all publish on nationalism
+@ 1993 | Chatterjee publishes The Nation and Its Fragments
+? What does Anderson mean by imagined? | Members feel a bond though they never meet | The nation is fake | Only artists make nations | The nation is a dream | Imagined is not the same as imaginary.
+? Why did Gellner tie nationalism to industry? | It needed a literate population with a shared culture | Factories had flags | Farmers had no feelings | Kings ordered it | For him nationalism engenders nations.
+? How did Anthony Smith differ from the modernists? | He stressed older ethnic myths and memories | He denied that nations exist | He studied only trade | He ignored symbols | Modern nations build upon older cores.
+? What was Chatterjee's objection? | Colonized peoples were left with nothing to imagine | Anderson wrote too little | India had no newspapers | Nations are ancient | He looked to a spiritual and domestic sphere.
+? What is an invented tradition? | A recent custom presented as ancient | A new machine | A family recipe | A lost language | The appeal to antiquity can itself be modern.
+== Knowledge and Colonial Power
+> Orientalism
+Edward Said's Orientalism, published in 1978, argued that European scholarship, art and administration together produced the Orient as an object: timeless, irrational and in need of rule. Following Foucault, he treated this as a discourse tied to power and not as a set of mistakes. Critics charged that he slighted German scholarship, which had no comparable empire, and that he himself made the West too uniform. The book nevertheless changed several fields at once.
+> Counting and classifying
+Bernard Cohn and Nicholas Dirks studied how British censuses, surveys and law codes in India hardened fluid social identities into fixed ones. Dirks argued that caste as we know it owes much to colonial rule. Others, among them Susan Bayly, found stronger continuities from before the colonial period. In Rwanda Belgian identity cards of the 1930s fixed the categories Hutu and Tutsi. Mahmood Mamdani has connected that act of political classification to the genocide of 1994.
+> Indirect rule
+In Citizen and Subject, published in 1996, Mamdani described colonial Africa as a bifurcated state. Racially defined citizens in the towns lived under civil law. Ethnically defined subjects in the countryside lived under customary law, administered by chiefs whose powers the colonizers had enlarged. Independence, he argued, removed race from the state more thoroughly than it reformed the rule of chiefs.
++ Goal: explain how classification can be an exercise of power.
++ Think of a form with boxes. If the boxes decide who receives land, school or safety, then people must live inside them. Over time the box becomes an identity.
++ Seminar question: did colonial rule invent caste, harden it, or merely record it? What kind of source could distinguish the three?
++ Try it: recall a form that offered no box for you or for someone you know. What followed from that?
+* Orientalism | A discourse that produced the East as an object of rule
+* Bifurcated state | Mamdani's term for a colony split between citizens and subjects
+* Indirect rule | Governing through local chiefs or princes
+* Customary law | Rules said to be traditional, often reshaped by colonizers
+@ 1978 | Said publishes Orientalism
+@ 1996 | Mamdani publishes Citizen and Subject
+? What was Said's central claim? | Scholarship and power together produced the Orient as an object | Asia had no scholars | Maps were inaccurate | Empire was cheap | He drew on Foucault.
+? What is one common criticism of Orientalism? | It makes the West too uniform | It is about China only | It praises empire | It has no argument | It also slights German scholarship.
+? How did identity cards matter in Rwanda? | They fixed fluid categories as Hutu or Tutsi | They gave everyone a vote | They ended colonial rule | They were never used | Mamdani links classification to later violence.
+? What was the bifurcated state? | Citizens under civil law and subjects under customary law | Two equal capitals | A divided Germany | A state without chiefs | It describes colonial Africa.
+? What did indirect rule do to chiefs? | It often enlarged their powers | It abolished them | It elected them | It sent them to Europe | Customary law was reshaped in the process.
+== Violence and the End of Empire
+> Fanon
+Frantz Fanon, a psychiatrist from Martinique who joined the Algerian revolution, published The Wretched of the Earth in 1961, shortly before his death. Colonialism, he wrote, is violence in its natural state, and yields only when faced with greater violence. He also claimed that violence could free the colonized from a sense of inferiority. Hannah Arendt criticized the argument, and Sartre's preface pushed it further than the text. Readers often overlook the later chapters, in which Fanon warns that a national middle class may simply take over the settlers' positions.
+> Hidden archives
+In 2005 Caroline Elkins and David Anderson published studies of the British camps and hangings in Kenya during the 1950s. Elkins's higher estimates of deaths were disputed. Then a case brought in London by elderly Kenyan survivors forced the government to disclose a secret store of files at Hanslope Park, removed from thirty-seven former colonies. Many others had been burned at independence. In 2013 Britain expressed regret and paid compensation to more than five thousand people.
+> Rethinking the ending
+Frederick Cooper has shown that independence as separate nation states was not the only possibility. In the years after 1945 African leaders such as Leopold Senghor sought equal citizenship within a remade French union. That future failed, but to ignore it is to turn history into a one-way road. Adom Getachew has argued that anticolonial leaders aimed to remake the whole international order and not only to join it.
++ Goal: analyze violence, evidence and lost alternatives at the end of empire.
++ The Hanslope files teach a lesson of method. Absence of evidence may itself be evidence that someone lit a fire.
++ Seminar question: Fanon diagnoses and also prescribes. Can a reader accept the diagnosis and reject the prescription?
++ Try it: describe one future that people in 1945 hoped for and that never came. Why is it worth remembering?
+* Frantz Fanon | The psychiatrist and author of The Wretched of the Earth
+* Hanslope Park | The place where hidden colonial files were kept
+* Federation | A union of parts that share a government
+* Anticolonial | Opposed to colonial rule
+@ 1961 | Fanon publishes The Wretched of the Earth
+@ 2005 | Major studies of the camps in Kenya appear
+@ 2013 | Britain expresses regret and compensates Kenyan survivors
+? What warning in Fanon do readers often miss? | A national middle class may take over the settlers' positions | Violence is never used | Colonies were peaceful | Independence is impossible | It comes in the later chapters.
+? What was found at Hanslope Park? | Secret files from former colonies | Roman coins | A lost novel | Slave ships | A court case brought by survivors forced disclosure.
+? What did Cooper show about African leaders after 1945? | Some sought equal citizenship in a remade union | All wanted separate states at once | None took part in politics | All rejected citizenship | Other futures were possible.
+? What can missing documents tell a historian? | That someone may have destroyed them on purpose | That nothing happened | That the period was happy | That archives are useless | Many files were burned at independence.
+? What did Getachew say anticolonial leaders aimed at? | Remaking the international order | Joining old empires | Ending all trade | Restoring monarchs | Independence was only one part of it.
+== Memory, Museums and Restitution
+> History and memory
+Maurice Halbwachs argued between the wars that memory is social. We remember as members of groups. Pierre Nora distinguished living memory from history, and gathered studies of French sites of memory, though he gave strikingly little room to the colonies. Michael Rothberg proposed multidirectional memory. Remembrance of the Holocaust, slavery and decolonization, he argued, need not compete like rivals for space. Each has often helped the others to find a language.
+> Objects
+In 1897 British forces took thousands of works from the royal palace of Benin. Many are now in London, Berlin and New York. A report written for the French president in 2018 by Felwine Sarr and Benedicte Savoy recommended lasting restitution of objects taken without consent. Germany transferred ownership of over a thousand Benin works to Nigeria in 2022. Opponents of return invoke the universal museum and the safety of collections. Supporters answer that most Africans cannot get a visa to visit their own heritage. In the United States a law of 1990 requires many institutions to return Native American remains and sacred objects.
+> Monuments and method
+Debates about statues are seldom about the past alone. Most Confederate monuments in the United States were put up between the 1890s and the 1920s, in the age of Jim Crow, and not just after the war. A monument is a primary source for the time that built it. To remove, to explain or to keep one is a civic decision that historical knowledge can inform but cannot make on its own.
++ Goal: distinguish memory from history, and apply the difference to objects and monuments.
++ Ask of any monument three dates: the event, the building and the present use. The second is often the most revealing.
++ Seminar question: many blind visitors know great museums chiefly through glass and silence. If an object is returned and can be touched in ceremony, which place gives the fuller access?
++ Try it: design a memorial for something missing from your town. Describe how it would sound and feel, and not only how it would look.
+* Collective memory | Memory shaped and shared by a group
+* Restitution | The return of something to its rightful owners
+* Multidirectional memory | Rothberg's idea that memories can support and not only rival each other
+* Site of memory | A place, object or ritual in which a group fixes its past
+@ 1897 | British forces loot the palace of Benin
+@ 1990 | An American law requires the return of many Native remains and sacred objects
+@ 2018 | The Sarr and Savoy report on restitution
+? What did Halbwachs argue about memory? | It is social and shaped by groups | It is stored only in books | It never changes | It belongs to museums | He wrote between the wars.
+? What does multidirectional memory reject? | The idea that memories must compete for space | The study of slavery | The use of museums | All comparison | Memories have helped one another to find words.
+? When were most Confederate monuments put up? | From the 1890s to the 1920s | In 1861 | Within a year of the war | In the 1990s | They speak of the Jim Crow age.
+? What did the 2018 report recommend? | Lasting restitution of objects taken without consent | Closing all museums | Selling the objects | Copying them in plastic | Sarr and Savoy wrote it.
+? What can historical knowledge do in a debate about a statue? | Inform the decision but not make it alone | Settle it finally | Nothing at all | Replace a vote | It is a civic decision.
