@@ -5,9 +5,9 @@ const files = fs.readdirSync(root + "/content").sort();
 N.loadContent(files.map(f => fs.readFileSync(root + "/content/" + f, "utf8")));
 let bad = 0; const check = (c, m) => { if (!c) { bad++; console.log("FAIL " + m); } };
 const eq = (a, b) => check(a === b, JSON.stringify(a) + " should be " + JSON.stringify(b));
-check(N.COURSES.length === 126, "126 courses, found " + N.COURSES.length); check(N.LEVELS.length === 13, "13 levels");
+check(N.COURSES.length === 128, "128 courses, found " + N.COURSES.length); check(N.LEVELS.length === 13, "13 levels");
 N.LEVELS.forEach((x, i) => check(N.levelCourses(i + 1).length >= 6 && [/Native/, /American/, /Middle Ages|Medieval/, /Renaissance/, /Scottish|Scotland/, /Irish|Ireland/].every(r => N.levelCourses(i + 1).some(c => r.test(c.title))), x + " has all six subjects"));
-eq(N.sharedCourses().map(c => c.id).join(), "braille,keller,raycharles");
+eq(N.sharedCourses().map(c => c.id).join(), "braille,keller,raycharles,chiefjoseph,bible");
 check(new Set(N.COURSES.map(c => c.id)).size === N.COURSES.length, "course ids differ");
 for (const c of N.COURSES) {
   const g = c.level, [min, heads, plus, words3, dates, picks] = g <= 2 ? [60, 2, 3, 3, 1, 3] : g === 3 ? [90, 2, 3, 4, 1, 3] : g <= 5 ? [130, 3, 3, 4, 1, 4] : g === 13 ? [200, 3, 4, 4, 2, 4] : [170, 3, 4, 4, 2, 4];
