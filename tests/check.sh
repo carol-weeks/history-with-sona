@@ -4,7 +4,7 @@
 # Usage: tests/check.sh BUILT_APP OUTPUT_FOLDER [PART...]   (all parts run side by side)
 set -u
 if [ $# -ne 3 ]; then
-  APP=$1; OUT=$2; shift 2; [ $# -gt 0 ] || set -- pages reading quiz close
+  APP=$1; OUT=$2; shift 2; [ $# -gt 0 ] || set -- pages words0 words1 words2 soak reading quiz close
   mkdir -p "$OUT"; for p in "$@"; do "$0" "$APP" "$OUT" "$p" > "$OUT/$p.log" 2>&1 & done; wait
   for p in "$@"; do echo "=== $p"; grep -v "dbus-daemon\|atk-bridge\|connection to the bus" "$OUT/$p.log"; done; exit
 fi
@@ -18,8 +18,15 @@ export XDG_CACHE_HOME=$T/home/.cache
 export XDG_DATA_HOME=$T/home/.local/share
 mkdir -p "$XDG_RUNTIME_DIR" "$HOME" "$XDG_CONFIG_HOME" "$XDG_CACHE_HOME" "$XDG_DATA_HOME"; chmod 700 "$XDG_RUNTIME_DIR"
 case "$XDG_RUNTIME_DIR$HOME" in /tmp/*/tmp/*) ;; *) echo "UNSAFE"; exit 1 ;; esac
-case $PART in pages) N=171 ;; reading) N=172 ;; quiz) N=173 ;; *) N=174 ;; esac     # a hidden screen of its own
+case $PART in pages) N=171 ;; reading) N=172 ;; quiz) N=173 ;; soak) N=175 ;; words0) N=176 ;; words1) N=177 ;; words2) N=178 ;; *) N=174 ;; esac     # a hidden screen of its own
 export NO_AT_BRIDGE=1 GDK_BACKEND=x11 APP OUT
+if [ "${PART%?}" = words ]; then
+  HISTORY_SILENT=1 HISTORY_SELFTEST=words HISTORY_PART=${PART#words} timeout 300 dbus-run-session -- xvfb-run -n $N "$APP/bin/history-with-sona" 2>&1 | tail -15; exit
+fi
+if [ "$PART" = soak ]; then     # thousands of pieces, one after the other, without sound
+  export HISTORY_VOICE_LOG=$OUT/soak-said.txt; rm -f "$HISTORY_VOICE_LOG"
+  HISTORY_ESPEAK=1 HISTORY_FAKE_AUDIO=fast HISTORY_SELFTEST=soak timeout 120 dbus-run-session -- xvfb-run -n $N "$APP/bin/history-with-sona" 2>&1 | grep -v "atk-bridge" | tail -15; exit
+fi
 if [ "$PART" = pages ]; then
   HISTORY_SILENT=1 HISTORY_SELFTEST=1 timeout 300 dbus-run-session -- xvfb-run -n $N "$APP/bin/history-with-sona" 2>&1 | tail -15; exit
 fi
