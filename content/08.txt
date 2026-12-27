@@ -1,4 +1,4 @@
-= science | History of Science and Technology | From the wheel to the computer.
+= science | History of Science and Technology | From the wheel to the computer. | 11
 == Early Inventions
 > Tools that changed life
 The wheel appeared around 3500 BCE, in Mesopotamia and nearby lands. It was used by potters and for carts. The plow, the sail and the loom all came early. People learned to melt copper and mix it with tin to make bronze, which is harder than either. Later they learned to work iron, which is found in more places. We name whole ages after these metals: the Bronze Age and the Iron Age.
@@ -91,7 +91,7 @@ In 1953 James Watson and Francis Crick described the double spiral of DNA, using
 ? What made computers small? | The transistor and the microchip | Smaller people | Steam | Paper cards | The transistor was invented in 1947.
 ? Who was the first person in space? | Yuri Gagarin | Neil Armstrong | Alan Turing | John Glenn | He flew in 1961.
 ? What is CRISPR? | A precise way to edit genes | A space station | A computer game | A type of vaccine | It was shown in 2012.
-= medicine | History of Medicine | From healing plants to vaccines and scans.
+= medicine | History of Medicine | From healing plants to vaccines and scans. | 11
 == Ancient Healers
 > Plants, prayers and practice
 Early healers used plants, rest, prayer and simple surgery. Skulls thousands of years old show holes cut on purpose, with bone that healed, so some patients lived. In Egypt a text called the Edwin Smith Papyrus gave sensible advice on wounds and broken bones more than three thousand years ago. In India the Sushruta Samhita described many operations, including rebuilding a nose and treating cataracts in the eye.
@@ -183,7 +183,7 @@ Medicine has done wrong too. In Tuskegee, Alabama, from 1932 to 1972, government
 ? What was wrong with the Tuskegee study? | Men were not told or treated | It was too short | It used too many doctors | It cured everyone | It went on for forty years.
 ? What is informed consent? | Being told and agreeing first | A hospital bill | A kind of vaccine | A doctor's school | It protects patients.
 ? What did Jonas Salk choose not to do with his vaccine? | Patent it | Test it | Share it | Name it | It was announced in 1955.
-= art | History of Art and Architecture | What people made to be beautiful, holy, useful or bold.
+= art | History of Art and Architecture | What people made to be beautiful, holy, useful or bold. | 12
 == Art of the Ancient World
 > From caves to temples
 People made art in caves tens of thousands of years ago. In Egypt art followed strict rules, because it was meant to last forever. Figures show the head from the side and the shoulders from the front. In Mesopotamia palace walls were carved with winged bulls. At Knossos on Crete painters showed people leaping over bulls.

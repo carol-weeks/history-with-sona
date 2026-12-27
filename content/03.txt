@@ -1,4 +1,4 @@
-= revolutions | Revolutions and Industry | How people threw off kings and built factories, from about 1700 to 1914.
+= revolutions | Revolutions and Industry | How people threw off kings and built factories, from about 1700 to 1914. | 8
 == The Enlightenment and the American Revolution
 > The age of reason
 In the 1700s, thinkers in Europe asked how reason could improve society. This is the Enlightenment. John Locke said people have natural rights to life, liberty and property, and may replace a government that breaks its trust. Montesquieu said power should be divided. Voltaire defended free speech. Mary Wollstonecraft argued in 1792 that women should have the same education as men.
@@ -91,7 +91,7 @@ Britain ruled India, and in the Congo the men of King Leopold of Belgium caused 
 ? Which African country beat Italy in 1896? | Ethiopia | Egypt | Kenya | Algeria | The battle was at Adwa.
 ? Who united Germany by 1871? | Bismarck | Napoleon | Leopold | Marx | He led Prussia through three short wars.
 ? What did King Leopold's rule bring to the Congo? | Millions of deaths in the hunt for rubber | Free elections | A great peace | The end of trade | It was one of the worst crimes of the age.
-= worldwars | The World Wars | The First World War, the years between, the Second World War and the Holocaust.
+= worldwars | The World Wars | The First World War, the years between, the Second World War and the Holocaust. | 10
 == The First World War
 > The spark
 In 1914 Europe was split into two groups of allies, and every power had a large army. On June 28 a young Serb killed Archduke Franz Ferdinand, heir to the throne of Austria-Hungary, in Sarajevo. Austria-Hungary declared war on Serbia. Russia backed Serbia, Germany backed Austria-Hungary, and France and Britain joined in. In about a week most of Europe was at war.
@@ -185,7 +185,7 @@ People resisted. In 1943 Jews in the Warsaw ghetto fought back for almost a mont
 ? What is genocide? | The attempt to destroy a whole people | A trade agreement | A kind of election | A medical test | The world made a law against it in 1948.
 ? What did Otto Weidt do in Berlin? | Protected blind and deaf Jewish workers | Led the Nazi police | Built tanks | Wrote the Nuremberg Laws | He hid workers at his brush workshop.
 ? How did many people in Denmark act? | They helped Jews escape to Sweden | They joined the death camps | They closed their schools | They did nothing at all | More than 7,000 people were saved.
-= modernworld | The World Since 1945 | The Cold War, new nations, and our own time.
+= modernworld | The World Since 1945 | The Cold War, new nations, and our own time. | 10
 == The Cold War Begins
 > Two superpowers
 After 1945 two countries towered over the rest: the United States and the Soviet Union. One was a democracy with a market economy. The other was a one-party communist state. Their long rivalry is the Cold War. They did not fight each other directly, but they armed, spied, and backed opposite sides in other wars.

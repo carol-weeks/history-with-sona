@@ -1,4 +1,4 @@
-= latinamerica | Latin American and Caribbean History | From the Maya and the Inca to today's nations.
+= latinamerica | Latin American and Caribbean History | From the Maya and the Inca to today's nations. | 9
 == Maya, Aztec and Inca
 > The Maya
 The Maya lived, and still live, in southern Mexico, Guatemala and Belize. Between about 250 and 900 they built cities such as Tikal, with tall temples and ball courts. They had a full writing system, used zero, and followed the planets with great care. Around 900 many southern cities were left, likely because of drought, war and worn-out land. But the Maya people did not vanish. Millions speak Mayan languages today.
@@ -90,7 +90,7 @@ In the 1980s and 1990s most countries returned to elected government. In 2006 Bo
 ? Who marched in the Plaza de Mayo? | Mothers of people who had disappeared | Soldiers on parade | Football fans | Bankers | They wore white scarves.
 ? Who took power in Chile in 1973? | General Pinochet | Evo Morales | Pancho Villa | Frida Kahlo | The army ended an elected government.
 ? Who was the first pope from the Americas? | Francis | John Paul the Second | Urban the Second | Benedict the Sixteenth | He came from Argentina.
-= middleeast | Middle Eastern History | A meeting place of three continents and three great religions.
+= middleeast | Middle Eastern History | A meeting place of three continents and three great religions. | 9
 == Crossroads of the World
 > A bridge of lands
 The Middle East joins Asia, Africa and Europe. Farming, cities and writing grew here very early. So did three religions that share the story of Abraham: Judaism, Christianity and Islam. Jerusalem is holy to all three. After Babylon and Persia came Alexander, then Rome and Byzantium in the west and the Parthian and Sasanian empires of Persia in the east.
@@ -182,7 +182,7 @@ In December 2010 a poor fruit seller in Tunisia, Mohamed Bouazizi, set himself o
 ? Where did the Arab Spring begin? | Tunisia | Turkey | Iran | Kuwait | It began after a fruit seller's protest.
 ? Which two countries made peace in 1979? | Egypt and Israel | Iran and Iraq | Syria and Turkey | Kuwait and Iraq | They had fought several wars.
 ? Who was Taha Hussein? | A blind writer who made schooling free in Egypt | An Iraqi general | A Persian shah | A Turkish architect | He became minister of education in 1950.
-= canadapacific | Canada, Australia and the Pacific | First peoples, settlers and new nations.
+= canadapacific | Canada, Australia and the Pacific | First peoples, settlers and new nations. | 9
 == Canada's Beginnings
 > First peoples
 First Nations and Inuit peoples have lived in what is now Canada for many thousands of years. Later the Metis, people of both Native and French or Scottish families, formed a nation of their own on the prairies. Around the year 1000 the Norse built a small settlement at L'Anse aux Meadows in Newfoundland.

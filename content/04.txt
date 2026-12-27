@@ -1,4 +1,4 @@
-= american | American History | The story of the United States, from the first nations to today, in six lessons.
+= american | American History | The story of the United States, from the first nations to today, in six lessons. | 8
 == Colonies and Independence
 > Before the United States
 Millions of Native people lived in North America for thousands of years before Europeans came. Spain founded St. Augustine in Florida in 1565. English settlers founded Jamestown in Virginia in 1607, and the Pilgrims came to Plymouth in 1620. The Wampanoag people helped the Pilgrims live through their first years. In 1619 a ship brought about twenty captive Africans to Virginia. It was the start of slavery in the English colonies there.
@@ -136,7 +136,7 @@ The attacks of September 11, 2001, led to long wars. In 2008 Barack Obama was el
 ? Who first walked on the moon in 1969? | Neil Armstrong and Buzz Aldrin | John Kennedy and Lyndon Johnson | The Wright brothers | Lewis and Clark | They landed in July.
 ? Why did President Nixon resign? | The Watergate scandal | He was too ill | He lost an election | A war with Canada | He helped hide a break-in.
 ? What does the Americans with Disabilities Act do? | Bans unfair treatment of disabled people | Gives veterans free homes | Ends all taxes | Makes schools close early | It became law in 1990.
-= native | Native American History | Nations, empires, broken treaties and living cultures of the first Americans.
+= native | Native American History | Nations, empires, broken treaties and living cultures of the first Americans. | 8
 == First Nations Before 1492
 > Many worlds
 Native Americans are not one people. Before 1492 there were hundreds of nations, with hundreds of languages, their own governments, and trade routes that crossed the continent. Tens of millions of people lived in the Americas.
@@ -227,7 +227,7 @@ There are now more than 570 federally recognized tribes. They are sovereign, whi
 ? What did activists take over in 1969? | Alcatraz Island | The White House | Ellis Island | Mount Rushmore | They stayed for nineteen months.
 ? What was termination? | A policy of ending federal duties to tribes | A treaty with Canada | A school prize | A type of dance | It did great harm in the 1950s.
 ? About how many federally recognized tribes are there today? | More than 570 | 5 | 50 | 10,000 | Each has its own government.
-= africanamerican | African American History | Slavery, freedom, struggle and creativity.
+= africanamerican | African American History | Slavery, freedom, struggle and creativity. | 8
 == Slavery and Resistance
 > The Middle Passage
 Between about 1500 and the 1860s, about twelve and a half million Africans were forced onto ships to the Americas. The ocean crossing is called the Middle Passage. People were chained in dark, crowded decks. Nearly two million died on the way. About 400,000 were taken to the land that became the United States. They came from many peoples and brought skills in farming, metalwork, music and cooking.

@@ -2,14 +2,20 @@
 // History With Sona: the courses, textbooks, quizzes, exams, study guide and progress.
 // Plain JavaScript with no screen code, so other versions of the app can share it.
 // Copyright (C) 2026 Carol and Josh (jhdrummer3).
-var APP_NAME = "History With Sona", VERSION = "1.1.0";
-var PASS_QUIZ = 60, PASS_EXAM = 70, EXAM_SIZE = 20;
+var APP_NAME = "History With Sona", VERSION = "1.2.0";
+var PASS_QUIZ = 60, PASS_EXAM = 70;
 var COURSES = [];
+// Level 1 is first grade, 12 is twelfth grade, and 13 is college.
+var LEVELS = "First,Second,Third,Fourth,Fifth,Sixth,Seventh,Eighth,Ninth,Tenth,Eleventh,Twelfth".split(",").map(function (n) { return n + " grade"; }).concat("College");
+function levelName(n) { return LEVELS[n - 1] || ""; }
+function levelCourses(n) { return COURSES.filter(function (c) { return c.level === n; }); }
 
 // ---- Reading the course files ------------------------------------------------------------
-// = id | title | about        a course          * word | meaning       a word to know
+// = id | title | about | level (1 to 13)   a course
+// * word | meaning            a word to know
 // == title                    a chapter + lesson @ date | event         a date to know
 // > heading                   textbook heading   ? question | right | wrong | wrong | wrong | why
+//                                                (the youngest have only two wrong answers)
 // + text                      lesson paragraph   (any other line)       textbook paragraph
 function loadContent(texts) {
   COURSES.length = 0;
@@ -19,16 +25,18 @@ function loadContent(texts) {
       line = line.trim(); if (!line) return;
       var m = /^(==|[=>+*@?])\s+(.*)$/.exec(line), kind = m ? m[1] : "", rest = m ? m[2] : line, f = rest.split("|").map(function (x) { return x.trim(); });
       function need(count) { if (f.length !== count || f.some(function (x) { return !x; })) throw new Error("Line " + (n + 1) + " needs " + count + " parts: " + line); }
-      if (kind === "=") { need(3); c = { id: f[0], title: f[1], about: f[2], number: COURSES.length + 1, lessons: [] }; COURSES.push(c); l = null; return; }
+      if (kind === "=") { need(4); c = { id: f[0], title: f[1], about: f[2], level: +f[3], number: 0, lessons: [] }; if (!levelName(c.level)) throw new Error("No such level: " + line); COURSES.push(c); l = null; return; }
       if (kind === "==") { need(1); l = { course: c, title: rest, number: c.lessons.length + 1, id: c.id + "-" + (c.lessons.length + 1), book: [], lesson: [], words: [], dates: [], quiz: [] }; c.lessons.push(l); return; }
       if (kind === ">") l.book.push({ head: true, text: rest });
       else if (kind === "+") l.lesson.push({ head: false, text: rest });
       else if (kind === "*") { need(2); l.words.push({ word: f[0], means: f[1] }); }
       else if (kind === "@") { need(2); l.dates.push({ when: f[0], what: f[1] }); }
-      else if (kind === "?") { need(6); l.quiz.push({ q: f[0], answer: f[1], wrong: f.slice(2, 5), why: f[5], lesson: l }); }
+      else if (kind === "?") { need(f.length === 5 ? 5 : 6); l.quiz.push({ q: f[0], answer: f[1], wrong: f.slice(2, -1), why: f[f.length - 1], lesson: l }); }
       else l.book.push({ head: false, text: line });
     });
   });
+  COURSES.sort(function (a, b) { return a.level - b.level; });
+  LEVELS.forEach(function (x, i) { levelCourses(i + 1).forEach(function (c, k) { c.number = k + 1; }); });
   return COURSES;
 }
 function allLessons() { var out = []; COURSES.forEach(function (c) { out = out.concat(c.lessons); }); return out; }
@@ -41,7 +49,7 @@ function ask(q, rng) { return { q: q.q, answer: q.answer, choices: shuffle([q.an
 function wordQuestion(w, l, rng) {
   var others = [];
   l.course.lessons.forEach(function (x) { x.words.forEach(function (y) { if (y.word !== w.word) others.push(y.word); }); });
-  return { q: "Which word or name fits this meaning: " + w.means + "?", answer: w.word, choices: shuffle([w.word].concat(shuffle(others, rng).slice(0, 3)), rng), why: w.word + ": " + w.means + ".", lesson: l };
+  return { q: "Which word or name fits this meaning: " + w.means + "?", answer: w.word, choices: shuffle([w.word].concat(shuffle(others, rng).slice(0, l.quiz[0].wrong.length)), rng), why: w.word + ": " + w.means + ".", lesson: l };
 }
 function lessonQuiz(l, rng) { return shuffle(l.quiz, rng).map(function (q) { return ask(q, rng); }); }
 // Takes the same number from every lesson, as nearly as it can.
@@ -51,11 +59,12 @@ function mixed(c, rng, facts, words) {
   var b = deal(shuffle(c.lessons, rng).map(function (l) { return shuffle(l.words, rng).map(function (w) { return wordQuestion(w, l, rng); }); }), words);
   return shuffle(a.concat(b), rng);
 }
-function finalExam(c, rng) { return mixed(c, rng, 12, EXAM_SIZE - 12); }
+function examSize(c) { return c.level <= 2 ? 10 : c.level <= 5 ? 15 : c.level <= 12 ? 20 : 25; }
+function finalExam(c, rng) { var n = examSize(c), facts = n * 3 / 5; return mixed(c, rng, facts, n - facts); }
 function practice(c, rng) { return mixed(c, rng, 5, 5); }
 
 // ---- Progress --------------------------------------------------------------------------------
-function newProgress() { return { read: {}, seen: {}, quiz: {}, exam: {}, place: {}, notes: {}, points: 0, perfect: 0, practice: 0, badges: [], last: "" }; }
+function newProgress() { return { read: {}, seen: {}, quiz: {}, exam: {}, place: {}, notes: {}, points: 0, perfect: 0, practice: 0, badges: [], last: "", level: 0 }; }
 function fixProgress(p) {
   var d = newProgress(); p = p && typeof p === "object" ? p : {};
   for (var k in d) if (!(k in p) || typeof p[k] !== typeof d[k] || p[k] === null || Array.isArray(p[k]) !== Array.isArray(d[k])) p[k] = d[k];
@@ -69,6 +78,7 @@ function mergeProgress(to, from) {
   ["points", "perfect", "practice"].forEach(function (k) { to[k] += from[k]; });
   from.badges.forEach(function (b) { if (to.badges.indexOf(b) < 0) to.badges.push(b); });
   if (from.last) to.last = from.last;
+  if (!to.level) to.level = from.level;
   return to;
 }
 function percent(right, total) { return total ? Math.round(100 * right / total) : 0; }
@@ -99,6 +109,7 @@ function nextStep(p, c) {
 function overall(p) {
   return { courses: COURSES.length, finished: COURSES.filter(function (c) { return examPassed(p, c); }).length, lessons: allLessons().length, done: allLessons().filter(function (l) { return quizPassed(p, l); }).length, points: p.points };
 }
+function levelStats(p, n) { var all = levelCourses(n), done = all.filter(function (c) { return examPassed(p, c); }).length; return { courses: all.length, finished: done }; }
 function badgeList() {
   var list = [
     { id: "first", name: "First Step in Time", about: "Pass your first lesson quiz.", test: function (p, o) { return o.done >= 1; } },
@@ -110,6 +121,7 @@ function badgeList() {
     { id: "study", name: "Well Prepared", about: "Finish 5 practice quizzes in the Study Guide.", test: function (p) { return p.practice >= 5; } },
     { id: "all", name: "Master of History", about: "Pass the final exam of every course.", test: function (p, o) { return o.finished >= o.courses; } }
   ];
+  LEVELS.forEach(function (name, i) { list.push({ id: "level-" + (i + 1), name: name + " Finished", about: "Pass every final exam in " + name + ".", test: function (p) { var s = levelStats(p, i + 1); return s.finished === s.courses; } }); });
   COURSES.forEach(function (c) { list.push({ id: "course-" + c.id, name: "Graduate of " + c.title, about: "Pass the final exam.", test: function (p) { return examPassed(p, c); } }); });
   return list;
 }
@@ -165,13 +177,14 @@ function sentences(t) {
 
 var HELP_TEXT = [
   H("Welcome"), P("History With Sona, version " + VERSION + ". Every kind of history, for blind and sighted learners. Cristy and Marshall, the voices from Words with Cristy and Marshall, read everything to you."),
-  H("How a course works"), P("Choose a course. Each course has a textbook with one chapter for every lesson. Read the chapter, then the lesson, and then take the lesson quiz. Get 60 percent or more to pass. At the end of the course, study with the Study Guide, and take the final exam. It has 20 questions, and you need 70 percent. You can try again as often as you like."),
-  H("The tabs"), P("Courses has every course. Textbooks has every book by itself. Study Guide has the words, dates and facts to remember, your own notes, and practice quizzes. My Progress has your scores and badges. Sign In and Save Progress keeps your progress under your name. Settings has the voices, the text size and the colors."),
+  H("Your level"), P("There are thirteen levels, from first grade through college. Choose yours when you begin. The words, the chapters, the quizzes and the exams grow with the level. To choose another one, use the button Change my level, after the list of courses or in Settings. Your scores are kept. You can also show the courses of every level, and take any course you like."),
+  H("How a course works"), P("Choose a course. Each course has a textbook with one chapter for every lesson. Read the chapter, then the lesson, and then take the lesson quiz. Get 60 percent or more to pass. At the end of the course, study with the Study Guide, and take the final exam. It has 10 questions in first and second grade, 15 in third to fifth grade, 20 in sixth to twelfth grade, and 25 in college. You need 70 percent. You can try again as often as you like."),
+  H("The tabs"), P("Courses has the courses of your level. Textbooks has the books by themselves. Study Guide has the words, dates and facts to remember, your own notes, and practice quizzes. My Progress has your scores and badges. Sign In and Save Progress keeps your progress under your name. Settings has the voices, the text size and the colors."),
   H("Saving your progress"), P("Choose Sign In and Save Progress at the top of any page, or press Control S. If you are signed in, it saves at once and tells you. Your progress also saves by itself. If you are a guest, you can make a learner, or sign in to your name, and keep what you have done."),
   H("Listening"), P("Pages are read aloud when they open. F6 pauses, and F6 again goes on. F7 goes back one paragraph, and F8 goes forward one. If you leave a textbook chapter, it remembers your place. Escape stops the voice. Press Escape again to go back a page."),
-  H("Quizzes and exams"), P("Press 1, 2, 3 or 4 to answer, or move to an answer with Tab and press Enter. F5 says the question again. In a lesson quiz you hear at once if you were right, and why. In a final exam you hear your score at the end, with every question you missed and the right answer."),
+  H("Quizzes and exams"), P("Press the number of an answer, 1 to 4, or 1 to 3 in the youngest grades, or move to an answer with Tab and press Enter. F5 says the question again. In a lesson quiz you hear at once if you were right, and why. In a final exam you hear your score at the end, with every question you missed and the right answer."),
   H("All the keys"), P("F1 is help. F2 turns the voices on or off. F3 turns sound effects on or off. F5 repeats. F6 pauses or goes on. F7 is back, and F8 is forward. Control with 1 to 6 opens a tab. Control S saves your progress. Control Q closes the app. Tab and Shift Tab move. Enter or Space chooses. Escape stops the voice, or goes back."),
   H("With a screen reader"), P("Every page is made of real headings, text and buttons. If you would rather hear only your screen reader, press F2 to turn the voices off."),
-  H("About the textbooks"), P("The textbooks were written for this app in plain words, with help from Claude, an AI made by Anthropic. They are short introductions, and they have not been checked by a history teacher. If something matters for a school paper, check it in a second source, as good historians do."),
+  H("About the textbooks"), P("The textbooks were written for this app in plain words, with help from Claude, an AI made by Anthropic. They are short introductions, and they have not been checked by a history teacher. The levels are our own, and do not follow the plan of any one school or state. If something matters for a school paper, check it in a second source, as good historians do."),
   H("License"), P("Copyright 2026 Carol and Josh, jhdrummer3. Free software under the GNU Affero General Public License, version 3 or later. The voices are Kristin, public domain, and Joe, CC0, made with Piper.")
 ];

@@ -14,7 +14,7 @@ let
   marshallConfig = fetchurl { url = "${voices}/joe/medium/en_US-joe-medium.onnx.json"; hash = "sha256-m5GmUgkP+opJ42Vpr6msyOrSs6IqlQ6ObKEZFPPoXVY="; };
 in stdenv.mkDerivation {
   pname = "history-with-sona";
-  version = "1.1.0";
+  version = "1.2.0";
   src = lib.cleanSource ./.;
   nativeBuildInputs = [ wrapGAppsHook3 gobject-introspection ];
   buildInputs = [ gjs gtk3 at-spi2-core gsettings-desktop-schemas gst_all_1.gstreamer gst_all_1.gst-plugins-base gst_all_1.gst-plugins-good ];
@@ -52,7 +52,7 @@ in stdenv.mkDerivation {
     $out/libexec/history-with-sona-voices --check $out/share/history-with-sona/voices/cristy.onnx $out/share/history-with-sona/voices/marshall.onnx
   '';
   meta = {
-    description = "32 history courses with textbooks, lessons, quizzes, study guides and final exams, read aloud by Cristy and Marshall";
+    description = "History courses from first grade through college, with textbooks, lessons, quizzes, study guides and final exams, read aloud by Cristy and Marshall";
     homepage = "https://github.com/carol-weeks/history-with-sona";
     license = lib.licenses.agpl3Plus;
     mainProgram = "history-with-sona";

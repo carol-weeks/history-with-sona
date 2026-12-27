@@ -1,4 +1,4 @@
-= africa | African History | Kingdoms, trade, colonies and new nations on the continent where humans began.
+= africa | African History | Kingdoms, trade, colonies and new nations on the continent where humans began. | 7
 == Early African Civilizations
 > A huge and varied land
 Africa is the second largest continent, with thousands of peoples and perhaps two thousand languages. The Sahara was once green, with lakes and cattle. It dried out about five thousand years ago, and people moved toward rivers such as the Nile.
@@ -89,7 +89,7 @@ In 2002 the African Union was formed. Africa has the youngest population in the 
 ? What is Nollywood? | Nigeria's film industry | A forest | A political party | A mobile phone | It makes thousands of films.
 ? What is M-Pesa? | A way to pay by mobile phone | A mountain | A treaty | A kind of drum | It began in Kenya in 2007.
 ? How many countries are in Africa? | More than fifty | One | Twelve | Two hundred | Each has its own story.
-= asia | Asian History | China, India, Japan, Korea and Southeast Asia.
+= asia | Asian History | China, India, Japan, Korea and Southeast Asia. | 7
 == China's Dynasties
 > Han, Tang and Song
 The Qin dynasty fell quickly, but the Han dynasty ruled for about four hundred years, from 206 BCE to 220 CE. It chose many officials for learning, based on the teachings of Confucius. Confucius taught respect for parents, good order and good example. Paper was made in Han times. Under the Tang, from 618 to 907, poetry flowered and the capital, Chang'an, was the largest city in the world. Under the Song, China had printed books, paper money, the compass and gunpowder.
@@ -182,7 +182,7 @@ Japan occupied the region during the Second World War. Afterward its peoples cla
 ? How did Islam mostly come to Indonesia? | With traders | With Vikings | With Roman legions | By radio | Merchants brought it along sea routes.
 ? Who led the Khmer Rouge? | Pol Pot | Gandhi | Ho Chi Minh | King Sejong | His rule lasted from 1975 to 1979.
 ? What do people in Vietnam often call the war that ended in 1975? | The American War | The Great Leap | The Spice War | The Seven Years' War | The name depends on who tells the story.
-= europe | European History | From many warring kingdoms to a union of nations.
+= europe | European History | From many warring kingdoms to a union of nations. | 9
 == Peoples and Kingdoms
 > A small, crowded continent
 Europe is small, with a long coast, many rivers and many peoples. Before Rome, Celtic peoples lived from Ireland to central Europe. Germanic, Slavic, Greek, Latin and other peoples each left their languages. Because no one ruler ever held all of it for long, states had to compete. That brought both war and invention.

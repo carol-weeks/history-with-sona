@@ -1,4 +1,4 @@
-= musiclit | History of Music, Books and Film | Songs, stories, stages and screens.
+= musiclit | History of Music, Books and Film | Songs, stories, stages and screens. | 12
 == Songs and Stories Before Print
 > The first music
 Flutes about 40,000 years old show that music is very old. At Ugarit, in today's Syria, a hymn was written on clay around 1400 BCE. It is one of the oldest written songs we have. In Greece music, poetry and dance were one art. In China bells and strings were part of court ceremony. In West Africa drums and song carried history and news.
@@ -91,7 +91,7 @@ Writers from many lands reached the whole world: Chinua Achebe of Nigeria with T
 ? Who wrote Things Fall Apart? | Chinua Achebe | Toni Morrison | Bob Dylan | Charles Dickens | He was from Nigeria.
 ? Which styles did rock and roll grow from? | Rhythm and blues, gospel and country | Opera and plainchant | Waltz and ballet | Hip-hop and jazz rap | It came together in the 1950s.
 ? What was Motown? | A Detroit record company | A car race | A film studio in Paris | A kind of guitar | Stevie Wonder signed there at eleven.
-= economy | Economic and Labor History | Money, trade, business and the people who did the work.
+= economy | Economic and Labor History | Money, trade, business and the people who did the work. | 11
 == Trade and Money
 > Before coins
 At first people shared, gave gifts or swapped one thing for another. Swapping is called barter. It only works if each person wants what the other has. So people chose things that everyone would accept, such as grain, cattle, salt, shells and silver. Cowrie shells were used as money in Africa and Asia. In Mesopotamia debts were written on clay before there were any coins.
@@ -184,7 +184,7 @@ Japan, then South Korea, Taiwan, and above all China became great makers of good
 ? What set off the 2008 crisis? | Risky home loans | A war with Japan | A gold rush | Too much rain | Large banks failed.
 ? What did Muhammad Yunus win a Nobel Prize for? | Tiny loans to poor people | Building ships | Finding oil | Writing novels | Most of the borrowers were women.
 ? What happened in 1973? | Oil supplies were cut and prices jumped | The first coins were made | The euro began | China became communist | Lines formed at gas stations.
-= military | Military History | How wars were fought, and how people tried to limit them.
+= military | Military History | How wars were fought, and how people tried to limit them. | 10
 == Ancient and Medieval War
 > First armies
 The first cities built walls, which tells us that they feared attack. One of the first battles we can describe in detail is Kadesh, around 1274 BCE, between Egypt and the Hittites. Thousands of chariots fought. Neither side truly won. A later peace treaty between them is the oldest whose text we have from both sides.

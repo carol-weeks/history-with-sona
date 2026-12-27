@@ -1,4 +1,4 @@
-= government | History of Law and Government | Who rules, who decides, and how power is kept in check.
+= government | History of Law and Government | Who rules, who decides, and how power is kept in check. | 8
 == The First Laws
 > From custom to code
 Small groups can live by custom, what everyone knows is done. Cities needed written rules. The oldest law code we know is that of Ur-Nammu, a king in Mesopotamia, from about 2100 BCE. It often set fines instead of bodily punishment. Hammurabi's code came about 350 years later. When laws are written and set up in public, even a ruler finds it harder to change them on a whim.
@@ -91,7 +91,7 @@ A statement is not a guarantee. Amnesty International, begun in 1961 by Peter Be
 ? Who has human rights? | Every person | Only citizens | Only adults | Only voters | They belong to people because they are human.
 ? What does Amnesty International ask people to do? | Write letters for prisoners | Join an army | Buy sugar | Run for president | It began in 1961.
 ? What did Loving versus Virginia end? | Bans on marriage between people of different races | The secret ballot | Slavery | Child labor | The ruling came in 1967.
-= dailylife | History of Everyday Life | Food, clothes, homes, childhood and play.
+= dailylife | History of Everyday Life | Food, clothes, homes, childhood and play. | 5
 == What People Ate
 > Bread, rice and beans
 For most of history most people ate mostly one plant food: wheat bread, rice, corn, millet or potatoes, with beans and vegetables. Meat was for feasts. Egyptian workers were paid in bread and beer. Romans loved a fish sauce called garum. In medieval Europe poor people ate dark bread and a thick soup called pottage.
@@ -184,7 +184,7 @@ Festivals mark the seasons, faith and freedom. Midwinter feasts of light are fou
 ? What did Jackie Robinson do in 1947? | Broke baseball's color line | Won the first marathon | Invented goalball | Wrote soccer's rules | He joined the Brooklyn Dodgers.
 ? What is inside a goalball? | Bells | Sand only | Water | A light | Players find it by sound.
 ? Who started the games that became the Paralympics? | Ludwig Guttmann | Pierre de Coubertin | James Naismith | Friedrich Froebel | He began with injured soldiers in 1948.
-= environment | History of the Sea, Travel and the Environment | People, places, ships, roads and the living Earth.
+= environment | History of the Sea, Travel and the Environment | People, places, ships, roads and the living Earth. | 6
 == Life Shaped by the Land
 > Land and climate
 Geography does not decide history, but it shapes it. Rivers gave Egypt and Mesopotamia their farms. Mountains kept the Greeks apart. The sea protected Japan and Britain. Climate matters too. A cold spell from about 1300 to 1850, called the Little Ice Age, brought bad harvests and hunger. In 1815 the volcano Tambora erupted in Indonesia. The next year was called the year without a summer. Snow fell in New England in June.
@@ -276,7 +276,7 @@ In 1985 scientists reported a growing hole in the ozone layer, which shields us 
 ? What does the ozone layer do? | Shields us from harmful rays | Makes rain | Holds up clouds | Feeds plants | It is slowly healing.
 ? What does the ozone agreement of 1987 show? | The world can act together | Nothing can be done | Science is always wrong | Only one country matters | Nations stopped making the harmful gases.
 ? When was the first Earth Day? | 1970 | 1872 | 1945 | 2015 | About twenty million Americans joined in.
-= ideas | History of Ideas and Education | How people have thought, taught and learned.
+= ideas | History of Ideas and Education | How people have thought, taught and learned. | 12
 == Great Thinkers of the Ancient World
 > Three homes of philosophy
 Around 500 BCE people in Greece, India and China were asking similar questions. What is a good life? What is real? How can we know? In Greece Socrates, Plato and Aristotle built a tradition of debate and logic. In India the Upanishads and the Buddha asked about the self and suffering. In China Confucius taught duty and kindness, while Laozi, by tradition, taught the Dao, the Way, which flows like water and does not force.
@@ -367,7 +367,7 @@ Correspondence courses let people study by mail. The Hadley school, begun in 192
 ? What did John Dewey believe about children? | They learn by doing | They should never talk | They learn only from books | They need no school | He wrote around 1900.
 ? How has reading changed since 1800? | From about one adult in eight to nearly seven in eight | It has not changed | Fewer people read now | Everyone read in 1800 | It is one of history's greatest changes.
 ? What did a 1975 American law do? | Opened public school to all disabled children | Closed boarding schools | Began kindergarten | Banned homework | Before it, many had no school at all.
-= family | Family, Local and Personal History | Be the historian of your own family and town.
+= family | Family, Local and Personal History | Be the historian of your own family and town. | 5
 == Your Family Story
 > Begin with yourself
 Genealogy is the study of family lines. Begin with what you know: your own name, dates and places. Then go back one step at a time, to parents and grandparents. Do not begin with a famous person and try to connect to them. Write or record each fact, and note where it came from.

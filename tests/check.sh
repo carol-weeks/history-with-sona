@@ -32,7 +32,9 @@ k() { for x in "$@"; do xdotool key "$x"; sleep 0.7; done; }
 shot() { sleep 0.5; import -window root "$OUT/$1.png"; }
 note() { echo "-- $1" >> "$HISTORY_VOICE_LOG"; }
 xdotool search --name "History With Sona" windowfocus; sleep 0.5
-k Return; xdotool type --delay 40 "Pat"; k Tab Tab Tab Return; sleep 1
+k Return; xdotool type --delay 40 "Pat"; k Tab Tab Tab Return; sleep 2; shot level-$PART
+[ $PART = quiz ] && k Tab Tab Tab Tab Tab     # sixth grade; the others stay in first grade
+k Return; sleep 1
 case $PART in
 reading) shot courses; k Return; shot course; k Return; sleep 12; shot textbook; note "F6 pause"; k F6; sleep 3; note "F6 go on"; k F6; sleep 4; note F8; k F8; sleep 4; note F7; k F7; sleep 4; note "Escape twice"; k Escape Escape; sleep 3 ;;
 quiz) k ctrl+3; shot study; k Return Tab Return; sleep 9; shot question; note "answer 2"; k 2; sleep 5; shot answer; k ctrl+6; sleep 3; shot settings ;;

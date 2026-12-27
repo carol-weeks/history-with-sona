@@ -18,7 +18,7 @@ const SELFTEST = GLib.getenv("HISTORY_SELFTEST"), SILENT = !!GLib.getenv("HISTOR
 const enc = new TextEncoder(), dec = new TextDecoder();
 function readText(path) { const [, bytes] = GLib.file_get_contents(path); return dec.decode(bytes); }
 function inRoot(...parts) { return GLib.build_filenamev([ROOT, ...parts]); }
-const NS = (0, eval)(readText(inRoot("www", "history.js")) + "\n;({ APP_NAME, VERSION, PASS_QUIZ, PASS_EXAM, COURSES, loadContent, allLessons, nextLesson, makeRng, lessonQuiz, finalExam, practice, newProgress, fixProgress, mergeProgress, quizPassed, examPassed, record, courseStats, courseSummary, nextStep, overall, badgeList, newBadges, bookPage, lessonPage, studyPage, studyCourse, spoken, sentences, H, P, HELP_TEXT })");
+const NS = (0, eval)(readText(inRoot("www", "history.js")) + "\n;({ APP_NAME, VERSION, PASS_QUIZ, PASS_EXAM, COURSES, LEVELS, levelName, levelCourses, levelStats, examSize, loadContent, allLessons, nextLesson, makeRng, lessonQuiz, finalExam, practice, newProgress, fixProgress, mergeProgress, quizPassed, examPassed, record, courseStats, courseSummary, nextStep, overall, badgeList, newBadges, bookPage, lessonPage, studyPage, studyCourse, spoken, sentences, H, P, HELP_TEXT })");
 {
   const names = [], dir = Gio.File.new_for_path(inRoot("content")).enumerate_children("standard::name", 0, null);
   for (let f; (f = dir.next_file(null));) if (/\.txt$/.test(f.get_name())) names.push(f.get_name());
@@ -248,7 +248,7 @@ class Win {
   readFrom(i, intro) {
     if (!this.settings.voice) { this.say("The voices are off. Press F2 to turn them on."); return; }
     const o = this.reading, who = this.who(o.kind), parts = intro ? [{ text: intro, who: who }] : [];
-    for (let k = i; k < this.blocks.length; k++) parts.push({ text: (this.blocks[k].say || this.blocks[k].text) + (this.blocks[k].head ? "." : ""), who: who, mark: k });
+    for (let k = i; k < this.blocks.length; k++) parts.push({ text: (this.blocks[k].say || this.blocks[k].text) + (this.blocks[k].head && !/[.!?]$/.test(this.blocks[k].text) ? "." : ""), who: who, mark: k });
     if (o.after) parts.push({ text: o.after, who: who });
     this.nowAt = i;
     this.tell(parts, k => { this.nowAt = k; if (o.place && k > 0) { this.prog().place[o.place] = k; this.persist(); } this.markPara(k); }, () => { this.nowAt = 0; if (o.place) delete this.prog().place[o.place]; if (o.done) o.done(); this.persist(); });
@@ -310,19 +310,42 @@ class Win {
     if (name) { const u = this.store.users[name]; u.settings = fillSettings(u.settings); u.progress = NS.fixProgress(u.progress); if (carry && !fresh) NS.mergeProgress(u.progress, carry); this.settings = u.settings; this.store.last = name; saved = saveStore(this.store); }
     else { this.settings = fillSettings(this.settings); this.guest = NS.newProgress(); }
     this.voices.settings = this.settings; this.applyStyle();
-    this.coursesPage(!saved ? "Your progress could not be saved on this computer. The disk may be full." : name ? (fresh ? "Welcome, " : "Welcome back, ") + name + "!" + (carry || fresh === "kept" ? " Your guest progress is saved under your name." : "") : "Hello, guest! Your progress will not be saved.");
+    this.every = false;
+    const greet = !saved ? "Your progress could not be saved on this computer. The disk may be full." : name ? (fresh ? "Welcome, " : "Welcome back, ") + name + "!" + (carry || fresh === "kept" ? " Your guest progress is saved under your name." : "") : "Hello, guest! Your progress will not be saved.";
+    if (this.prog().level) this.coursesPage(greet); else this.levelPage(greet);
   }
+
+  // ---- levels
+  levelPage(greet) {
+    const p = this.prog(), back = p.level ? () => this.coursesPage() : null;
+    const items = NS.LEVELS.map((name, i) => { const n = i + 1, s = NS.levelStats(p, n); return this.button(name + (n === p.level ? ", your level now" : "") + (s.finished ? ", " + s.finished + " of " + s.courses + " courses finished" : ""), () => { p.level = n; this.every = false; const ok = this.persist(); this.coursesPage(name + "." + (ok ? "" : " It could not be saved.")); }, NS.levelCourses(n).map(c => c.title).join(", ")); });
+    const text = "Choose your level, from first grade through college. You can change it at any time, and your scores are kept.";
+    this.page("level", "Choose your level", [this.label(text), ...items, back ? this.button("_Back", back) : null], items[(p.level || 1) - 1], back, "courses");
+    this.say((greet ? greet + " " : "") + text);
+  }
+  // The courses to list: those of the learner's level, or all of them under a heading for each level.
+  listed(make) {
+    const p = this.prog(), buttons = [], out = [];
+    (this.every || !p.level ? NS.LEVELS.map((x, i) => i + 1) : [p.level]).forEach(n => { if (this.every) out.push(this.label(NS.levelName(n), "big")); NS.levelCourses(n).forEach(c => { const b = make(c); buttons.push(b); out.push(b); }); });
+    return [out, buttons];
+  }
+  levelButtons(again) {
+    const p = this.prog();
+    return [this.label("Levels", "big"), this.button("Change my _level", () => this.levelPage(), "Your level is " + (NS.levelName(p.level) || "not chosen yet")),
+      this.button(this.every && p.level ? "Show only _my level, " + NS.levelName(p.level) : "Show _every level", () => { this.every = !this.every; again(); })];
+  }
+  here() { const p = this.prog(); return this.every || !p.level ? "every level" : NS.levelName(p.level); }
 
   // ---- courses
   coursesPage(greet) {
-    const p = this.prog(), o = NS.overall(p), last = NS.COURSES.find(c => c.id === p.last), items = [];
+    const p = this.prog(), o = this.every || !p.level ? NS.overall(p) : NS.levelStats(p, p.level), last = NS.COURSES.find(c => c.id === p.last), items = [];
     if (last && NS.nextStep(p, last)) items.push(this.button("_Go on with " + last.title, () => this.coursePage(last)));
-    NS.COURSES.forEach(c => { const s = NS.courseStats(p, c); items.push(this.button(c.number + ". " + c.title + (s.percent ? ", " + s.percent + " percent done" : ""), () => this.coursePage(c), c.about)); });
-    this.page("courses", "Courses", [this.label("You have finished " + o.finished + " of " + o.courses + " courses. Choose a course."), ...items], items[0], null, "courses");
-    this.say((greet ? greet + " " : "") + "There are " + o.courses + " courses in history. You have finished " + o.finished + ". Choose a course.");
+    const [list, buttons] = this.listed(c => { const s = NS.courseStats(p, c); return this.button(c.number + ". " + c.title + (s.percent ? ", " + s.percent + " percent done" : ""), () => this.coursePage(c), c.about); }), focus = items[0] || buttons[0];
+    this.page("courses", "Courses", [this.label("Level: " + this.here() + ". You have finished " + o.finished + " of " + o.courses + " courses. Choose a course."), ...items, ...list, ...this.levelButtons(() => this.coursesPage())], focus, null, "courses");
+    this.say((greet ? greet + " " : "") + "There are " + o.courses + " courses in " + this.here() + ". You have finished " + o.finished + ". Choose a course.");
   }
   coursePage(c) {
-    const p = this.prog(), next = NS.nextStep(p, c), items = [this.label(c.about), this.label(NS.courseSummary(p, c) + ".")]; p.last = c.id; this.persist();
+    const p = this.prog(), next = NS.nextStep(p, c), items = [this.label(NS.levelName(c.level) + ". " + c.about), this.label(NS.courseSummary(p, c) + ".")]; p.last = c.id; this.persist();
     const word = { book: "Read chapter ", lesson: "Take lesson ", quiz: "Take the quiz for lesson " };
     const nextText = !next ? "" : next.kind === "exam" ? "Take the final exam" : word[next.kind] + next.lesson.number + ": " + next.lesson.title;
     const go = next ? this.button("_Next: " + nextText, () => (next.kind === "exam" ? this.examIntro(c) : next.kind === "book" ? this.bookPage(next.lesson) : next.kind === "lesson" ? this.lessonPage(next.lesson) : this.startQuiz("quiz", next.lesson))) : null;
@@ -336,9 +359,9 @@ class Win {
 
   // ---- textbooks
   booksPage() {
-    const p = this.prog(), items = NS.COURSES.map(c => this.button(c.title + (NS.courseStats(p, c).read ? ", " + NS.courseStats(p, c).read + " of " + c.lessons.length + " chapters read" : ""), () => this.bookContents(c, true), c.about));
-    this.page("books", "Textbooks", [this.label("There is a textbook for every course."), ...items], items[0], () => this.coursesPage(), "books");
-    this.say("Textbooks. There is one for every course. Choose a book.");
+    const p = this.prog(), [list, buttons] = this.listed(c => this.button(c.title + (NS.courseStats(p, c).read ? ", " + NS.courseStats(p, c).read + " of " + c.lessons.length + " chapters read" : ""), () => this.bookContents(c, true), c.about));
+    this.page("books", "Textbooks", [this.label("There is a textbook for every course. These are for " + this.here() + "."), ...list, ...this.levelButtons(() => this.booksPage())], buttons[0], () => this.coursesPage(), "books");
+    this.say("Textbooks for " + this.here() + ". There is one for every course. Choose a book.");
   }
   bookContents(c, fromTab) {
     const p = this.prog(), back = () => (fromTab ? this.booksPage() : this.coursePage(c));
@@ -362,7 +385,7 @@ class Win {
   }
   examIntro(c) {
     const p = this.prog(), left = c.lessons.filter(l => !NS.quizPassed(p, l)).length, back = () => this.coursePage(c);
-    const text = "The final exam has 20 questions from every lesson of this course. You need " + NS.PASS_EXAM + " percent to pass. You will hear your score, and the answers you missed, at the end. " + (left ? "You have not passed " + left + " of the lesson quizzes yet, so you may want to study first." : "You have passed every lesson quiz. You are ready!");
+    const text = "The final exam has " + NS.examSize(c) + " questions from every lesson of this course. You need " + NS.PASS_EXAM + " percent to pass. You will hear your score, and the answers you missed, at the end. " + (left ? "You have not passed " + left + " of the lesson quizzes yet, so you may want to study first." : "You have passed every lesson quiz. You are ready!");
     const study = this.button("_Study first", () => this.studyCourse(c)), start = this.button("Start the _final exam", () => this.startQuiz("exam", c));
     this.page("examintro", "Final exam: " + c.title, [this.label(text), start, study, this.button("_Back to the course", back)], left ? study : start, back, "courses");
     this.say("Final exam for " + c.title + ". " + text, "question");
@@ -418,9 +441,9 @@ class Win {
 
   // ---- study guide
   studyTab() {
-    const p = this.prog(), items = NS.COURSES.map(c => this.button(c.title + (NS.examPassed(p, c) ? ", exam passed" : ""), () => this.studyCourse(c)));
-    this.page("study", "Study Guide", [this.label("Use the study guide before your final exam. Choose a course."), ...items], items[0], () => this.coursesPage(), "study");
-    this.say("Study Guide. Use it before your final exam. It has the words, dates and facts to remember, and practice questions. Choose a course.");
+    const p = this.prog(), [list, buttons] = this.listed(c => this.button(c.title + (NS.examPassed(p, c) ? ", exam passed" : ""), () => this.studyCourse(c)));
+    this.page("study", "Study Guide", [this.label("Use the study guide before your final exam. These are for " + this.here() + ". Choose a course."), ...list, ...this.levelButtons(() => this.studyTab())], buttons[0], () => this.coursesPage(), "study");
+    this.say("Study Guide for " + this.here() + ". Use it before your final exam. It has the words, dates and facts to remember, and practice questions. Choose a course.");
   }
   studyCourse(c) {
     const p = this.prog(), all = this.button("Read the _whole study guide", () => this.studyAll(c));
@@ -445,9 +468,9 @@ class Win {
   // ---- progress, account, settings, help
   progressPage() {
     const p = this.prog(), o = NS.overall(p), badges = NS.badgeList(), mine = badges.filter(b => p.badges.includes(b.id)), begun = NS.COURSES.filter(c => NS.courseStats(p, c).percent > 0);
-    const text = "You have passed " + o.done + " of " + o.lessons + " lesson quizzes and " + o.finished + " of " + o.courses + " final exams. You have " + o.points + " points and " + mine.length + " badges.";
+    const lv = p.level ? NS.levelStats(p, p.level) : null, text = (lv ? "Your level is " + NS.levelName(p.level) + ". You have finished " + lv.finished + " of its " + lv.courses + " courses. In all levels, you" : "You") + " have passed " + o.done + " of " + o.lessons + " lesson quizzes and " + o.finished + " of " + o.courses + " final exams. You have " + o.points + " points and " + mine.length + " badges.";
     const items = begun.map(c => this.button(c.title + ": " + NS.courseStats(p, c).percent + " percent. " + NS.courseSummary(p, c), () => this.coursePage(c)));
-    const more = [this.label("My badges", "big"), this.label(mine.length ? mine.map(b => b.name).join(", ") + "." : "None yet. Pass your first lesson quiz to earn one."), this.label("Badges to earn", "big"), this.label(badges.filter(b => !mine.includes(b) && !b.id.startsWith("course-")).map(b => b.name + ": " + b.about).join("\n") + "\nAlso a badge for each final exam you pass.")];
+    const more = [this.label("My badges", "big"), this.label(mine.length ? mine.map(b => b.name).join(", ") + "." : "None yet. Pass your first lesson quiz to earn one."), this.label("Badges to earn", "big"), this.label(badges.filter(b => !mine.includes(b) && !/^(course|level)-/.test(b.id)).map(b => b.name + ": " + b.about).join("\n") + "\nAlso a badge for each final exam you pass, and for each level you finish.")];
     const back = this.button("_Back to all courses", () => this.coursesPage());
     this.page("progress", "My Progress", [this.label(text), this.label("Courses you have begun", "big"), ...(items.length ? items : [this.label("None yet.")]), ...more, back], items[0] || back, () => this.coursesPage(), "progress");
     this.say("My Progress. " + text + (mine.length ? " Your badges are: " + mine.map(b => b.name).join(", ") + "." : ""));
@@ -493,7 +516,7 @@ class Win {
     radios.forEach(([id, r]) => r.connect("toggled", () => { if (!r.get_active()) return; st.reader = id; this.persist(); this.tell(id === "both" ? [{ text: "I read the textbooks and the study guide.", who: "cristy" }, { text: "And I read the lessons and ask the questions.", who: "marshall" }] : [{ text: "I will read everything to you.", who: id }]); }));
     const first = check("The _voices are on", "voice", () => { if (!st.voice) this.hush(); });
     this.page("settings", "Settings", [first, check("_Read pages aloud when they open", "autoRead"), check("Say the _buttons as I move", "speakMenus"), this.label("Who reads", "big"), ...radios.map(r => r[1]), scale("Voice s_peed", "speed", 60, 180, true), scale("Voice vo_lume", "voiceVolume", 20, 100, true),
-      this.label("Sounds", "big"), check("Sound _effects", "sounds"), scale("Sound effects vol_ume", "soundVolume", 5, 100), this.label("Screen", "big"), check("Large te_xt", "large", () => this.applyStyle()), check("High _contrast colors", "contrast", () => this.applyStyle()), this.button("_Help", () => this.helpPage(() => this.settingsPage()))], first, () => this.coursesPage(), "settings");
+      this.label("Sounds", "big"), check("Sound _effects", "sounds"), scale("Sound effects vol_ume", "soundVolume", 5, 100), this.label("Screen", "big"), check("Large te_xt", "large", () => this.applyStyle()), check("High _contrast colors", "contrast", () => this.applyStyle()), this.label("Level", "big"), this.button("Change my _level", () => this.levelPage(), "Your level is " + (NS.levelName(this.prog().level) || "not chosen yet")), this.button("_Help", () => this.helpPage(() => this.settingsPage()))], first, () => this.coursesPage(), "settings");
     this.say("Settings. The voices, the sounds, the text size and the colors.");
   }
   helpPage(back) { this.readingPage("help", "Help", NS.HELP_TEXT, { kind: "menu" }, [this.button("_Back", back)], back, this.signedIn ? "" : null); }
@@ -505,7 +528,7 @@ class Win {
     if (ctrl && name.toLowerCase() === "s") { this.saveNow(); return true; }
     if (ctrl && name.toLowerCase() === "q") { this.win.destroy(); return true; }
     if (ctrl && key >= 1 && key <= TABS.length && this.signedIn) { this.openTab(TABS[key - 1][0]); return true; }
-    if (!ctrl && !alt && this.pageId === "question" && key >= 1 && key <= 4) { this.answer(this.quiz.qs[this.quiz.i].choices[key - 1]); return true; }
+    if (!ctrl && !alt && this.pageId === "question" && key >= 1 && key <= this.quiz.qs[this.quiz.i].choices.length) { this.answer(this.quiz.qs[this.quiz.i].choices[key - 1]); return true; }
     const keys = {
       F1: () => { if (this.pageId !== "help") this.helpPage(this.signedIn ? () => this.coursesPage() : () => this.signInPage()); },
       F2: () => { st.voice = !st.voice; this.persist(); if (st.voice) this.say("The voices are on."); else { this.hush(); this.show("The voices are off."); } },
@@ -524,10 +547,12 @@ class Win {
 function selfTest(w) {
   const check = (c, m) => { if (!c) throw new Error("self test: " + m); };
   const finish = wrong => { while (w.pageId === "question" || w.pageId === "answer") { if (w.pageId === "question") { const q = w.quiz.qs[w.quiz.i]; w.answer(w.quiz.i < wrong ? q.choices.find(c => c !== q.answer) : q.answer); } else w.win.get_focus().clicked(); } };
-  w.store.users.Tester = { salt: "", hash: "", settings: {}, progress: NS.newProgress() }; w.useLearner("Tester", true);
+  w.store.users.Tester = { salt: "", hash: "", settings: {}, progress: NS.newProgress() }; w.useLearner("Tester", true); check(w.pageId === "level", "a new learner chooses a level");
+  NS.LEVELS.forEach((x, i) => { w.levelPage(); w.prog().level = i + 1; for (const t of ["courses", "books", "study"]) { w.every = false; w.openTab(t); check(w.win.get_focus(), x + " " + t); } }); w.every = true; for (const t of ["courses", "books", "study"]) w.openTab(t); w.every = false; w.prog().level = 6;
   for (const t of TABS) { w.openTab(t[0]); check(w.win.get_focus(), t[0] + " has focus"); }
   for (const c of NS.COURSES) { w.coursePage(c); w.bookContents(c); w.studyCourse(c); w.studyAll(c); w.examIntro(c); for (const l of c.lessons) { w.bookPage(l); check(w.paras.length === w.blocks.length, "paragraphs"); w.lessonPage(l); w.studyLesson(l, () => w.studyTab()); } }
-  const c = NS.COURSES[0], l = c.lessons[0], p = w.prog();
+  const c = NS.levelCourses(6)[0], l = c.lessons[0], p = w.prog(), young = NS.levelCourses(1)[0];
+  w.startQuiz("exam", young); check(w.quiz.qs.length === 10 && w.quiz.qs.every(q => q.choices.length === 3), "a short exam for first grade"); finish(0); check(NS.examPassed(p, young), "first grade exam passed");
   w.startQuiz("quiz", l); finish(0); check(w.pageId === "result" && p.quiz[l.id] === 100 && p.badges.includes("first"), "quiz saved with a badge");
   w.startQuiz("exam", c); finish(7); check(p.exam[c.id] === 65 && !NS.examPassed(p, c) && w.quiz.missed.length === 7, "exam failed at 65");
   w.startQuiz("exam", c); finish(6); check(NS.examPassed(p, c), "exam passed at 70"); w.startQuiz("practice", c); finish(1);
@@ -535,8 +560,9 @@ function selfTest(w) {
   check(w.prog().quiz[c.lessons[1].id] === 100 && w.prog().exam[c.id] === 70, "guest progress added to a name");
   w.useLearner(""); check(!Object.keys(w.guest.quiz).length, "a new guest starts empty"); w.startQuiz("quiz", l); finish(0); w.signInPage(); w.signIn("Tester"); w.saveNow();
   w.newLearnerPage(); w.passwordPage(); w.helpPage(() => w.coursesPage()); w.settings.large = w.settings.contrast = true; w.applyStyle(); w.progressPage();
-  check(JSON.parse(readText(PROFILES)).users.Tester.progress.exam[c.id] === 70, "saved on disk");
-  print("SELFTEST OK " + NS.COURSES.length + " courses");
+  const kept = JSON.parse(readText(PROFILES)).users.Tester.progress; check(kept.exam[c.id] === 70 && kept.level === 6, "saved on disk");
+  delete kept.level; w.store.users.Older = { salt: "", hash: "", settings: {}, progress: kept }; w.useLearner("Older"); check(w.pageId === "level" && w.prog().exam[c.id] === 70, "a learner from an older version keeps the scores and chooses a level");
+  print("SELFTEST OK " + NS.COURSES.length + " courses in " + NS.LEVELS.length + " levels");
 }
 const app = new Gtk.Application({ application_id: APP_ID, flags: Gio.ApplicationFlags.FLAGS_NONE });
 let main = null;

@@ -1,0 +1,363 @@
+= empires | Empires Compared | How empires rise, rule and fall, studied by comparing them. | 9
+== What Makes an Empire
+> A working definition
+An empire is a large state that rules many different peoples, usually unequally. A nation may think of its citizens as members of one group. An empire takes difference for granted and tries to manage it. Rome, Han China, Persia, Mali, the Mongols, the Ottomans, the Inca and Britain differed enormously, yet each had to solve the same problems: how to collect resources, how to move information, how to win obedience, and how to choose the next ruler.
+> Force and consent
+Conquest begins most empires, but force alone is expensive. A garrison in every village would cost more than the village could pay. Successful empires therefore bargain. They leave local elites in place, reward loyalty with offices and honors, and offer security along the roads. Historians call the people who link rulers and ruled intermediaries. An empire without intermediaries is blind and deaf.
+> Comparing with care
+Comparison is a method, not just a list. A useful comparison asks the same question of each case, looks for differences as well as similarities, and then explains them. Comparing Rome and Han China, for example, raises a real puzzle. Both governed roughly fifty to sixty million people at about the same time. After collapse, China was reunited again and again. Western Europe never was. Geography, a shared written script and a trained civil service are among the explanations that historians weigh.
++ Goal: define empire precisely, and use comparison to ask better questions.
++ A strong comparison has three moves. State the shared problem. Describe how each case handled it. Explain why they differed. Weak comparisons stop after the second move.
++ When you hear the word empire used as an insult or as praise, set the feeling aside and test the definition. Does the state rule different peoples unequally?
++ Try it: choose two empires and one of the four shared problems. Speak a three-sentence comparison, one sentence for each move.
+* Empire | A large state that rules many different peoples, usually unequally
+* Intermediaries | Local people who link rulers with those they rule
+* Elite | A small group with much power, wealth or education
+* Garrison | Soldiers stationed in a place in order to control it
+@ 27 BCE to 180 CE | The Roman Empire at its most stable
+@ 206 BCE to 220 CE | The Han dynasty rules China
+? What best defines an empire? | A large state that rules different peoples unequally | Any country with a king | A country with one language | A group of equal nations | Managing difference is at the heart of empire.
+? Why do successful empires rely on intermediaries? | Ruling by force alone costs too much | They dislike roads | Soldiers refuse to travel | Local people all speak one language | Local elites keep order and collect taxes.
+? What does a strong comparison do that a weak one does not? | It explains the differences | It lists more dates | It picks a winner | It avoids evidence | Description is only the second step.
+? What puzzle does comparing Rome and Han China raise? | Why China was reunited while western Europe was not | Why neither had an army | Why both used Latin | Why both began in 1500 | Script, geography and civil service are possible explanations.
+? Which is one of the four problems every empire faced? | How to choose the next ruler | How to invent gunpowder | How to abolish farming | How to hold free elections | The others were resources, information and obedience.
+== Tools of Rule
+> Roads, scripts and money
+Information is power only if it arrives in time. Persia had its Royal Road, the Inca had relay runners, and the Mongols had the yam, a chain of horse stations. Standard weights, coins and writing made distant places legible, that is, readable to a ruler. A province that can be counted can be taxed. The census is therefore one of the oldest tools of empire, and people have often had good reason to avoid it.
+> Law and religion
+Some empires extended their own law to more and more subjects. In 212 CE Rome granted citizenship to nearly all free people within its borders, partly in order to tax them. The Ottomans let religious communities keep their own courts. The Mughal ruler Akbar ended the tax on non-Muslims in 1564 and held debates among scholars of many faiths. His great-grandson Aurangzeb brought the tax back in 1679. Historians still argue about how much that choice weakened the empire.
+> Moving people
+Empires also ruled by moving people. The Assyrians and the Inca resettled conquered groups far from home, in order to break resistance and to farm new land. The Ottomans recruited Christian boys as soldiers and officials who owed everything to the sultan. Such policies could open a path to power for some, and at the same time destroy families and communities.
++ Goal: explain how information, law and resettlement supported imperial power.
++ The idea of legibility comes from the scholar James C. Scott. Think of surnames, street numbers and maps. They help you to find a house. They also help a tax collector to find you.
++ Tolerance in an empire was usually a policy, not a principle. It lasted as long as it was useful. Even so, for people living under it, the difference between tolerance and persecution was life itself.
++ Try it: list three ways a modern government makes you legible. Which ones help you, and which would you rather limit?
+* Legible | Easy for a ruler to count, map and tax
+* Yam | The Mongol system of horse stations for messages
+* Tolerance | Allowing beliefs or customs that differ from one's own
+* Resettlement | Moving a group of people to a new place, often by force
+@ 212 | Rome gives citizenship to nearly all free people in the empire
+@ 1564 | Akbar ends the tax on non-Muslims
+? Why did rulers want a census? | To count people for taxes and armies | To celebrate birthdays | To elect a president | To teach reading | What can be counted can be taxed.
+? What does legible mean in this chapter? | Easy for a ruler to count and tax | Written in ink | Beautifully painted | Hard to reach | The idea comes from James C. Scott.
+? What did Rome do in 212 CE? | Gave citizenship to nearly all free people | Ended its army | Split into fifty states | Banned coins | One aim was more tax income.
+? Why did the Inca resettle conquered groups? | To break resistance and farm new land | To give them holidays | To hide them from Spain | To teach them Greek | The Assyrians had done the same.
+? How should we understand tolerance in most empires? | As a useful policy that could be reversed | As a modern human right | As something that never existed | As a law of nature | Aurangzeb reversed Akbar's tax policy.
+== Resistance and Everyday Politics
+> More than rebellion
+Open rebellion was dangerous and usually failed, so most resistance was quiet. People hid grain, worked slowly, spread rumors, told jokes, fled to the hills, or kept a banned faith in private. Scott calls these the weapons of the weak. They leave few traces, because the people who used them did not want to be noticed. Historians must read official complaints about lazy or lying subjects against the grain, as evidence of resistance.
+> When revolts broke out
+Large revolts tended to come when several pressures met: new taxes, bad harvests, insult to religion, and signs that the rulers were weak. The Jewish revolt against Rome in 66 CE, the Yellow Turban rising in Han China in 184, and the great Indian uprising of 1857 each fit this pattern in part. Leaders often promised to restore a better past and not to build something new.
+> Collaboration
+Collaboration is a harsh word today, but few people under empire had simple choices. A village headman who collected taxes might also shield his neighbors from worse. Malintzin, who translated for Cortes, had herself been given away as a slave. Historians try to rebuild the choices that people actually had before they judge the choices that they made.
++ Goal: recognize quiet resistance and complicated choices in the evidence.
++ To read against the grain is to use a source for something its author did not intend. A slave owner's complaint about broken tools may be a record of protest.
++ Beware of the winners' word for things. The 1857 uprising has been called a mutiny, a rebellion and a war of independence. Each word carries an argument.
++ Try it: take the sentence, the natives are idle and refuse to work the mines. Say in your own words what may really have been happening.
+* Weapons of the weak | Quiet forms of resistance used by people without power
+* Against the grain | Using a source for something its author did not intend
+* Collaboration | Working with those who rule or occupy a place
+* Uprising | An open revolt against rulers
+@ 66 CE | The Jewish revolt against Rome begins
+@ 184 | The Yellow Turban rising in China
+@ 1857 | The great uprising in India
+? Why is quiet resistance hard to study? | People hid it, so it left few traces | It never happened | It was always filmed | It was done only by kings | Historians search official complaints for signs of it.
+? What does reading against the grain mean? | Using a source for something its author did not intend | Reading very fast | Reading aloud | Reading only farm books | A complaint may record a protest.
+? When did large revolts tend to break out? | When several pressures met at once | Whenever it rained | Only in rich years | When rulers were strongest | Taxes, hunger, insult and weakness worked together.
+? Why does the name for the events of 1857 matter? | Each name carries an argument | The names are in Latin | One name is longer | No one knows the year | Mutiny and war of independence tell different stories.
+? What should historians do before they judge collaborators? | Rebuild the choices they really had | Ignore them | Assume they were evil | Ask only the rulers | Few had simple choices.
+== Why Empires Fall
+> Decline, collapse or transformation?
+Edward Gibbon began his famous history of Rome in 1776 and blamed the loss of old virtue and the rise of Christianity. Since then scholars have proposed more than two hundred causes. In the 1970s Peter Brown argued that late antiquity was an age of creative change, not only decay. More recently Bryan Ward-Perkins answered with archaeology: pottery, coins and even the size of cows show that daily life in the west really did become poorer.
+> Overstretch and succession
+Paul Kennedy popularized the idea of imperial overstretch: commitments grow faster than the means to pay for them. Succession is another weak point. When it is not clear who will rule next, generals and princes fight. The Mongol Empire split among the heirs of Genghis Khan within two generations.
+> Environment and contingency
+Climate and disease matter as well. The plague of Justinian, which began in 541, struck just as the eastern empire was trying to retake the west. Kyle Harper gives such shocks a central place, while other historians warn against letting nature explain everything. Contingency means that events could have gone another way. A wise historian asks both why a fall was likely and why it came when it did.
++ Goal: evaluate competing explanations for the fall of empires.
++ Sort causes into three baskets. Structures are slow and deep. Trends last for decades. Triggers are sudden. The death of a ruler is a trigger, but it matters only if structures are already weak.
++ Notice that Brown and Ward-Perkins use different evidence. Religious writings show vitality. Broken pots show poverty. Both may be right about different things.
++ Try it: choose an empire, name one structure, one trend and one trigger, and argue in a minute which mattered most.
+* Overstretch | Commitments that grow faster than the means to pay for them
+* Succession | The passing of power to the next ruler
+* Contingency | The idea that events could have gone another way
+* Late antiquity | The period of change between the Roman world and the Middle Ages
+@ 476 | The last western Roman emperor is removed
+@ 541 | The plague of Justinian begins
+@ 1776 | Gibbon publishes the first volume of his history of Rome
+? What is imperial overstretch? | Commitments outgrowing the means to pay | A very long road | A law on succession | A kind of plague | Paul Kennedy made the idea well known.
+? What evidence did Ward-Perkins use? | Pottery, coins and other archaeology | Only poems | Modern films | Letters from Mongol khans | It suggested that daily life became poorer.
+? What is contingency? | Events could have gone another way | Everything was planned | History repeats exactly | Only climate matters | It balances the search for deep causes.
+? What did Peter Brown argue about late antiquity? | It was an age of creative change | It never existed | It was ended by cannons | It was ruled by China | He challenged the story of simple decay.
+? In the three baskets, what is the sudden death of a ruler? | A trigger | A structure | A trend | A source | It matters most when structures are weak.
+= totalitarian | Ideology and Total War | How modern states mobilized minds and bodies, 1914 to 1945. | 10
+== The Origins of the First World War Debated
+> The war guilt question
+Article 231 of the Treaty of Versailles held Germany and its allies responsible for the war. Between the wars many writers spread the blame among all the powers. In 1961 the German historian Fritz Fischer reopened the case. Using government files, he argued that German leaders had accepted, and even sought, a major war in order to win world power. His work caused a furious public argument in West Germany.
+> Systems and sleepwalkers
+Others stress the system itself: rigid alliances, timetables for mobilization, and an arms race. Christopher Clark's book The Sleepwalkers, published in 2012, describes leaders in every capital who took risks without seeing the horror ahead. Critics reply that sharing blame so widely can hide the fact that Austria-Hungary and Germany made the most dangerous choices in July 1914.
+> Levels of explanation
+These arguments partly concern different levels. One historian explains why Europe was dangerous in 1914, and another explains why war came that very summer. A power keg does not explode without a spark, and a spark does nothing without powder. Good analysis keeps the levels apart and then connects them.
++ Goal: compare interpretations of the war's origins and judge their evidence.
++ An interpretation is an argued answer to a question. It can be supported or weakened by evidence. It is not merely an opinion.
++ When two historians disagree, check whether they are asking the same question. Often they are not.
++ Try it: answer in one sentence each. Why was Europe dangerous in 1914? Why did war begin in that summer?
+* Interpretation | An argued answer to a historical question
+* Fritz Fischer | The historian who stressed German responsibility for the war
+* Mobilization | Preparing an army for war
+* War guilt clause | Article 231 of the Treaty of Versailles
+@ July 1914 | The crisis that leads to war
+@ 1919 | The Treaty of Versailles is signed
+@ 1961 | Fischer's book starts a great debate
+? What did Fritz Fischer argue? | German leaders accepted and even sought a major war | No one was responsible | The war was caused by France alone | The war was a myth | He used German government files.
+? What does the title The Sleepwalkers suggest about leaders? | They took risks without seeing the horror ahead | They planned everything | They were all asleep | They wanted peace at any price | Christopher Clark published it in 2012.
+? What do critics say about spreading blame widely? | It can hide the most dangerous choices | It is always correct | It uses too many maps | It ignores the alliances | They point to Vienna and Berlin in July 1914.
+? What is an interpretation? | An argued answer supported by evidence | Any opinion at all | A date | A treaty | Evidence can strengthen or weaken it.
+? Why do historians separate levels of explanation? | Long-term danger and the immediate spark are different questions | To make books longer | To avoid evidence | Because sources are lost | The levels are then connected again.
+== Propaganda and the Mobilized Mind
+> Selling the war
+Total war needed the loyalty of whole populations. In 1917 the United States created the Committee on Public Information, led by George Creel. It printed tens of millions of pamphlets and sent out volunteers called Four Minute Men, who gave short speeches in theaters. Posters told people to buy bonds, save food and hate the enemy. The Espionage Act of 1917 and the Sedition Act of 1918 punished many forms of dissent. The socialist Eugene Debs was sentenced to ten years for a speech.
+> The dictators' methods
+In Germany Joseph Goebbels became minister of propaganda in 1933. The state controlled newspapers, film and art, and it helped to put cheap radios in millions of homes. Rallies used light, music and marching to make the single person feel small and the mass feel mighty. In the Soviet Union heroes of labor were celebrated, and people who had fallen from favor were removed from photographs.
+> Did it work?
+Propaganda rarely changes minds from nothing. Ian Kershaw's research suggests that it worked best when it built on beliefs, hopes and prejudices that people already had. Terror and propaganda also supported each other. People who fear the police soon learn to repeat the slogans.
++ Goal: analyze how propaganda works and how historians measure its effect.
++ Use these questions on any message. Who made it? Who is meant to receive it? What feeling does it raise? What does it leave out? What does it want me to do?
++ Democracies used propaganda too. The difference lies in whether other voices may answer back.
++ Try it: describe a wartime poster in words to a partner, and then name the feeling it was built to raise.
+* Dissent | Open disagreement with a government or majority
+* Goebbels | The Nazi minister of propaganda
+* Four Minute Men | American volunteers who gave short speeches for the war
+* Slogan | A short phrase repeated to win support
+@ 1917 | The Committee on Public Information begins
+@ 1933 | Goebbels becomes minister of propaganda
+? What was the job of the Committee on Public Information? | To win public support for the war | To elect the president | To sell radios | To print money | George Creel led it.
+? When did propaganda work best, according to Kershaw's research? | When it built on existing beliefs | When no one could read | When it was very long | When it was secret | It rarely changes minds from nothing.
+? What was Eugene Debs punished for? | A speech | A bombing | Stealing bonds | Spying for Japan | Wartime laws limited dissent.
+? How did terror and propaganda support each other? | Fear led people to repeat the slogans | They never existed together | Terror ended propaganda | Propaganda made police unnecessary | Outward agreement is not the same as belief.
+? What most separates propaganda under democracy from that of a dictatorship? | Other voices may answer back | It uses no pictures | It is always true | It is never paid for | Freedom to reply is the key difference.
+== Comparing Hitler's and Stalin's States
+> The idea of totalitarianism
+In The Origins of Totalitarianism, published in 1951, Hannah Arendt argued that Nazism and Stalinism were a new kind of rule. They used ideology and terror to break up every independent group, until isolated individuals faced the state alone. Later scholars listed common features: one party, one leader, secret police, control of the media, and a planned or directed economy.
+> Limits of the model
+The model has been criticized. It can make these states look more orderly than they were. In Germany rival offices competed to guess what Hitler wanted. Kershaw calls this working towards the Fuhrer. Social historians of the Soviet Union, such as Sheila Fitzpatrick, showed that ordinary people complained, bargained and rose in rank, even under terror. The aims also differed. Nazi ideology was built on race, and Soviet ideology on class.
+> Victims and comparison
+Stalin's rule led to the deaths of millions through famine, the labor camps called the Gulag, deportations and shootings. The Nazi regime murdered six million Jews and millions of others, and it built factories for the purpose of killing. To compare is not to excuse, and it is not to rank suffering. It is to see each case more clearly.
++ Goal: use and criticize a model, and compare without excusing.
++ A model is like a map. It leaves things out on purpose. Ask what it helps you to see and what it hides.
++ In Germany most policing depended on denunciations by ordinary people. That is one of the most troubling findings of recent research.
++ Try it: name one similarity and one difference between the two regimes, and say why each one matters.
+* Totalitarian model | The view that some modern states tried to control all of life
+* Gulag | The Soviet system of labor camps
+* Denunciation | Reporting a person to the authorities
+* Ideology | A system of ideas that guides political action
+@ 1932 to 1933 | The famine in Ukraine
+@ 1937 to 1938 | Stalin's Great Terror
+@ 1951 | Hannah Arendt publishes The Origins of Totalitarianism
+? What did Arendt say totalitarian rule tried to do? | Isolate individuals so that they faced the state alone | Encourage free clubs | Hold fair elections | End all ideology | She published her book in 1951.
+? What is one criticism of the totalitarian model? | It makes these states look more orderly than they were | It is too recent to use | It ignores the leaders | It applies only to Rome | Rival offices competed in Nazi Germany.
+? What does working towards the Fuhrer describe? | Officials competing to guess what Hitler wanted | A railway plan | Building roads by hand | An election campaign | The phrase is linked with Ian Kershaw.
+? How did the core ideas of the two regimes differ? | One was built on race and the other on class | One had no leader | Both rejected ideology | One was a democracy | Their aims shaped their crimes.
+? Why do historians compare terrible regimes? | To understand each more clearly | To excuse them | To choose a favorite | To avoid moral questions | Comparison is not ranking or excusing.
+== Decisions of 1945: The Atomic Bomb
+> The traditional view
+In August 1945 the United States destroyed Hiroshima and Nagasaki with atomic bombs. President Truman and his secretary of war, Henry Stimson, said that the bombs ended the war and made an invasion of Japan unnecessary. Such an invasion might have cost very many lives, both American and Japanese. The battle of Okinawa that spring had shown how terrible it could be.
+> Challenges
+In 1965 Gar Alperovitz argued that the bombs were used in large part to impress the Soviet Union. Others pointed to alternatives: a demonstration, a change in the demand for unconditional surrender, or waiting for the Soviet attack. Tsuyoshi Hasegawa, using Japanese and Soviet sources, argued in 2005 that the Soviet declaration of war on August 8 did more than the bombs to bring surrender.
+> Between the positions
+Many historians now hold a middle view. Truman's main aim was to end the war quickly, and the effect on Moscow was a welcome bonus. There was no single moment of decision. The machine was already moving, and by then the bombing of cities had become normal. The moral question remains. Does saving some lives justify killing civilians, among them many children?
++ Goal: weigh three interpretations of a hard decision.
++ Keep two questions apart. Why did leaders act as they did? Was it right? The first calls for evidence. The second also calls for moral reasoning. Do not let either replace the other.
++ Hindsight is a trap. We know when the war ended. They did not.
++ Try it: argue for one position for a minute. Then argue for another, just as fairly.
+* Unconditional surrender | Giving up without being promised anything
+* Hindsight | Knowing now what people could not know then
+* Revisionist | A historian who challenges an accepted interpretation
+* Civilian | A person who is not in the armed forces
+@ August 6, 1945 | The bombing of Hiroshima
+@ August 8, 1945 | The Soviet Union declares war on Japan
+@ August 9, 1945 | The bombing of Nagasaki
+? What reason did Truman and Stimson give for the bombs? | To end the war without an invasion | To test the weather | To punish the Soviet Union | To win an election in Japan | This is called the traditional view.
+? What did Alperovitz stress? | The wish to impress the Soviet Union | The cost of steel | The role of Germany | The bravery of pilots | His book came out in 1965.
+? What did Hasegawa think did most to bring surrender? | The Soviet entry into the war | The first bomb alone | A peace march | A storm | He used Japanese and Soviet sources.
+? What is hindsight? | Knowing now what people could not know then | Seeing in the dark | A kind of radar | A secret source | It can make past choices seem easier than they were.
+? Which two questions should be kept apart? | Why leaders acted, and whether it was right | Who, and when | The cost, and the weather | The past, and the future | One needs evidence; the other also needs moral reasoning.
+= documents | American History Through Its Documents | Reading great American texts closely, in their own time. | 11
+== Reading the Declaration
+> An argument in three parts
+The Declaration of Independence is built like a lawyer's case. It opens with general principles: that all men are created equal, that they have unalienable rights, and that governments derive their just powers from the consent of the governed. It then lists twenty-seven grievances against King George the Third. It ends with a conclusion: these colonies are free and independent states. The grievances were the part that readers in 1776 argued about most. The principles became famous later.
+> Drafts and silences
+Jefferson's draft blamed the king for the slave trade. Congress cut the passage, partly to please South Carolina and Georgia. The final text accuses the king of exciting domestic insurrections, a reference to offers of freedom made to enslaved people. It also calls Native people merciless Indian savages. What a document leaves out, and whom it insults, is evidence too.
+> A text with many lives
+Later Americans claimed its opening for themselves. The women at Seneca Falls did so in 1848. Frederick Douglass asked in 1852, what to the slave is the Fourth of July? In 1945 Ho Chi Minh quoted it when he declared the independence of Vietnam. The meaning of a document is made not only by its authors but also by those who use it.
++ Goal: read a founding text as an argument, with an audience, silences and later uses.
++ Try the method called sourcing before you read. Who wrote it, when, for whom, and why? The Declaration was aimed partly at France, whose help was needed.
++ Unalienable means that something cannot be given or taken away. If that is so, then a law that denies the right is wrong, whoever passes it.
++ Try it: listen to the full Declaration, about ten minutes, and count how many grievances are about judges, soldiers and taxes.
+* Unalienable | Not able to be given up or taken away
+* Grievance | A complaint about unfair treatment
+* Consent of the governed | The idea that power is just only when the people agree to it
+* Sourcing | Asking who made a document, when, for whom and why
+@ 1776 | The Declaration is adopted
+@ 1852 | Douglass gives his Fourth of July speech
+? How is the Declaration organized? | Principles, grievances, conclusion | A poem in three verses | A list of taxes | A letter to France | It is built like a legal case.
+? What did Congress remove from Jefferson's draft? | A passage about the slave trade | The word equal | The list of grievances | The date | It was cut partly to please two southern colonies.
+? What does unalienable mean? | Not able to be taken away | Foreign | Unfriendly | Written by hand | The rights belong to people by nature.
+? Who asked what the Fourth of July means to the slave? | Frederick Douglass | Thomas Jefferson | Ho Chi Minh | King George | He spoke in 1852.
+? What is sourcing? | Asking who made a document, when, for whom and why | Printing a copy | Finding a river's start | Translating it | It comes before close reading.
+== The Constitution and the Federalist Debate
+> For and against
+The Constitution was not sure to be approved. Alexander Hamilton, James Madison and John Jay defended it in eighty-five essays, now called The Federalist Papers. Their opponents, the Anti-Federalists, feared a distant government that would favor the rich and swallow the states. They also pointed out that the plan had no bill of rights. That criticism won. Madison himself drafted the amendments that became the Bill of Rights.
+> Madison on faction
+In Federalist 10 Madison asked how a republic could survive faction, that is, groups moved by passion or interest against the rights of others. His answer was surprising. A large republic is safer than a small one, because so many interests make it hard for any one to form an oppressive majority. In Federalist 51 he wrote, if men were angels, no government would be necessary. Ambition must be made to counteract ambition.
+> Slavery and judgment
+The word slavery does not appear in the original text, yet three clauses protected it. One counted three fifths of enslaved people when seats in Congress were shared out. One stopped Congress from banning the slave trade before 1808. One required that people who escaped be returned. The abolitionist William Lloyd Garrison called the document a covenant with death. Douglass came to argue that its principles could be turned against slavery. Historians still debate which of them read it better.
++ Goal: analyze both sides of the debate on the Constitution.
++ The Anti-Federalists lost the vote, but they gave us the Bill of Rights. The losing side often leaves its mark.
++ When a text avoids a word, ask why. The framers wrote other persons where they meant enslaved people.
++ Try it: does Madison's idea about a large republic still work in the age of the internet? Give one reason for and one against.
+* Federalist Papers | Eighty-five essays that defended the Constitution
+* Anti-Federalists | People who opposed the Constitution as written
+* Faction | A group moved by its own interest against the rights of others
+* Three-fifths clause | The rule that counted part of the enslaved population for seats in Congress
+@ 1787 to 1788 | The Federalist Papers are published
+@ 1791 | The Bill of Rights is added
+? What did the Anti-Federalists fear? | A distant government that was too strong | Too many small states | The end of slavery only | A new king of France | They also wanted a bill of rights.
+? Why did Madison prefer a large republic? | Many interests make an oppressive majority harder to form | It is easier to rule | It needs no laws | It has better roads | This is the argument of Federalist 10.
+? What did Madison mean by, if men were angels, no government would be necessary? | Power must be checked | People need churches | Leaders are always good | Government is useless | Ambition must counteract ambition.
+? How did the original text refer to enslaved people? | It avoided the word slavery | It named each person | It freed them at once | It called them citizens | Three clauses protected slavery all the same.
+? What lasting change did the Anti-Federalists help to win? | The Bill of Rights | The Supreme Court | The presidency | The Senate | Madison drafted the amendments.
+== Lincoln at Gettysburg and After
+> Two hundred and seventy words
+On November 19, 1863, Edward Everett spoke at Gettysburg for about two hours. Then Lincoln spoke for about two minutes. He began, four score and seven years ago. That is eighty-seven years, which leads back to 1776 and the Declaration, not to 1787 and the Constitution. He chose equality as the nation's founding idea and called for a new birth of freedom. The historian Garry Wills has argued that the speech changed how Americans understand their Constitution.
+> The Second Inaugural
+In March 1865, with victory near, Lincoln might have boasted. Instead he said that both sides had read the same Bible and prayed to the same God. He called slavery the cause of the war, and suggested that the war was a punishment on the whole nation. He ended, with malice toward none, with charity for all.
+> A mind that moved
+Lincoln did not begin where he ended. In 1858 he said that he did not favor full social and political equality of the races. He supported plans for Black Americans to settle abroad. By April 1865 he publicly favored the vote for some Black men. Eric Foner sees in this a capacity for growth, pushed by abolitionists, by events, and by enslaved people who freed themselves and joined the army.
++ Goal: do a close reading, and trace how a person's views change.
++ Close reading means going slowly. Notice repeated words, contrasts and what is missing. At Gettysburg Lincoln never says slavery, North, South or enemy.
++ Avoid two easy errors: making Lincoln a saint, or dismissing him because he was a man of his time. Follow the change, and ask what caused it.
++ Try it: say the Gettysburg Address aloud. Mark each time you hear the word dedicate or dedicated. Why does he repeat it?
+* Close reading | Slow, careful attention to the words of a text
+* Score | Twenty; four score is eighty
+* Inaugural | A speech given when a leader takes office
+* Malice | The wish to harm others
+@ November 19, 1863 | The Gettysburg Address
+@ March 4, 1865 | Lincoln's Second Inaugural Address
+? To what year does four score and seven years ago point? | 1776 | 1787 | 1791 | 1812 | He looked back to the Declaration.
+? What did Lincoln call the cause of the war in 1865? | Slavery | Taxes | Religion | Railroads | He said that both sides knew it.
+? What is close reading? | Slow, careful attention to words | Reading with a lens | Reading very quickly | Reading only the title | Notice repeats, contrasts and silences.
+? How does Eric Foner describe Lincoln's views? | They grew under the pressure of events and people | They never changed | They were always radical | They cannot be known | Abolitionists and Black soldiers pushed him.
+? Which word is missing from the Gettysburg Address? | Slavery | Nation | Dedicated | Freedom | Silences are evidence too.
+== Letter from Birmingham Jail
+> The setting
+In April 1963 Martin Luther King Junior was jailed for leading protests in Birmingham, Alabama. Eight white clergymen had published a statement calling the protests unwise and untimely. King answered with a letter, begun in the margins of a newspaper. He explained why he was there: injustice anywhere is a threat to justice everywhere.
+> The argument
+King set out four steps of a nonviolent campaign: gathering facts, negotiation, self-purification and direct action. He answered the charge of breaking the law by separating just laws from unjust ones. A just law squares with moral law, applies to all, and is made with the consent of those it binds. A person who breaks an unjust law should do so openly, lovingly, and with a willingness to accept the penalty. He quoted Augustine, Aquinas, Socrates and Jefferson, names that his critics respected.
+> The moderate
+King wrote that his greatest disappointment was not the Klansman but the white moderate, who prefers a negative peace, the absence of tension, to a positive peace, the presence of justice. For years, he said, the word wait has almost always meant never. Within weeks television showed police dogs and fire hoses turned on children in the city. The Civil Rights Act was passed the next year.
++ Goal: follow a written argument step by step and judge how it persuades.
++ Aristotle named three ways to persuade: ethos, the character of the speaker; logos, reasoning; and pathos, feeling. King uses all three. Listen for the long sentence about why Black Americans find it hard to wait.
++ Compare King with Lincoln. Both use the Bible, the founders and the rhythm of the pulpit.
++ Try it: explain the difference between negative peace and positive peace with an example from a school, a family or a workplace.
+* Nonviolent direct action | Peaceful protest that creates pressure for change
+* Just law | A law that agrees with moral law and applies to all
+* Negative peace | The absence of tension without justice
+* Ethos | Persuasion through the character of the speaker
+@ April 1963 | King writes from Birmingham jail
+@ 1964 | The Civil Rights Act becomes law
+? To whom was King's letter first addressed? | Eight white clergymen | The president | His family | The Supreme Court | They had called the protests untimely.
+? How should one break an unjust law, according to King? | Openly, and accepting the penalty | In secret | With violence | Never | This shows respect for law itself.
+? What is negative peace? | The absence of tension without justice | A lost war | A treaty | A quiet prayer | Positive peace is the presence of justice.
+? Who did King say disappointed him most? | The white moderate | The Klansman | The newspapers | The young protesters | He meant people who preferred order to justice.
+? Which way of persuading rests on reasoning? | Logos | Pathos | Ethos | Chaos | King uses character and feeling as well.
+= courts | Rights on Trial | The Supreme Court, citizenship and hard questions of justice. | 12
+== How the Court Makes History
+> Judicial review
+The Constitution says little about the power of the Supreme Court. In Marbury versus Madison, in 1803, Chief Justice John Marshall declared that it is the duty of the courts to say what the law is. He gave his political rivals the result they wanted in the case itself, and in the same stroke claimed a far greater power for the Court: to strike down laws that violate the Constitution.
+> Reading the text
+Judges disagree about how to read an old document. Originalists hold that its meaning was fixed when it was adopted. Others speak of a living Constitution, whose broad phrases, such as equal protection and due process, must be applied to new conditions. Each side can point to results that the other finds hard to defend. In practice judges also weigh precedent, the decisions of earlier courts.
+> The Court and the people
+The Court has no army and no budget of its own. Its power rests on acceptance. In 1832 Georgia ignored its ruling in favor of the Cherokee, and President Jackson did not enforce it. In 1957 President Eisenhower sent soldiers to Little Rock, Arkansas, so that nine Black students could enter a high school as the Court required. Whether courts lead social change or mostly follow it is a real debate among scholars.
++ Goal: explain judicial review, two ways of reading, and the limits of the Court.
++ Every case answers a narrow question. Ask first: who sued whom, what was the legal question, and what did the Court decide? Then ask what followed.
++ Do not judge a method of reading only by one result that you like or dislike. Test it on several cases.
++ Try it: the Constitution protects against unreasonable searches. Does that cover the data in your telephone? In 2014 the Court said that police generally need a warrant. Which method of reading best explains that?
+* Originalism | The view that the Constitution's meaning was fixed when it was adopted
+* Living Constitution | The view that broad phrases must be applied to new conditions
+* Precedent | An earlier decision that guides later ones
+* Due process | Fair legal procedures owed to every person
+@ 1803 | Marbury versus Madison
+@ 1957 | Soldiers protect nine students in Little Rock
+? What did Marbury versus Madison establish? | The power of courts to strike down laws | The right to vote | The end of slavery | The size of the army | It is called judicial review.
+? What do originalists believe? | The meaning was fixed at adoption | The text has no meaning | Only Congress can read it | Every judge should ignore it | Others speak of a living Constitution.
+? What is precedent? | An earlier decision that guides later ones | A leader of a country | A type of jury | A new law | Judges weigh it heavily.
+? What does the Cherokee case of 1832 show? | The Court depends on others to enforce its rulings | The Court commands the army | Georgia obeyed at once | Presidents always agree with the Court | The ruling was ignored.
+? What should you ask first about a case? | Who sued whom, and over what legal question | Who was most famous | How long it took | What the building looked like | Then ask what followed from it.
+== Equal Protection
+> From Plessy to Brown
+The Fourteenth Amendment, ratified in 1868, promises every person the equal protection of the laws. In 1896, in Plessy versus Ferguson, seven justices held that separate railway cars could be equal. Justice John Marshall Harlan alone dissented. Our Constitution is color-blind, he wrote. The phrase is still quoted, for different purposes, on both sides of today's debates.
+> A strategy
+The victory in Brown versus Board of Education in 1954 was the result of a long plan. Charles Hamilton Houston trained a generation of Black lawyers at Howard University, and his student Thurgood Marshall led the cases. They first won cases about graduate schools, where inequality was easy to prove, and built up precedents. In 1955 the Court ordered desegregation with all deliberate speed. Many districts took that as leave to delay.
+> Widening the question
+The same clause was later applied to sex, in Reed versus Reed in 1971. The Court has treated disability differently, and Congress acted instead with the Americans with Disabilities Act. In Olmstead versus L. C., in 1999, the Court held that keeping people in institutions without need can be discrimination. In 2023 the Court ended most uses of race in college admissions. The justices on each side claimed to be faithful to Brown.
++ Goal: trace how one sentence of the Constitution has been argued over for more than 150 years.
++ Notice strategy. Houston and Marshall did not begin with the hardest case. They built a staircase of smaller victories.
++ A dissent is an opinion by judges who disagree. It has no force on that day, but it may speak to the future, as Harlan's did.
++ Try it: does equal treatment always mean the same treatment? Think about a ramp, an exam in braille, and a scholarship. Defend your answer.
+* Equal protection | The Fourteenth Amendment's promise of equal treatment by the law
+* Dissenting opinion | A written opinion by judges who disagree with the decision
+* Thurgood Marshall | The lawyer who led the Brown case and became a justice
+* Olmstead | The 1999 case against keeping disabled people in institutions without need
+@ 1896 | Plessy versus Ferguson
+@ 1954 | Brown versus Board of Education
+@ 1999 | Olmstead versus L. C.
+? Who dissented alone in Plessy versus Ferguson? | John Marshall Harlan | Thurgood Marshall | Earl Warren | Charles Houston | He called the Constitution color-blind.
+? Why did the lawyers begin with graduate schools? | Inequality there was easy to prove | They were the largest schools | No one cared about them | The Court asked them to | They built precedents step by step.
+? What did many districts do after all deliberate speed? | Delayed | Integrated within a week | Closed the Court | Changed the amendment | The phrase left room for delay.
+? What did Olmstead decide? | Needless institutionalization can be discrimination | Railway cars may be separate | Women may vote | Colleges must close | It was a major case for disabled people.
+? Why can a dissent matter? | It may persuade later courts | It cancels the decision | It is a secret | It is written by voters | Harlan's words were honored later.
+== Liberty and Security
+> Speech in wartime
+In Schenck versus United States, in 1919, the Court upheld the conviction of a man who had sent out leaflets against the draft. Justice Oliver Wendell Holmes wrote that speech could be punished when it creates a clear and present danger. Within months he was dissenting from a similar case and defending the free trade in ideas. In 1969, in Brandenburg versus Ohio, the Court protected even hateful speech unless it is meant to cause, and likely to cause, immediate lawless action.
+> Korematsu
+In 1942 the government forced about 120,000 people of Japanese descent, most of them citizens, into camps. Fred Korematsu refused to go. In 1944 the Court ruled against him by six votes to three. Justice Robert Jackson warned that the principle would lie about like a loaded weapon. In the 1980s researchers found that the government had hidden evidence from the Court, and Korematsu's conviction was set aside. In 2018 the chief justice wrote that the decision was gravely wrong the day it was decided.
+> After 2001
+After the attacks of September 11 the government held prisoners at Guantanamo Bay, some without trial, and widened electronic surveillance. In Boumediene versus Bush, in 2008, the Court held that prisoners there could challenge their detention. In 2013 Edward Snowden revealed how far surveillance had gone. Some call him a traitor and others a whistleblower.
++ Goal: examine how fear affects rights, and how courts have responded.
++ Look for a pattern: a real threat, a broad measure, a group that bears the burden, and regret decades later. Then ask whether a present case fits the pattern or differs from it.
++ The hardest rights to defend are those of people we dislike or fear. Those are the cases that define the rule for everyone.
++ Try it: how much privacy would you give up for how much safety? What evidence would you need before you could decide?
+* Clear and present danger | An early test for when speech could be punished
+* Korematsu | The man who refused to go to a camp in 1942
+* Surveillance | Watching people or collecting information about them
+* Whistleblower | A person who reveals wrongdoing from inside
+@ 1919 | Schenck versus United States
+@ 1944 | Korematsu versus United States
+@ 1969 | Brandenburg versus Ohio
+? What did Brandenburg versus Ohio protect? | Even hateful speech unless it is meant and likely to cause immediate lawless action | All speech without limit | Only polite speech | Speech by officials | It replaced an earlier and looser test.
+? What did Justice Jackson compare the Korematsu principle to? | A loaded weapon | A strong bridge | A broken clock | A closed door | Later leaders could pick it up and use it.
+? What was discovered in the 1980s about Korematsu's case? | The government had hidden evidence | He had been a spy | He never existed | The vote was miscounted | His conviction was set aside.
+? What did Boumediene versus Bush decide in 2008? | Prisoners could challenge their detention | Camps were legal | Speech could be banned | Phones need no warrant | It concerned Guantanamo Bay.
+? What pattern should you look for in a crisis? | A real threat, a broad measure and a burden on one group | A sudden peace | A lower tax | A new holiday | Regret often comes decades later.
+== Writing Your Own Argument
+> A question worth asking
+By now you have read arguments. The next step is to make one. Start with a question that is open, narrow and answerable. Was the New Deal good is too vague. How did the New Deal change the lives of Black farmers in one state between 1933 and 1938 can be researched. Read a little, revise the question, and read again.
+> Thesis and evidence
+A thesis is a claim that a reasonable person could dispute. State it early. Then build paragraphs, each with one point, evidence from sources, and an explanation of how the evidence supports the point. Evidence does not speak for itself. Raise the strongest objection to your own view, and answer it honestly. If you cannot answer it, change your thesis.
+> Honesty
+Quote exactly, and cite every source, including ideas that you put in your own words. To use another person's words or ideas as your own is plagiarism. If you use an artificial intelligence program, follow your school's rules, say that you did, and check every fact and citation, because such programs can invent sources that sound real. Read your draft aloud or have it read to you. The ear catches what the eye forgives.
++ Goal: plan a historical essay with a real question, a thesis and fair use of evidence.
++ Use this frame to test a thesis. Although some say this, the evidence shows that, because of these reasons. If you cannot fill in all three parts, keep working.
++ This course itself was written with the help of an artificial intelligence. Treat it as you would any secondary source. Check what matters.
++ Try it: choose one case from this course and speak a thesis about it in the frame above.
+* Thesis | A claim that a reasonable person could dispute
+* Counterargument | The strongest objection to your own view
+* Plagiarism | Using another person's words or ideas as your own
+* Paraphrase | To put an idea into your own words
+@ 1755 | Samuel Johnson's great dictionary shows the power of quoted evidence
+@ 1929 | The first issue of the journal Annales asks historians to pose problems
+? What makes a good research question? | It is open, narrow and answerable | It is as broad as possible | It has a yes or no answer | It has no sources | Revise it as you read.
+? What is a thesis? | A claim that a reasonable person could dispute | A list of facts | A title page | A quotation | State it early and support it.
+? What should you do with the strongest objection to your view? | Raise it and answer it honestly | Hide it | Insult it | Put it in tiny print | If you cannot answer it, change the thesis.
+? Must you cite an idea that you put in your own words? | Yes | No, never | Only on Mondays | Only if it is long | Ideas need credit as well as words.
+? Why check citations given by an artificial intelligence program? | It can invent sources that sound real | It writes too slowly | It uses only Latin | It is always right | The writer is responsible for every fact.

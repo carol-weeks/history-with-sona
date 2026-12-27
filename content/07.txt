@@ -1,4 +1,4 @@
-= women | Women's History | Half of humanity, too often left out of the books.
+= women | Women's History | Half of humanity, too often left out of the books. | 10
 == Women in the Ancient and Medieval World
 > Power and limits
 In most old societies men held public power, but women's lives differed from place to place. In Egypt women could own property and go to court. In Athens a respectable woman was expected to stay mostly at home. In early Mesopotamia Enheduanna, a high priestess and daughter of King Sargon, wrote hymns around 2300 BCE. She is the first author in the world whose name we know.
@@ -91,7 +91,7 @@ Sri Lanka elected the first woman prime minister in the world, Sirimavo Bandaran
 ? Who was the first woman on the Supreme Court? | Sandra Day O'Connor | Betty Friedan | Golda Meir | Rosa Parks | She joined it in 1981.
 ? What did Malala speak up for? | Girls' schools | Cheaper oil | A new flag | Space travel | She was shot at fifteen and survived.
 ? What was the first wave of the women's movement about? | The right to vote | Credit cards | Sports | Computers | The second wave took up work, pay and family.
-= disability | Disability History and Blind History | How disabled people were treated, and how they won their rights.
+= disability | Disability History and Blind History | How disabled people were treated, and how they won their rights. | 10
 == Disability in Earlier Times
 > Always here
 There have always been people with disabilities. The bones of a Neanderthal man found at Shanidar in Iraq show that he had lost the use of an arm and was likely blind in one eye. Yet he lived for years, so others must have helped him, or valued what he could do. Ancient Egypt had blind harpers, and a wooden toe made for an Egyptian woman nearly three thousand years ago still shows signs of wear.
@@ -183,7 +183,7 @@ In March 1990 dozens of people left their wheelchairs and crawled up the steps o
 ? What did protesters do at the Capitol in March 1990? | Crawled up the steps | Painted the walls | Sang all night in a boat | Rode horses inside | Soon after, the ADA became law.
 ? What does the social model say? | Barriers in society disable people | Only doctors understand disability | Disability is a punishment | Everyone should live alone | It looks at steps, websites and rules.
 ? What does the 2013 Marrakesh treaty help with? | Sharing accessible books between countries | Training guide dogs | Building roads | Ending wars | It helps blind readers everywhere.
-= religion | History of Religion | How the world's great faiths began, spread and changed.
+= religion | History of Religion | How the world's great faiths began, spread and changed. | 12
 == The Oldest Beliefs
 > Spirits and ancestors
 Long before writing, people buried the dead with care and made sacred places. Many early peoples believed that animals, rivers and stones have spirits. This is called animism. Many honored their ancestors. Such beliefs are still alive in the traditions of Africa, Australia, Siberia and the Americas. Stonehenge in England, built from about 3000 BCE, lines up with the sunrise in midsummer and the sunset in midwinter.

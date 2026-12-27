@@ -1,4 +1,4 @@
-= classical | Ancient Greece and Rome | Democracy, philosophers, legions and emperors.
+= classical | Ancient Greece and Rome | Democracy, philosophers, legions and emperors. | 6
 == The Greek City-States
 > Many small countries
 Greece is a land of mountains and islands. Because travel was hard, the Greeks lived in separate city-states. A city-state, called a polis, was a town with its own farms, laws and army. They shared a language and gods such as Zeus and Athena. Every four years they met at Olympia for games in honor of Zeus. The traditional date of the first Olympics is 776 BCE.
@@ -90,7 +90,7 @@ Jesus of Nazareth lived and taught in the Roman province of Judea and was crucif
 ? What did aqueducts carry? | Water | Soldiers | Grain | Letters | They brought clean water to cities.
 ? What did Constantine do in 313? | Made Christianity legal | Destroyed Carthage | Built the first pyramid | Ended the Olympics | Christians could now worship openly.
 ? Which part of the empire lasted until 1453? | The eastern part | The western part | Britain | Gaul | It is called the Byzantine Empire.
-= medieval | The Middle Ages | Castles, caliphs, Mongols, plague and trade, from about 500 to 1500.
+= medieval | The Middle Ages | Castles, caliphs, Mongols, plague and trade, from about 500 to 1500. | 7
 == Europe After Rome
 > A thousand years in the middle
 The Middle Ages, or medieval period, runs from about 500 to 1500. People once called its beginning the Dark Ages, but historians now avoid that name. Learning did not stop. Monks and nuns copied books by hand. New kingdoms grew where Rome had ruled. In 800 the pope crowned Charlemagne, king of the Franks, as emperor. He opened schools and ruled much of western Europe.
@@ -182,7 +182,7 @@ France and England fought the Hundred Years' War from 1337 to 1453. Joan of Arc,
 ? What was a guild? | A group of craft workers | A knight's shield | A tax on salt | A holy war | Guilds trained beginners and set standards.
 ? What did Gutenberg do? | Printed with movable metal type | Led the French army | Found the cause of plague | Sailed to India | Books became much cheaper.
 ? What happened in 1453? | The Ottomans took Constantinople | Rome was founded | The plague began | Joan of Arc was born | It ended the Byzantine Empire.
-= earlymodern | Renaissance, Reformation and Exploration | Art, faith, science and sea voyages, from about 1400 to 1700.
+= earlymodern | Renaissance, Reformation and Exploration | Art, faith, science and sea voyages, from about 1400 to 1700. | 7
 == The Renaissance
 > Rebirth
 Renaissance means rebirth. It began in Italian cities such as Florence in the 1300s and 1400s. Trade had made the cities rich. Families such as the Medici paid artists and scholars. Thinkers called humanists studied the writings of Greece and Rome and took a fresh interest in human life and human ability.
