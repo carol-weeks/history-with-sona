@@ -1,0 +1,39 @@
+# History With Sona
+
+Every kind of history, for blind and sighted learners. 32 courses, read aloud by Cristy and Marshall, the voices from Words with Cristy & Marshall.
+
+Every course has:
+
+- a textbook, with one chapter for each lesson
+- lessons, with words and dates to know
+- a quiz at the end of each lesson
+- a study guide, with your own notes and a practice quiz
+- a final exam of 20 questions, with a review of what you missed
+
+The courses: How Historians Work, Prehistory, Ancient Civilizations, Ancient Greece and Rome, The Middle Ages, Renaissance to Exploration, Revolutions and Industry, The World Wars, The World Since 1945, American, Native American, African American, African, Asian, European, Latin American and Caribbean, Middle Eastern, Canada with Australia and the Pacific, Women's, Disability and Blind History, Religion, Science and Technology, Medicine, Art and Architecture, Music with Books and Film, Economic and Labor, Military, Law and Government, Everyday Life, the Sea, Travel and the Environment, Ideas and Education, and Family and Local History.
+
+## Install on Linux
+
+With Nix (Sona, NixOS): `nix-build`, then `result/bin/history-with-sona`.
+
+The voices run on your own computer, with no internet. If Piper is missing, eSpeak NG talks instead.
+
+## Keys
+
+F1 help, F2 voices on or off, F3 sounds on or off, F5 repeat, F6 pause or go on, F7 back a paragraph, F8 forward a paragraph, 1 to 4 answer a question, Control 1 to 6 open a tab, Control Q close, Escape stop the voice or go back.
+
+## About the textbooks
+
+They were written for this app in plain words, with help from Claude, an AI made by Anthropic. They are short introductions. They have not been checked by a history teacher, so check a second source for school work.
+
+The courses are plain text files in `content`. The format is explained at the top of `www/history.js`.
+
+## Tests
+
+`node tests/test_content.js` checks every course. `tests/check.sh BUILT_APP OUTPUT_FOLDER` opens the app on hidden screens with private folders.
+
+## License
+
+Copyright (C) 2026 Carol and Josh (jhdrummer3). GNU Affero General Public License, version 3 or later. See LICENSE.
+
+The voices: Kristin (public domain) and Joe (CC0), from rhasspy/piper-voices.
