@@ -1,0 +1,268 @@
+= historian | How Historians Work | Learn how people find out what really happened in the past, and how you can do it too.
+== What History Is
+> The past and history are not the same
+The past is everything that ever happened. History is the story we build about the past from the evidence that is left. Most of what happened left no trace at all. Nobody wrote down what most farmers ate for breakfast a thousand years ago. So historians work a little like detectives. They ask a question, look for clues, test the clues, and then explain what most likely happened and why.
+> Why history changes
+History books change over time, and that is a good thing. New letters are found in attics. Old bones are tested with new tools. People also ask new questions. A hundred years ago, many books were mostly about kings, generals and presidents. Today historians also ask about workers, children, women, enslaved people, and people with disabilities. When the questions change, the story becomes fuller. This rethinking is called revision, and careful revision is based on evidence, not on wishes.
+> Counting the years
+Many people count years from the traditional date of the birth of Jesus. Years after that point are marked CE, which means Common Era, or AD. Years before it are marked BCE, Before the Common Era, or BC. BCE years count down, so 500 BCE came before 400 BCE. There is no year zero. A century is one hundred years, and the 1800s are called the nineteenth century, because the first century began with the year 1.
++ Goal: tell the difference between the past and history, and count years the way historians do.
++ Think about yesterday. A thousand small things happened to you. If someone wrote your story a hundred years from now, they would only have a few clues, such as a photograph or a receipt. That is the difference between the past and history.
++ Here is a trick for centuries. Take the number of hundreds and add one. The year 1776 has seventeen hundreds, so it is in the eighteenth century.
++ Try it: think of three clues you left behind today that a historian could use.
+* History | The story we build about the past from evidence
+* Evidence | Clues that help show what happened
+* Century | One hundred years
+* BCE | Before the Common Era; these years count down
+@ About 440 BCE | Herodotus, a Greek writer, collects stories and evidence and is later called the father of history
+@ About 100 BCE | Sima Qian works on his great history of China
+? What is the difference between the past and history? | History is the story we build from evidence about the past | They mean exactly the same thing | History is only about kings | The past is only what was written down | The past is everything that happened; history is what we can learn and tell about it.
+? Which year came first? | 500 BCE | 400 BCE | 100 CE | 1 CE | BCE years count down toward the year 1, so 500 BCE is the earliest.
+? The year 1776 is in which century? | The eighteenth century | The seventeenth century | The sixteenth century | The nineteenth century | Seventeen hundreds plus one makes the eighteenth century.
+? Why do history books change over time? | New evidence and new questions appear | The past itself changes | Old books are always false | Governments vote on what happened | New finds and new questions give us a fuller story.
+? Who is often called the father of history? | Herodotus | Julius Caesar | Aristotle | Homer | Herodotus was a Greek writer of the fifth century BCE.
+== Sources and Evidence
+> Primary sources
+A primary source comes from the time being studied. It was made by someone who was there, or it was used by people then. Letters, diaries, laws, newspapers, photographs, coins, tools, songs and buildings can all be primary sources. They bring us close to the past. But they are not always right. A person can be mistaken, can leave things out, or can lie.
+> Secondary sources
+A secondary source is made later by someone who studied the evidence. A textbook is a secondary source. So is a biography or a documentary film. Good secondary sources tell you where their facts came from. These notes are called citations. They let a reader go back and check.
+> Bias
+Every source has a point of view. That is called bias. A general writing about his own battle may make himself look brave. A newspaper owned by a factory may not say much about a strike. Bias does not make a source useless. It can teach us what the writer cared about or feared. A historian asks: who made this, when, for whom, and why? Then the historian compares it with other sources. When several sources that do not depend on each other agree, we can be more confident.
++ Goal: tell a primary source from a secondary source, and spot a point of view.
++ Ask yourself one simple question: was this made at the time? A soldier's letter from 1863 is primary. A book about that soldier written in 2003 is secondary.
++ Then ask four more questions: who made it, when, for whom, and why? These four questions work for news stories today just as well.
++ Try it: imagine two children telling a parent how a lamp was broken. Each one has a point of view. How would you find out the truth?
+* Primary source | Something made at the time being studied
+* Secondary source | Something made later by a person who studied the evidence
+* Bias | A point of view that shapes what a source says
+* Citation | A note that tells where a fact came from
+@ 1799 | The Rosetta Stone is found in Egypt and later helps scholars read Egyptian writing
+@ 1947 | The first Dead Sea Scrolls are found in a cave
+? Which of these is a primary source about the American Civil War? | A letter a soldier wrote in 1863 | A textbook printed in 2010 | A film made in 1995 | A website written last year | The letter was made at the time by someone who was there.
+? What does bias mean? | A point of view that shapes what is said | A kind of old paper | A date with no year | A proven fact | Every source has some point of view.
+? What makes a fact more certain? | Several independent sources agree | One famous person said it | It is in a very long book | It is exciting | Agreement among sources that do not copy each other is strong evidence.
+? What is a citation for? | To show where a fact came from | To make a book longer | To hide a mistake | To give the price of a book | Citations let readers check the evidence.
+? A modern biography of Cleopatra is what kind of source? | A secondary source | A primary source | An artifact | A fossil | It was written long after Cleopatra lived.
+== Archaeology and Dating
+> Digging for clues
+Archaeology is the study of the human past through the things people left behind. An object made by people is called an artifact. Broken pots, beads, bones, seeds and house walls can tell us what people ate, what they traded and how they lived. Archaeologists dig slowly, in thin layers, and record exactly where each thing was found. An artifact without its place in the ground loses much of its story.
+> Layers and rings
+In ground that has not been disturbed, deeper layers are usually older. This study of layers is called stratigraphy. Trees help too. Most trees in places with seasons grow one ring each year, wide in good years and narrow in dry years. By matching ring patterns, scientists can say what year a wooden beam was cut.
+> Radiocarbon dating
+In the late 1940s the chemist Willard Libby and his team worked out radiocarbon dating. Living things take in a little radioactive carbon. When they die, that carbon slowly fades at a known rate. Half is gone in about 5,700 years. By measuring what is left, scientists can tell about when a plant or animal died. The method works on things that were once alive, such as wood, cloth and bone, back to around 50,000 years. It does not work on stone tools themselves.
++ Goal: explain how scientists learn how old a thing is.
++ Picture a laundry basket. The clothes at the bottom went in first. Layers of earth work the same way: the deepest are usually the oldest.
++ Radiocarbon is like a clock that starts when a living thing dies. It can date a wooden spoon, a seed or a bone. It cannot date a plain rock.
++ Try it: feel an object near you. What could someone learn from its shape, its wear and what it is made of?
+* Artifact | An object made or changed by people
+* Archaeology | The study of the past through things people left behind
+* Stratigraphy | The study of layers in the ground
+* Radiocarbon dating | A way to find the age of things that were once alive
+@ 1922 | The tomb of Tutankhamun is found in Egypt
+@ 1974 | Farmers digging a well find the clay army of China's first emperor
+? What is an artifact? | An object made or changed by people | A dinosaur bone | A kind of rock layer | A written law | Pots, tools and beads are all artifacts.
+? In undisturbed ground, which layers are usually oldest? | The deepest ones | The top ones | The middle ones | They are all the same age | New layers settle on top of old ones.
+? Which of these can radiocarbon dating test? | A piece of wood | A plain stone | A gold ring | A glass bead | It works on things that were once alive.
+? Who led the team that worked out radiocarbon dating? | Willard Libby | Howard Carter | Marie Curie | Thomas Edison | Libby won the Nobel Prize in Chemistry in 1960 for it.
+? Why do archaeologists record where each object was found? | Its place tells much of its story | It is needed to sell it | It makes the object heavier | The law of gravity requires it | Place and layer show age and use.
+== Voices, Memory and Fair History
+> Oral history
+Not all history is written. For thousands of years people have carried history in stories, songs and memory. In West Africa, trained storytellers called griots kept the history of families and kings. Many Native American nations pass on history through elders. When a historian records people telling what they lived through, it is called oral history. In the 1930s, workers in the United States recorded the memories of more than two thousand people who had once been enslaved.
+> Whose voice is missing?
+Powerful people left more records than poor people. Laws once stopped many enslaved Americans from learning to read, so few could leave diaries. A good historian asks whose voice is missing and looks for other ways to hear it: court papers, quilts, songs, graves, and family stories.
+> Thinking about cause
+Big events rarely have one cause. Historians look for long-term causes, short-term causes, and the spark. They also know that two things happening together does not prove that one caused the other. They try not to judge the past only by today's habits, but they do not excuse cruelty either, because in most times there were people who saw it was wrong and said so.
++ Goal: understand oral history, missing voices, and causes.
++ Your own family has oral history. A grandparent's story about a storm or a wedding is history that no book has.
++ When you study an event, sort its causes like firewood. Long-term causes are the dry logs. Short-term causes are the kindling. The spark is the match.
++ Try it: ask someone you know to tell you about the most important day of their childhood. Record it if they agree.
+* Oral history | History recorded from people telling what they remember
+* Griot | A West African storyteller who keeps history
+* Cause | A reason why something happened
+* Point of view | How a person sees an event
+@ 1930s | American workers record memories of people who had been enslaved
+@ 2003 | StoryCorps begins recording ordinary Americans telling their stories
+? What is a griot? | A West African keeper of history and stories | A Greek ship | A type of clay pot | A Roman judge | Griots memorize and perform the history of families and rulers.
+? What is oral history? | History recorded from people's spoken memories | The history of teeth | Only written speeches | Made-up stories | It saves memories that may never have been written.
+? Why are some voices missing from old records? | Many people were kept from reading and writing or were ignored | They had nothing to say | They lived too far north | Paper was not yet invented anywhere | Records mostly came from powerful people.
+? What do historians say about big events? | They usually have many causes | They always have one cause | They have no causes | Only leaders cause them | Look for long-term causes, short-term causes and the spark.
+? Two things happen at the same time. What does that prove? | Not that one caused the other | That one caused the other | That both are false | That they are the same thing | Happening together is a clue, not a proof.
+= prehistory | Prehistory: The First People | From the first humans to the first farmers, before anyone could write.
+== Human Beginnings
+> Africa, our first home
+Prehistory is the time before writing. It is by far the longest part of the human story. The evidence of bones, tools and genes all points to Africa as the place where humans began. More than three million years ago, a small upright creature now named Lucy walked in what is now Ethiopia. She was not a modern human, but she walked on two legs. Her bones were found in 1974.
+> Many kinds of humans
+Over a very long time several kinds of early humans lived. Some made simple stone tools more than two and a half million years ago. Homo erectus, meaning upright human, spread out of Africa into Asia. In Europe and western Asia lived the Neanderthals. They were strong, skilled hunters who used fire and cared for the injured. Most people alive today whose families come from outside Africa carry a small amount of Neanderthal genes, so our ancestors met and had children together.
+> Our own kind
+Our own kind is called Homo sapiens. The oldest known remains are about 300,000 years old and come from Morocco. For most of that time, our ancestors lived in small groups, moved with the seasons, and shared food. Learning, teaching and working together were their greatest tools.
++ Goal: know where humans began and who came before us.
++ It helps to picture time as a day. If the time since the first stone tools were one whole day, then all of written history would fit in about the last three minutes.
++ Remember that people did not come from any living ape. Humans and apes share very old ancestors, like cousins who share great-great-grandparents.
++ Try it: name one thing you can do today only because someone taught you. Teaching is one of the oldest human tools.
+* Prehistory | The time before writing
+* Homo sapiens | Our own kind of human
+* Neanderthals | Early humans of Europe and western Asia
+* Ancestor | A person or creature you come from, long ago
+@ About 3.2 million years ago | Lucy lives in what is now Ethiopia
+@ About 300,000 years ago | The oldest known Homo sapiens live in Morocco
+? On which continent did humans begin? | Africa | Europe | Asia | Australia | Bones, tools and genes all point to Africa.
+? What is prehistory? | The time before writing | The time before the sun | The time of the first kings | Last century | It is the longest part of the human story.
+? What is our own kind of human called? | Homo sapiens | Homo erectus | Neanderthal | Lucy | Homo sapiens goes back about 300,000 years.
+? Where was Lucy found? | Ethiopia | France | China | Mexico | Her bones were found in 1974.
+? How do we know Neanderthals and Homo sapiens met? | Many people today carry some Neanderthal genes | They left written letters | They built cities together | A film shows it | Genes show the two groups had children together.
+== Life in the Old Stone Age
+> Hunters and gatherers
+The Old Stone Age is also called the Paleolithic. People lived by hunting, fishing and gathering wild plants. They are called hunter-gatherers. Gathered food such as nuts, roots, berries and shellfish often fed the group more surely than big game did. People knew hundreds of plants and the habits of many animals.
+> Fire and tools
+Controlling fire changed life. It gave warmth, light and safety. It also cooked food, which made it easier to chew and digest. People shaped stone into knives, scrapers and spear points. Later they made needles from bone, which let them sew warm, fitted clothes. That helped them live through the Ice Age, when great sheets of ice covered much of the north.
+> Art and belief
+People also made things that were not needed just to stay alive. In caves such as Lascaux in France they painted horses, bulls and deer about 17,000 years ago or more. Even older pictures have been found in Indonesia. They carved small figures and made flutes from bird bone and ivory about 40,000 years ago. They buried some of their dead with beads and tools. These acts suggest that they wondered about life, death and beauty, as we do.
++ Goal: describe daily life before farming.
++ Imagine a camp by a river. Some people are out gathering nuts. Someone is sewing a hide with a bone needle. An older person teaches a child to chip stone. At night there is a fire, a story, and perhaps the sound of a flute.
++ The big idea is that these people were as clever as we are. They had different tools, not smaller minds.
++ Try it: hum a tune that a flute with only four or five notes could play.
+* Paleolithic | The Old Stone Age
+* Hunter-gatherers | People who live by hunting, fishing and gathering wild food
+* Ice Age | A time when great ice sheets covered much of the north
+* Lascaux | A cave in France with famous old paintings
+@ About 40,000 years ago | People play flutes made of bird bone and ivory
+@ About 17,000 years ago | Painters work in the Lascaux cave
+? How did people get food in the Old Stone Age? | By hunting, fishing and gathering | By buying it in markets | By farming wheat | By raising chickens | Farming came much later.
+? What small bone tool helped people live in the cold? | The needle | The spoon | The comb | The key | Sewn, fitted clothes kept people warm.
+? What did cooking do for food? | Made it easier to chew and digest | Made it last forever | Turned it into metal | Made it poisonous | Fire also gave warmth, light and safety.
+? What is Lascaux famous for? | Cave paintings | A stone castle | The first books | A gold mine | Painters there showed horses, bulls and deer.
+? What does Paleolithic mean? | Old Stone Age | New Stone Age | Bronze Age | Age of farming | Paleo means old and lithic means stone.
+== Peopling the World
+> Out of Africa
+Groups of Homo sapiens left Africa more than once. The largest spread seems to have come around 60,000 to 70,000 years ago. People moved a little at a time, following coasts, rivers and animals. No one planned to settle the world. Children simply moved a bit farther than their parents.
+> Australia and the Americas
+People reached Australia at least 50,000 years ago. They must have crossed open water in some kind of boat, one of the first great sea journeys. Aboriginal Australians have one of the oldest continuing cultures on Earth. During the Ice Age so much water was frozen that the sea was lower, and a wide land called Beringia joined Siberia and Alaska. People came into the Americas from there, by land, by coast, or both. Human footprints in New Mexico may be more than 20,000 years old. The exact date is still being studied, and many Native peoples have their own accounts of their beginnings.
+> The Pacific
+The last great lands to be settled were the far islands of the Pacific. Polynesian sailors crossed thousands of miles of ocean in double canoes. They steered by stars, waves, birds and clouds. They reached Hawaii and Easter Island, and finally New Zealand by about 1300 CE.
++ Goal: follow the path people took across the world.
++ Trace it in your mind: Africa, then Asia, then Australia and Europe, then the Americas, and last the far Pacific islands.
++ Polynesian navigators felt the ocean swell with their bodies as they lay in the canoe. They could sail by touch and motion even in the dark. That is a skill sight alone cannot give.
++ Try it: how would you find north with no phone and no compass?
+* Migration | The movement of people from one place to another
+* Beringia | The Ice Age land that joined Siberia and Alaska
+* Polynesians | Pacific sailors who settled far islands
+* Aboriginal Australians | The first people of Australia
+@ At least 50,000 years ago | People reach Australia
+@ About 1300 CE | Polynesian sailors settle New Zealand
+? What was Beringia? | Land that joined Siberia and Alaska | A Pacific island | An African river | A kind of canoe | The sea was lower in the Ice Age.
+? How must the first people have reached Australia? | By crossing water in some kind of boat | By walking the whole way | By riding horses | By crossing an ice bridge from Africa | Open sea lay in the way even in the Ice Age.
+? How did Polynesian sailors find their way? | By stars, waves, birds and clouds | With magnets | With printed maps | With lighthouses | They were among the greatest navigators ever.
+? Which land was settled last? | New Zealand | Australia | Europe | Asia | It was settled by about 1300 CE.
+? How did people spread around the world? | Slowly, a little at a time | In one planned trip | In a single year | By following kings | Each generation moved a bit farther.
+== The First Farmers
+> A great change
+Around 11,000 years ago, as the Ice Age ended, people in several places began to plant seeds and raise animals. This change is called the Neolithic Revolution. Neolithic means New Stone Age. It happened first in the Fertile Crescent, a curve of good land in the Middle East, with wheat, barley, sheep and goats. People in China grew rice and millet. People in Mexico turned a wild grass into maize, or corn. People in the Andes grew potatoes. Each did it on their own.
+> Good and bad results
+Farming fed more people on less land. Villages grew. People could store grain and make pottery to keep it. But early farmers often worked harder than hunter-gatherers and ate a narrower diet. Their bones show more sickness. Diseases passed from animals to people. Some families came to own more than others.
+> Early towns
+At Jericho people built a stone wall and tower about 10,000 years ago. At Catalhoyuk, in what is now Turkey, thousands lived in houses packed so close together that people walked on the roofs and climbed down ladders to get inside. At Gobekli Tepe, nearby, people raised huge carved stones for gatherings even before farming was fully settled.
++ Goal: explain why farming changed everything, for good and for ill.
++ Farming is like a trade. People gave up free movement and a varied diet. They got more food, more children and permanent homes.
++ Once there was extra food, called a surplus, not everyone had to farm. Some people could be potters, builders, priests or rulers. That is the road to cities.
++ Try it: think about your last meal. Which parts came from the first farmers: wheat, rice, corn, potatoes, milk or meat?
+* Neolithic Revolution | The change from gathering wild food to farming
+* Fertile Crescent | A curve of good farmland in the Middle East
+* Domesticate | To tame plants or animals for human use
+* Surplus | More food than people need right now
+@ About 9000 BCE | Farming begins in the Fertile Crescent
+@ About 7000 BCE | The crowded town of Catalhoyuk begins in what is now Turkey
+? What was the Neolithic Revolution? | The change to farming | A war over stone | The invention of writing | The fall of a king | People began to plant seeds and raise animals.
+? Where was corn first grown? | Mexico | China | Egypt | France | People there turned a wild grass into maize.
+? What was one bad result of farming? | More sickness and harder work | People forgot how to cook | All animals died | No one had children | Bones of early farmers show more disease.
+? How did people enter houses at Catalhoyuk? | From the roof, down a ladder | Through a tunnel | By a front porch | By boat | The houses were packed side by side.
+? Why was a food surplus important? | Some people could do other jobs | It ended all trade | It stopped the rain | It made people move more | Potters, builders and rulers became possible.
+= ancient | Ancient Civilizations | Mesopotamia, Egypt, the Indus Valley, China and Persia: the first cities and writing.
+== Mesopotamia
+> The land between two rivers
+Mesopotamia means the land between the rivers. The rivers are the Tigris and the Euphrates, mostly in today's Iraq. There the Sumerians built some of the first cities in the world, such as Uruk and Ur. By about 3000 BCE Uruk held tens of thousands of people. Farmers dug canals to bring water to dry fields. Each city had its own god and a great stepped temple called a ziggurat.
+> The first writing
+The Sumerians made one of the first writing systems. It is called cuneiform. Scribes pressed a cut reed into wet clay, leaving wedge-shaped marks. At first it was used to count grain and sheep. Later people wrote letters, laws, prayers and stories. The Epic of Gilgamesh tells of a king who searches for a way to live forever. It is one of the oldest great stories we have. The Sumerians also counted by sixties. That is why we still have sixty minutes in an hour.
+> Kings and laws
+Sargon of Akkad joined many cities into one of the first empires around 2300 BCE. Later, King Hammurabi of Babylon, who ruled around 1750 BCE, had about 282 laws carved in stone. Some are the famous kind, an eye for an eye. But punishments were not equal. Hurting a rich person cost more than hurting a poor or enslaved person.
++ Goal: know why Mesopotamia is called the cradle of cities and writing.
++ Cuneiform was writing you could feel. The marks were pressed into clay, a little like braille is pressed into paper.
++ Remember this chain: rivers, canals, extra food, cities, record keeping, writing.
++ Try it: say aloud how many things you count in sixties. Seconds, minutes, and the degrees of a circle, which is six sixties.
+* Mesopotamia | The land between the Tigris and Euphrates rivers
+* Cuneiform | Wedge-shaped writing pressed into clay
+* Ziggurat | A great stepped temple
+* Hammurabi | King of Babylon known for his carved laws
+@ About 3200 BCE | Writing begins in Sumer
+@ About 1750 BCE | Hammurabi has his laws carved in stone
+? What does Mesopotamia mean? | The land between the rivers | The land of the sun | The city of gold | The great desert | The rivers are the Tigris and Euphrates.
+? What was cuneiform pressed into? | Wet clay | Paper | Leather | Wood | Scribes used a cut reed.
+? Why do we have sixty minutes in an hour? | The Sumerians counted by sixties | A Roman king chose it | There are sixty months in five years | Clocks were made in sets of sixty | The habit passed down through Babylon.
+? What was a ziggurat? | A stepped temple | A boat | A tax | A warrior | Each city built one for its god.
+? Which king had his laws carved in stone around 1750 BCE? | Hammurabi | Gilgamesh | Sargon | Cyrus | His code had about 282 laws.
+== Ancient Egypt
+> The gift of the Nile
+Egypt grew along the Nile River. Each summer the river flooded and left rich dark soil. Around 3100 BCE Upper and Lower Egypt were joined under one king. Kings of Egypt are called pharaohs. Egyptians believed the pharaoh was close to the gods and kept order in the world. Egypt lasted about three thousand years, longer than almost any other civilization.
+> Pyramids and the next life
+Egyptians believed in life after death. They preserved bodies as mummies and filled tombs with food, clothes and tools. The Great Pyramid at Giza was built for King Khufu around 2560 BCE. It is made of more than two million blocks. The builders were mostly paid Egyptian workers who lived in nearby villages, ate bread and beef, and had doctors. The old tale that armies of slaves built it is not supported by the evidence.
+> Writing and famous rulers
+Egyptians wrote with picture signs called hieroglyphs and made a paper-like sheet from the papyrus plant. Hatshepsut was a woman who ruled as pharaoh and sent ships to trade for incense. Tutankhamun became king at about nine years old. Cleopatra the Seventh was the last active ruler of ancient Egypt. She died in 30 BCE, and Rome took over. Cleopatra lived closer in time to us than to the building of the Great Pyramid.
++ Goal: understand how the Nile, belief and writing shaped Egypt.
++ A pyramid is a tomb. Think of it as a giant stone promise that the king would live on.
++ The Rosetta Stone had the same message in Greek and in two kinds of Egyptian writing. In 1822 Jean-Francois Champollion used it to unlock hieroglyphs.
++ Try it: if you packed three things for a life after this one, what would they be?
+* Pharaoh | A king or ruler of ancient Egypt
+* Hieroglyphs | Egyptian picture writing
+* Papyrus | A plant used to make sheets for writing
+* Mummy | A body preserved after death
+@ About 3100 BCE | Upper and Lower Egypt are joined
+@ About 2560 BCE | The Great Pyramid is built for Khufu
+@ 30 BCE | Cleopatra dies and Rome takes Egypt
+? Which river gave Egypt its rich soil? | The Nile | The Tigris | The Indus | The Danube | Its yearly flood left dark, rich soil.
+? What were pyramids built to be? | Tombs for rulers | Homes for farmers | Grain markets | Schools | They were part of the belief in life after death.
+? Who built the Great Pyramid, according to the evidence? | Mostly paid Egyptian workers | Armies of foreign slaves | Greek sailors | Roman soldiers | Their villages, bakeries and graves have been found.
+? Which woman ruled as pharaoh and sent ships to trade? | Hatshepsut | Boudica | Sappho | Hypatia | She ruled in the fifteenth century BCE.
+? What helped scholars read hieroglyphs? | The Rosetta Stone | The Dead Sea Scrolls | The Great Pyramid | A gold mask | It had the same message in Greek and Egyptian writing.
+== The Indus Valley and Early China
+> Planned cities of the Indus
+Around 2600 BCE great cities rose along the Indus River, in today's Pakistan and India. The best known are Mohenjo-daro and Harappa. Their streets were laid out in straight lines. Houses were built of bricks of standard size. Many homes had bathing rooms and drains that ran to covered sewers in the street, some of the best plumbing of the ancient world. The people traded with Mesopotamia. They left short writings on small seals, but no one can read them yet. After about 1900 BCE the cities were slowly left, perhaps because rivers and rains changed.
+> China's first dynasties
+In China, people settled along the Yellow River and the Yangtze River. A dynasty is a family of rulers. The first dynasty proved by writing is the Shang, from about 1600 BCE. Shang kings asked their ancestors questions by heating bones and turtle shells until they cracked. The questions were scratched on the bones. They are the oldest known Chinese writing, and today's Chinese characters grew from them.
+> The Zhou and the First Emperor
+The Zhou dynasty came next, about 1046 BCE. Zhou kings said that heaven let good rulers rule and took power away from bad ones. This idea is called the Mandate of Heaven. In 221 BCE the ruler of Qin joined China and called himself First Emperor. He set one style of writing, one set of weights, and linked older walls in the north.
++ Goal: compare two river civilizations, one still a mystery and one we can read.
++ The Indus cities are a puzzle. We can walk their streets, but we cannot read their words. In China it is the other way round: the bones speak to us in writing that is the grandparent of writing used today.
++ The Mandate of Heaven is a rule with a warning in it. If a king was cruel, or floods and hunger came, people could say heaven had left him.
++ Try it: which would you rather have from a lost city, its plumbing or its books?
+* Mohenjo-daro | A great planned city of the Indus Valley
+* Dynasty | A family of rulers
+* Oracle bones | Bones with questions to ancestors and the oldest known Chinese writing
+* Mandate of Heaven | The idea that heaven gives power to good rulers and takes it from bad ones
+@ About 2600 BCE | The great Indus cities grow
+@ 221 BCE | Qin unites China under the First Emperor
+? What were Indus Valley cities known for? | Straight streets and good drains | Tall pyramids | Marble temples | Gold roads | Many homes had bathing rooms.
+? Why is the Indus Valley a mystery? | No one can read its writing yet | It has never been found | It had no houses | It sank in the sea | Only short texts on seals are left.
+? What is a dynasty? | A family of rulers | A large wall | A river flood | A coin | China is often described by its dynasties.
+? What did Shang kings use to ask their ancestors questions? | Bones and turtle shells | Glass balls | Iron bells | Silk maps | The cracks were read as answers.
+? What was the Mandate of Heaven? | The idea that heaven supports good rulers | A holy book | A star map | A tax on farmers | A bad ruler could lose it.
+== Hebrews, Phoenicians and Persians
+> The Hebrews
+The Hebrews, later called Jews, lived in the land of Israel and Judah. Their great idea was the worship of one God who asked people to act justly. Their holy writings are the Hebrew Bible. In 586 BCE Babylon destroyed the temple in Jerusalem and took many people away. Jewish belief lived on in exile and later shaped Christianity and Islam too.
+> The Phoenicians
+The Phoenicians were sea traders from the coast of today's Lebanon. They sold cedar wood, glass and a costly purple dye made from sea snails. They founded Carthage in North Africa. Most important, they spread an alphabet of 22 letters, all consonants. An alphabet uses a few signs for sounds, so it is much easier to learn than hundreds of picture signs. The Greeks added vowels. The letters you know today come down from it.
+> The Persian Empire
+In 550 BCE Cyrus the Great founded the Persian Empire, in today's Iran. It became the largest empire the world had yet seen. Cyrus let the Jews go home from Babylon and let many peoples keep their own customs. Darius the First divided the land into provinces and used coins. The Royal Road ran about 1,600 miles. Riders passed messages from station to station, and could cross it in about nine days, when travelers on foot took three months.
++ Goal: name one lasting gift from each of these three peoples.
++ The Hebrews gave the idea of one God and written moral law. The Phoenicians spread the alphabet. The Persians showed how to run a huge empire of many peoples.
++ Here is a link worth remembering. Phoenician letters became Greek letters, Greek letters became Roman letters, and Roman letters are what you read or feel in braille form today.
++ Try it: the word alphabet comes from the first two Greek letters, alpha and beta. Say them aloud.
+* Monotheism | Belief in one God
+* Alphabet | A small set of signs that stand for sounds
+* Phoenicians | Sea traders who spread the alphabet
+* Cyrus the Great | Founder of the Persian Empire
+@ 586 BCE | Babylon destroys the temple in Jerusalem
+@ 550 BCE | Cyrus founds the Persian Empire
+? What did the Phoenicians spread around the Mediterranean? | The alphabet | Gunpowder | Paper | Corn | Our letters come down from theirs.
+? What is monotheism? | Belief in one God | Belief in many gods | Rule by one king | Trade by sea | It was the great idea of the Hebrews.
+? Who founded the Persian Empire? | Cyrus the Great | Hammurabi | Khufu | Alexander | He founded it in 550 BCE.
+? What did Cyrus let the Jews do? | Go home from Babylon | Rule Persia | Build the pyramids | Sail to India | He let many peoples keep their customs.
+? What was the Royal Road for? | Fast travel and messages across Persia | Racing chariots for sport | Hiding treasure | Marking the sea coast | Riders could cross about 1,600 miles in about nine days.

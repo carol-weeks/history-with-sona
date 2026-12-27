@@ -1,0 +1,277 @@
+= science | History of Science and Technology | From the wheel to the computer.
+== Early Inventions
+> Tools that changed life
+The wheel appeared around 3500 BCE, in Mesopotamia and nearby lands. It was used by potters and for carts. The plow, the sail and the loom all came early. People learned to melt copper and mix it with tin to make bronze, which is harder than either. Later they learned to work iron, which is found in more places. We name whole ages after these metals: the Bronze Age and the Iron Age.
+> Counting and measuring
+Farmers needed calendars. Egyptians had a year of 365 days. Babylonian star watchers could foretell eclipses. Greek thinkers such as Archimedes studied levers and floating bodies. A Greek machine found in a shipwreck, called the Antikythera mechanism, used bronze gears to show the movements of the sun and moon, some two thousand years ago.
+> China's gifts
+Chinese inventors gave the world paper, printing, the compass and gunpowder. They also made cast iron, porcelain and silk cloth. The official Cai Lun is said to have improved paper making in 105 CE. Around 132 Zhang Heng built a device that could sense an earthquake far away. Block printing was used by the 700s, and Bi Sheng made movable type of baked clay around 1040.
++ Goal: name early inventions and why they mattered.
++ Many inventions happened more than once, in different places. When people share a problem, they often find the same answer.
++ A wheel is useless without a road and an animal to pull the cart. The Inca knew of rolling but had steep mountains and no oxen, so they built stairs instead.
++ Try it: find the simple machines near you. A door is a lever. A jar lid is a screw.
+* Bronze | A hard metal made of copper and tin
+* Antikythera mechanism | An ancient Greek device with gears that showed the sky
+* Archimedes | A Greek who studied levers and floating bodies
+* Compass | A tool with a magnet that shows direction
+@ About 3500 BCE | The wheel is in use
+@ 105 CE | Cai Lun is said to improve paper making
+@ About 1040 | Bi Sheng makes movable type
+? What is bronze made from? | Copper and tin | Iron and gold | Clay and sand | Silver and lead | It is harder than either metal alone.
+? Which of these came from China? | The compass | The steam engine | The telescope | The alphabet | Paper, printing and gunpowder did too.
+? What did the Antikythera mechanism show? | The movements of the sun and moon | The price of wheat | The way to Rome | The names of kings | It used bronze gears.
+? What did Archimedes study? | Levers and floating bodies | Germs | Electric light | Atoms in space | He was a Greek thinker.
+? Why did the Inca not use wheeled carts? | Their mountains were steep and they had no oxen | They had never seen a circle | Wheels were banned | They lived on boats | They built stairs and used runners.
+== The Birth of Modern Science
+> Testing ideas
+Around the year 1020 Ibn al-Haytham, working in Cairo, tested how light and sight work with careful experiments. In Europe Copernicus moved the sun to the center in 1543, Kepler showed that planets move in ovals, and Galileo turned a telescope to the sky in 1609. Francis Bacon argued that knowledge must come from observation. Newton joined it all with his laws in 1687.
+> Societies and instruments
+In 1660 the Royal Society began in London. Its motto means, take nobody's word for it. Robert Hooke and Antonie van Leeuwenhoek used microscopes and found a world too small to see. Caroline Herschel found several comets. In the 1770s and 1780s Antoine Lavoisier, helped by his wife Marie-Anne, showed that burning uses oxygen and founded modern chemistry.
+> Life and time
+Carl Linnaeus gave every living thing a two-part Latin name. James Hutton said that the Earth must be very old, because rocks form so slowly. In 1859 Charles Darwin published On the Origin of Species. He explained how living things change over time by natural selection: those that fit their surroundings best leave more young. Alfred Russel Wallace had come to the same idea. The monk Gregor Mendel grew peas and found the basic rules of heredity, but few noticed until 1900.
++ Goal: explain how testing changed knowledge.
++ Take nobody's word for it does not mean trust no one. It means ask for the evidence, and be ready to show yours.
++ Natural selection is not the strongest wins. It is the best fit wins. A small, quiet mouse may beat a big one.
++ Try it: what is something you believed until you tested it yourself?
+* Ibn al-Haytham | A scholar who tested how light and sight work
+* Royal Society | A London science group begun in 1660
+* Natural selection | The way living things best fitted to their surroundings leave more young
+* Lavoisier | The French founder of modern chemistry
+@ 1609 | Galileo turns a telescope to the sky
+@ 1687 | Newton's laws are published
+@ 1859 | Darwin publishes On the Origin of Species
+? What does the Royal Society's motto mean? | Take nobody's word for it | God save the king | Slow and steady | Look at the stars | Ask for the evidence.
+? What did Darwin explain in 1859? | Natural selection | Gravity | The printing press | The atom | Alfred Russel Wallace had the same idea.
+? What did Lavoisier show about burning? | It uses oxygen | It makes gold | It needs moonlight | It is magic | He founded modern chemistry.
+? What did Mendel study to find the rules of heredity? | Peas | Stars | Horses | Bones | Few people noticed until 1900.
+? Who tested how light and sight work around 1020? | Ibn al-Haytham | Isaac Newton | Galileo | Linnaeus | He worked in Cairo.
+== Electricity, Flight and the Atom
+> Sparks and signals
+In 1800 Alessandro Volta made the first battery. In 1831 Michael Faraday found that moving a magnet makes electric current. That is how power stations work today. Samuel Morse's telegraph sent a message between Washington and Baltimore in 1844. Alexander Graham Bell got a patent for the telephone in 1876. Thomas Edison recorded sound in 1877, and thought that one good use would be books for blind people. In 1879 he showed a lasting light bulb. Lewis Latimer, a Black inventor, improved the thread inside it. Nikola Tesla's alternating current carried power over long distances.
+> Moving faster
+In 1886 Karl Benz patented a gasoline car. In 1913 Henry Ford's moving assembly line made cars cheap. On December 17, 1903, Wilbur and Orville Wright flew a powered airplane at Kitty Hawk. The first flight lasted twelve seconds. Marconi sent wireless signals across the Atlantic in 1901, and by the 1920s homes had radios.
+> Inside the atom
+Marie and Pierre Curie studied radioactivity. In 1905 Albert Einstein showed that time and space are not fixed, and that matter and energy are two forms of one thing. In 1938 scientists in Germany split the uranium atom, and Lise Meitner explained what had happened. In 1945 that knowledge became the atomic bomb. It also became nuclear power.
++ Goal: connect discoveries to the things you use.
++ Electricity in your home still follows Faraday's rule. Somewhere a magnet or a coil is turning, pushed by water, wind or steam.
++ A discovery has no conscience. People do. The atom gave both a bomb and a way to treat cancer.
++ Try it: turn everything off for a minute and listen. How many machines were humming?
+* Michael Faraday | He found that moving a magnet makes electric current
+* Telegraph | A machine that sent messages by wire in code
+* Assembly line | Work moved past workers who each do one step
+* Lise Meitner | The scientist who explained the splitting of the atom
+@ 1844 | Morse sends a message by telegraph between cities
+@ 1903 | The Wright brothers fly
+@ 1905 | Einstein publishes his great papers
+? What did Faraday discover? | Moving a magnet makes electric current | The Earth is round | Germs cause disease | How to fly | Power stations use this today.
+? How long was the Wright brothers' first flight? | Twelve seconds | Two hours | One day | Ten minutes | It was at Kitty Hawk in 1903.
+? What use did Edison suggest for recorded sound? | Books for blind people | Hunting | Cooking | Cleaning | He recorded sound in 1877.
+? What did Henry Ford's assembly line do? | Made cars cheap | Made cars fly | Ended trains | Built the first car ever | It began moving in 1913.
+? Who explained how the uranium atom had split? | Lise Meitner | Karl Benz | Samuel Morse | Lewis Latimer | She had fled Nazi Germany.
+== Computers, Space and Genes
+> Thinking machines
+In the 1830s Charles Babbage designed a mechanical computer, though it was never finished. Ada Lovelace saw that such a machine could do more than sums. In 1936 Alan Turing described the idea behind every modern computer. In the war he helped break German codes. ENIAC, finished in 1945, filled a large room. Its first programmers were six women. The transistor, invented in 1947, and the microchip of 1958 made computers small. The internet grew from a network called ARPANET, begun in 1969. The World Wide Web opened to the public in the early 1990s, and in 2007 the iPhone put it in a pocket. Since 2009 iPhones have had a built-in screen reader.
+> Space
+In 1957 the Soviet Union launched Sputnik, the first satellite. In 1961 Yuri Gagarin became the first person in space, and in 1963 Valentina Tereshkova the first woman. Americans walked on the moon in 1969. People have lived on the International Space Station without a break since November 2000.
+> The code of life
+In 1953 James Watson and Francis Crick described the double spiral of DNA, using Rosalind Franklin's work without telling her. In 2003 scientists finished the first nearly complete map of human genes. In 2012 Jennifer Doudna and Emmanuelle Charpentier showed a precise way to edit genes, called CRISPR. In the 2020s artificial intelligence programs that write and talk came into daily use, and people began to argue about how to use them wisely.
++ Goal: follow computing from gears to artificial intelligence.
++ Each step made the machine smaller and the user wider: from a room full of experts, to a desk, to a pocket, to your voice.
++ Alan Turing was punished in 1952 for being gay and died two years later. The government apologized in 2009. Great harm was done to a man who had saved many lives.
++ Try it: which would you miss most, the phone, the web or the light bulb?
+* Alan Turing | The man who described the idea behind modern computers
+* Transistor | A tiny switch that made small computers possible
+* Sputnik | The first satellite, launched in 1957
+* DNA | The molecule that carries the code of life
+@ 1945 | ENIAC is finished
+@ 1957 | Sputnik is launched
+@ 1969 | Americans walk on the moon, and ARPANET begins
+? What was Sputnik? | The first satellite | A computer | A moon rock | A telephone | The Soviet Union launched it in 1957.
+? Who were ENIAC's first programmers? | Six women | Two robots | A class of schoolboys | Astronauts | They got little credit at the time.
+? What made computers small? | The transistor and the microchip | Smaller people | Steam | Paper cards | The transistor was invented in 1947.
+? Who was the first person in space? | Yuri Gagarin | Neil Armstrong | Alan Turing | John Glenn | He flew in 1961.
+? What is CRISPR? | A precise way to edit genes | A space station | A computer game | A type of vaccine | It was shown in 2012.
+= medicine | History of Medicine | From healing plants to vaccines and scans.
+== Ancient Healers
+> Plants, prayers and practice
+Early healers used plants, rest, prayer and simple surgery. Skulls thousands of years old show holes cut on purpose, with bone that healed, so some patients lived. In Egypt a text called the Edwin Smith Papyrus gave sensible advice on wounds and broken bones more than three thousand years ago. In India the Sushruta Samhita described many operations, including rebuilding a nose and treating cataracts in the eye.
+> Greece and Rome
+Hippocrates and his followers in Greece, around 400 BCE, taught that disease has natural causes. Doctors still promise to do right by their patients in words that come from his school. The Greeks also believed that health was a balance of four body fluids, called humors. Galen, a doctor in the Roman Empire, wrote so much and so well that Europe followed him for over a thousand years, even where he was wrong.
+> China and the Islamic world
+Chinese medicine used herbs, acupuncture and careful reading of the pulse. In the Islamic world there were real hospitals, with wards, pharmacies and training. Al-Razi told smallpox from measles. Ibn Sina's Canon of Medicine was a textbook from Asia to Europe for centuries. In the 1200s Ibn al-Nafis described how blood moves through the lungs.
++ Goal: know who shaped medicine before modern times.
++ The Greek change was big. If a god sends illness, you pray. If nature causes it, you can look for the reason.
++ Bloodletting came from the idea of four humors. For two thousand years doctors bled patients to restore the balance, and often made them worse.
++ Try it: feel your pulse at the wrist for one minute. Healers have done this for thousands of years.
+* Hippocrates | A Greek doctor who taught that disease has natural causes
+* Humors | Four body fluids once thought to control health
+* Galen | A doctor of the Roman age followed for over a thousand years
+* Ibn Sina | The author of the Canon of Medicine
+@ About 400 BCE | Hippocrates teaches in Greece
+@ About 1025 | Ibn Sina finishes his Canon of Medicine
+? What did Hippocrates teach? | Disease has natural causes | Disease is always a curse | Blood is made of water | Doctors are not needed | This was a great change in thinking.
+? What were the four humors? | Body fluids thought to control health | Jokes told by doctors | Four plants | Four hospitals | The idea led to bloodletting.
+? Whose books did Europe follow for over a thousand years? | Galen's | Darwin's | Pasteur's | Newton's | They followed him even where he was wrong.
+? What does the Sushruta Samhita describe? | Operations such as rebuilding a nose | The rules of chess | How to print books | A war with Rome | It is an old Indian text.
+? Who told smallpox from measles? | Al-Razi | Galen | Hippocrates | Ibn al-Nafis | He worked in the Islamic world.
+== Looking Inside and Fighting Smallpox
+> The body explored
+In 1543 Andreas Vesalius printed a great book on the human body based on cutting open the dead, and corrected many of Galen's mistakes. In 1628 William Harvey showed that the heart is a pump that sends the same blood round and round. Ambroise Pare, a French army surgeon, ran out of boiling oil one day and dressed wounds with a mild ointment instead. Those men healed better, and he gave up the oil.
+> The end of a killer
+Smallpox killed hundreds of millions of people over the centuries and left many others scarred or blind. In parts of Africa, Asia and the Ottoman Empire people protected themselves by taking in a tiny amount of matter from a sore. This is called inoculation. Onesimus, an enslaved African man in Boston, told his owner Cotton Mather about it, and it was used there in 1721. In 1796 the English doctor Edward Jenner used the milder cowpox instead. He called it vaccination, from vacca, the Latin word for cow. In 1980 the world was declared free of smallpox. It is the only human disease ever wiped out.
+> Healing the eye
+In 1748 in Paris Jacques Daviel began removing the clouded lens from eyes with cataracts, rather than just pushing it aside. In 1851 Hermann von Helmholtz made a tool that let doctors look inside a living eye.
++ Goal: explain how vaccination began and what it achieved.
++ A vaccine is like a drill. It shows the body a harmless picture of the enemy, so that the body is ready when the real one comes.
++ Remember Onesimus. For a long time books told only about Jenner. The idea came to Boston from Africa.
++ Try it: ask an older person if they have a small round scar on the upper arm. It may be from a smallpox vaccine.
+* Vesalius | The author of a great 1543 book on the human body
+* William Harvey | He showed that the heart pumps blood round the body
+* Inoculation | Giving a tiny amount of a disease to protect against it
+* Edward Jenner | The doctor who began vaccination with cowpox
+@ 1628 | Harvey explains how blood moves
+@ 1796 | Jenner's first vaccination
+@ 1980 | Smallpox is declared wiped out
+? What did William Harvey show? | The heart pumps blood round the body | The Earth goes round the sun | Cows can fly | Bones are hollow | His book came out in 1628.
+? Who told people in Boston about inoculation? | Onesimus | Edward Jenner | Galen | Louis Pasteur | He was an enslaved African man.
+? What does the word vaccine come from? | The Latin word for cow | The name of a doctor | A town in France | The Greek word for needle | Jenner used cowpox.
+? Which human disease has been completely wiped out? | Smallpox | Measles | The common cold | Malaria | That was declared in 1980.
+? What did Pare learn when he ran out of boiling oil? | A mild ointment healed better | Oil cures all wounds | Water is poison | Wounds heal in one hour | He gave up using the oil.
+== Germs, Sleep and Clean Hands
+> Without pain
+Until the 1840s surgery was done on people who were awake. In 1846 in Boston William Morton showed that breathing ether could make a patient sleep. Chloroform followed in Britain. Surgeons could now work slowly and carefully.
+> Clean hands
+In Vienna in 1847 the doctor Ignaz Semmelweis saw that mothers were dying because doctors came from dead bodies to births without washing. He made them wash in a chlorine solution, and deaths dropped sharply. Many doctors were insulted and ignored him. Florence Nightingale nursed British soldiers in the Crimean War from 1854, cleaned up the hospital, and used charts to win changes. Mary Seacole, a nurse from Jamaica, paid her own way there and cared for soldiers too. In 1854 John Snow showed that cholera in London came from a dirty water pump.
+> Germs
+In the 1860s Louis Pasteur proved that tiny living things cause rot and disease. Heating milk to kill them is called pasteurization. Joseph Lister began cleaning wounds and tools, and many more patients lived. Robert Koch found the germ of tuberculosis in 1882. In 1895 Wilhelm Roentgen found X-rays, and doctors could see inside the body without a knife.
++ Goal: explain three steps that made hospitals safe.
++ The three steps are sleep, clean, see. Anesthesia lets the patient sleep, washing keeps things clean, and X-rays let doctors see.
++ Semmelweis had the evidence but could not persuade people. Nightingale had the evidence and good charts too. How you tell the truth matters.
++ Try it: wash your hands for twenty seconds, and hum happy birthday twice. You are using the best medicine of the 1800s.
+* Anesthesia | Medicine that stops pain or brings sleep during surgery
+* Semmelweis | The doctor who showed that washing hands saves lives
+* Germ theory | The idea that tiny living things cause disease
+* Florence Nightingale | The nurse who made hospitals clean and used charts
+@ 1846 | Ether is shown in surgery
+@ 1854 | John Snow traces cholera to a water pump
+@ 1895 | X-rays are discovered
+? What did Semmelweis tell doctors to do? | Wash their hands | Use X-rays | Drink ether | Stop surgery | Deaths of mothers dropped sharply.
+? What did John Snow trace to a water pump? | Cholera | Tuberculosis | Smallpox | Polio | That was in London in 1854.
+? What does pasteurization do? | Heats milk to kill germs | Puts patients to sleep | Makes X-rays | Cures broken bones | It is named for Louis Pasteur.
+? What did William Morton show in 1846? | Ether can make a patient sleep | Germs cause rot | Blood moves in a circle | Cows get smallpox | It made longer surgery possible.
+? Who was the nurse from Jamaica in the Crimean War? | Mary Seacole | Clara Barton | Florence Nightingale | Marie Curie | She paid her own way there.
+== Medicine in the Modern Age
+> Wonder drugs
+In 1921 Frederick Banting and Charles Best in Toronto took insulin from animals, and people with diabetes, who had been sure to die, could live. In 1928 Alexander Fleming noticed that a mold killed bacteria. In the 1940s Howard Florey, Ernst Chain and Norman Heatley turned it into penicillin. It saved countless soldiers and civilians. Jonas Salk's polio vaccine was announced in 1955, and he did not patent it.
+> New skills
+In 1952 and after, open heart surgery became possible. The first heart transplant was done by Christiaan Barnard in South Africa in 1967. CT and MRI scans came in the 1970s. The first baby conceived in a laboratory, Louise Brown, was born in 1978. AIDS was first described in 1981 and has killed more than forty million people. Since 1996 combined drugs have let people with the virus live long lives, because patients and activists demanded action.
+> Right and wrong
+Medicine has done wrong too. In Tuskegee, Alabama, from 1932 to 1972, government doctors watched about 400 Black men with syphilis and did not treat them, even when penicillin was known to work. In 1951 cells were taken from Henrietta Lacks, a Black woman with cancer, without asking her. They have been used in research ever since. Today patients must be told and must agree. This is called informed consent. In 2020 vaccines against COVID-19 were made in less than a year, using a method that Katalin Kariko had worked on for decades.
++ Goal: weigh the triumphs and the wrongs of modern medicine.
++ Before 1940 a scratch from a rose thorn could kill. Antibiotics changed that. But germs learn to resist them, so finish the medicine as you are told, and do not use it for a cold.
++ Informed consent is your right. You may always ask: what is this, why do I need it, and what else could we do?
++ Try it: write down three questions to take to your next doctor's visit.
+* Insulin | The medicine that lets people with diabetes live
+* Penicillin | The first widely used antibiotic, from a mold
+* Informed consent | The right to be told and to agree before treatment or research
+* Henrietta Lacks | The woman whose cells were used in research without asking
+@ 1921 | Insulin is discovered
+@ 1928 | Fleming notices penicillin
+@ 1955 | The polio vaccine is announced
+? What disease does insulin treat? | Diabetes | Polio | Smallpox | Cholera | It was found in Toronto in 1921.
+? What did Fleming notice in 1928? | A mold that killed bacteria | A new planet | A hidden bone | A type of X-ray | It became penicillin.
+? What was wrong with the Tuskegee study? | Men were not told or treated | It was too short | It used too many doctors | It cured everyone | It went on for forty years.
+? What is informed consent? | Being told and agreeing first | A hospital bill | A kind of vaccine | A doctor's school | It protects patients.
+? What did Jonas Salk choose not to do with his vaccine? | Patent it | Test it | Share it | Name it | It was announced in 1955.
+= art | History of Art and Architecture | What people made to be beautiful, holy, useful or bold.
+== Art of the Ancient World
+> From caves to temples
+People made art in caves tens of thousands of years ago. In Egypt art followed strict rules, because it was meant to last forever. Figures show the head from the side and the shoulders from the front. In Mesopotamia palace walls were carved with winged bulls. At Knossos on Crete painters showed people leaping over bulls.
+> Greece
+Greek sculptors learned to show the body as if alive, with its weight on one leg. The Parthenon in Athens has columns that swell and lean a little, so that they look straight. Greek builders used three styles of column. Doric is plain, Ionic has scrolls at the top, and Corinthian has carved leaves.
+> Rome and beyond
+The Romans took much from Greece and added the arch, the vault, the dome and concrete. The Pantheon in Rome, finished around 126 CE, still has the largest dome of plain concrete in the world, with a round opening to the sky. In China the first emperor was buried with thousands of life-size clay soldiers, each with its own face. In India cave temples at Ajanta were painted with the life of the Buddha. In Mexico the Olmec carved giant stone heads, some of them heavier than several elephants.
++ Goal: tell some styles apart, by words and by touch.
++ You can learn the three columns with your fingers. Doric feels like a plain cushion, Ionic like two rolled scrolls, Corinthian like a basket of leaves.
++ Greek statues that we know as white marble were once painted in bright colors. Time washed them clean, and people then thought that plain white was the Greek ideal.
++ Try it: many museums have touch tours. Ask one near you.
+* Doric | The plain style of Greek column
+* Corinthian | The Greek column style with carved leaves
+* Pantheon | A Roman temple with a huge concrete dome
+* Terracotta | Baked clay, used for the first emperor's army
+@ 438 BCE | The main work on the Parthenon is finished
+@ About 210 BCE | China's first emperor is buried with a clay army
+@ About 126 CE | The Pantheon is finished in Rome
+? Which column style has carved leaves? | Corinthian | Doric | Ionic | Egyptian | Doric is plain, and Ionic has scrolls.
+? What did the Romans add to building? | The arch, dome and concrete used on a large scale | The elevator | Steel frames | Glass towers | The Pantheon is a great example.
+? What were Greek statues like when new? | Painted in bright colors | Always plain white | Made of ice | Covered in cloth | The paint wore away.
+? Why did Egyptian art follow strict rules? | It was meant to last forever | Artists were lazy | The king was blind | Paint was banned | Art was part of the next life.
+? What did the Olmec carve? | Giant stone heads | Clay soldiers | Marble temples | Wooden ships | They lived in Mexico.
+== Sacred Art of the Middle Ages
+> Light and stone
+Byzantine churches glowed with mosaics, pictures made of thousands of small pieces of glass and gold. In western Europe thick-walled churches with round arches are called Romanesque. In the 1140s builders near Paris began a new style, now called Gothic. It used pointed arches and outside supports called flying buttresses. Walls could be thin and tall, with huge windows of stained glass. Chartres and Notre-Dame are famous examples. Notre-Dame burned in 2019 and opened again in December 2024.
+> Pattern and word
+In the Islamic world artists mostly avoided pictures of people in holy places. Instead they made beautiful writing, called calligraphy, and patterns that seem to have no end. The Dome of the Rock in Jerusalem dates from about 691. The Alhambra palace in Spain has carved walls, running water and quiet courts.
+> Books and temples
+Monks and nuns made illuminated books, with painted letters and gold. The Book of Kells, from about 800, is one of the finest. In China painters of the Song dynasty made ink landscapes with great empty spaces. In Japan the temple hall at Horyuji is one of the oldest wooden buildings still standing. In Africa, at Lalibela in Ethiopia, whole churches were cut down into solid rock around 1200.
++ Goal: know the difference between Romanesque and Gothic, and what Islamic art prized.
++ Use your body. Hold your arms in a round circle for a Romanesque arch. Put your fingertips together like a prayer for a Gothic arch.
++ Go into a stone church and clap once. The long echo is part of the building. Builders of sacred spaces made places for the ear too.
++ Try it: trace a repeating pattern on cloth or tile with your finger and find where it begins again.
+* Mosaic | A picture made of small pieces of glass or stone
+* Gothic | A style with pointed arches and tall windows
+* Calligraphy | Beautiful writing
+* Flying buttress | An outside support that holds up a high wall
+@ About 691 | The Dome of the Rock is built
+@ About 800 | The Book of Kells is made
+@ 1140s | The Gothic style begins near Paris
+? What shape is a Gothic arch? | Pointed | Round | Square | Flat | Romanesque arches are round.
+? What does a flying buttress do? | Holds up a high wall from outside | Carries water | Rings bells | Holds candles | It let walls be tall and thin.
+? What is calligraphy? | Beautiful writing | A stone tomb | A kind of drum | Glass making | It was prized in Islamic art.
+? How were the churches of Lalibela made? | Cut down into solid rock | Built of ice | Woven from reeds | Shipped from Rome | They are in Ethiopia.
+? What is a mosaic made of? | Small pieces of glass or stone | Oil paint | Wool | Paper | Byzantine churches glowed with them.
+== Renaissance to Romantic
+> Masters
+In the Renaissance artists studied the body and used perspective. Giotto had begun to make figures seem solid and full of feeling. Then came Leonardo, Raphael and Michelangelo. In the north Jan van Eyck painted in oils with tiny details, and Albrecht Durer made prints that many people could buy.
+> Drama and daily life
+In the 1600s the Baroque style loved movement, strong light and deep shadow. Caravaggio painted saints as poor people with dirty feet. Artemisia Gentileschi painted strong women from the Bible. Bernini made marble look like soft skin. In the Dutch Republic, buyers were merchants, not churches, so painters showed homes, food and faces. Rembrandt painted himself again and again, from youth to old age. Johannes Vermeer painted quiet rooms.
+> Reason and feeling
+In the 1700s Neoclassical artists returned to Greek and Roman calm. Thomas Jefferson's Monticello and the United States Capitol show this style. Romantic artists in the early 1800s wanted feeling and wild nature instead. Francisco Goya showed the horrors of war. J. M. W. Turner painted storms as swirling light. In Japan Katsushika Hokusai made The Great Wave around 1831, a print that later changed European art. In West Africa, the artists of Benin had long been casting fine brass plaques and heads. The British looted them in 1897, and some are now being returned.
++ Goal: put these styles in order, with one word for each.
++ Renaissance: balance. Baroque: drama. Neoclassical: order. Romantic: feeling.
++ Baroque painting and Baroque music share a love of contrast. Listen to Vivaldi, loud and then soft, and you are hearing light and shadow.
++ Try it: describe one object near you so well that a person who has never seen it could draw it. That skill is called audio description.
+* Baroque | A dramatic style of the 1600s with strong light and movement
+* Artemisia Gentileschi | A Baroque painter of strong women
+* Neoclassical | A style that returned to Greek and Roman calm
+* Hokusai | The Japanese artist of The Great Wave
+@ 1642 | Rembrandt paints The Night Watch
+@ About 1831 | Hokusai makes The Great Wave
+? Which word fits Baroque art best? | Drama | Silence | Machines | Plainness | It loved movement and strong light.
+? Why did Dutch painters show homes and food? | Their buyers were merchants | Churches forced them | They had no paint for people | It was the law | Merchants wanted pictures of daily life.
+? Who made The Great Wave? | Hokusai | Turner | Goya | Vermeer | It is a Japanese print from around 1831.
+? Which style is the United States Capitol? | Neoclassical | Gothic | Baroque | Cubist | It looks back to Greece and Rome.
+? What happened to many works from Benin in 1897? | The British looted them | They were painted blue | They sank at sea | They were given to Rome | Some are now being returned.
+== Modern Art and Architecture
+> Breaking the rules
+After photography was invented in the 1830s, painters no longer had to copy the world exactly. In the 1870s the Impressionists, such as Claude Monet, painted quick touches of changing light. Monet went on painting water lilies while cataracts clouded his sight. Vincent van Gogh used thick paint and strong color. He sold very few works in his life. Pablo Picasso and Georges Braque invented Cubism around 1907, which shows many sides of a thing at once. Others gave up objects altogether, which is called abstract art. Hilma af Klint of Sweden did so as early as 1906.
+> After the wars
+Surrealists such as Salvador Dali painted dreams. Jackson Pollock dripped paint on canvas laid on the floor. Andy Warhol made art of soup cans in 1962. That was Pop Art. Artists of color and women pushed into museums that had shut them out. The painter Jacob Lawrence told the story of the Great Migration in sixty pictures.
+> Buildings of steel and glass
+Steel frames and safe elevators made skyscrapers possible. One of the first rose in Chicago in 1885. Frank Lloyd Wright built houses that fit the land. The Bauhaus school in Germany said that form should follow use. Antoni Gaudi's church in Barcelona, the Sagrada Familia, was begun in 1882 and is still being finished. Maya Lin, a student of 21, won the contest for the Vietnam Veterans Memorial, opened in 1982. Its names are cut into stone so that people can touch them.
++ Goal: explain why modern artists broke the old rules.
++ Ask of modern art not, what is it a picture of? Ask, what does it make me feel or notice?
++ Maya Lin's wall is a memorial made for the hand as well as the eye. People trace a name with a finger, and weep.
++ Try it: make a small sculpture in clay or foil that shows a feeling, not a thing.
+* Impressionism | A style of quick touches showing changing light
+* Cubism | A style that shows many sides of a thing at once
+* Abstract art | Art that does not show objects
+* Bauhaus | A German school where form followed use
+@ 1874 | The first Impressionist show opens in Paris
+@ 1907 | Picasso paints a work that opens the way to Cubism
+@ 1982 | The Vietnam Veterans Memorial opens
+? What does Cubism show? | Many sides of a thing at once | Only cubes of ice | Exact copies | Dreams of kings | Picasso and Braque invented it.
+? Which invention freed painters from copying the world? | Photography | The telephone | The elevator | The airplane | It came in the 1830s.
+? What made skyscrapers possible? | Steel frames and safe elevators | Flying buttresses | Bamboo | Mud brick | One of the first rose in Chicago.
+? Why are the names on Maya Lin's wall cut into stone? | So that people can touch them | To save paint | To hide them | Because of rain | It honors those who died in Vietnam.
+? What is abstract art? | Art that does not show objects | Art made only by machines | Very old art | Art of kings | Hilma af Klint made it as early as 1906.
