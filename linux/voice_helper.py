@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# History With Sona: the voices of Cristy and Marshall on Linux.
+# Amazing History: the voices of Cristy and Marshall on Linux.
 # Copyright (C) 2026 Carol and Josh (jhdrummer3).
 #
 # The same voices as in Words with Cristy & Marshall: Piper, on this computer,

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// History With Sona for Linux: GTK 3, run with GJS.
+// Amazing History for Linux: GTK 3, run with GJS.
 // Copyright (C) 2026 Carol and Josh (jhdrummer3).
 // The courses are text files in ../content; quizzes, exams, the study guide and
 // progress are in ../www/history.js. The voices are made by voice_helper.py.
@@ -300,7 +300,9 @@ class Win {
     const [ok, , y] = w.translate_coordinates(this.box, 0, 0), adj = this.scroll.get_vadjustment();
     if (ok && (y < adj.get_value() || y + w.get_allocated_height() > adj.get_value() + adj.get_page_size())) adj.set_value(Math.max(0, y - 40));
   }
-  pauseLabel() { if (!this.pauseButton) return; const t = !this.main ? "Read aloud" : this.main.paused && !this.held ? "Go on reading" : "Pause"; this.pauseButton.set_label(t); const l = this.pauseButton.get_child(); if (l) l.set_xalign(0); this.name(this.pauseButton, t); }
+  // Changes the words in the label that is there. Button.set_label makes a new label: GTK then took
+  // the old one for the name of the button, and crashed when a screen reader asked about it.
+  pauseLabel() { if (!this.pauseButton) return; const t = !this.main ? "Read aloud" : this.main.paused && !this.held ? "Go on reading" : "Pause"; const l = this.pauseButton.get_child(); if (l.get_text() !== t) l.set_text(t); this.name(this.pauseButton, t); }
   pauseOrGo() {
     if (this.aside) { this.aside.stop(); this.aside = null; }
     if (!this.main) { if (this.pauseButton) this.readFrom(this.nowAt || 0); return; }
@@ -604,6 +606,13 @@ function selfTest(w) {
   w.newLearnerPage(); w.passwordPage(); w.helpPage(() => w.coursesPage()); w.settings.large = w.settings.contrast = true; w.applyStyle(); w.progressPage();
   const kept = JSON.parse(readText(PROFILES)).users.Tester.progress; check(kept.exam[c.id] === 70 && kept.level === 6, "saved on disk");
   delete kept.level; w.store.users.Older = { salt: "", hash: "", settings: {}, progress: kept }; w.useLearner("Older"); check(w.pageId === "level" && w.prog().exam[c.id] === 70, "a learner from an older version keeps the scores and chooses a level");
+  // The Pause button keeps its label, so a screen reader can always ask about it.
+  w.lessonPage(l); const pb = w.pauseButton, kept1 = pb.get_child(), acc = pb.get_accessible();
+  for (let i = 0; i < 60; i++) {
+    w.main = i % 3 ? { paused: i % 3 === 1, stop: () => {} } : null; w.pauseLabel(); Atk.Action.prototype.get_keybinding.call(acc, 0); if (i % 10 === 0) System.gc();
+    check(pb.get_child() === kept1 && !acc.ref_relation_set().contains(Atk.RelationType.LABELLED_BY), "the Pause button keeps its label"); check(kept1.get_text() === ["Read aloud", "Go on reading", "Pause"][i % 3], "the words on the Pause button");
+  }
+  w.main = null;
   print("SELFTEST OK " + NS.COURSES.length + " courses in " + NS.LEVELS.length + " levels");
 }
 // Is everything on every page of every course spoken?

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// History With Sona: every sound is made here, by a small
+// Amazing History: every sound is made here, by a small
 // synthesizer, at 48,000 samples a second in stereo. The Linux app saves them
 // as 24-bit WAV files; the phone, Windows and web app plays them with Web Audio.
 // The instruments are made by the synthesizer too: they sound LIKE the real

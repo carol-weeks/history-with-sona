@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# History With Sona. Copyright (C) 2026 Carol and Josh (jhdrummer3).
+# Amazing History. Copyright (C) 2026 Carol and Josh (jhdrummer3).
 # Cristy and Marshall talk with Piper, natural voices that run on this computer
 # (from rhasspy/piper-voices). Cristy: the Kristin voice (LibriVox recordings,
 # public domain). Marshall: the Joe voice (CC0). Without Piper, eSpeak NG talks.
@@ -14,7 +14,7 @@ let
   marshallConfig = fetchurl { url = "${voices}/joe/medium/en_US-joe-medium.onnx.json"; hash = "sha256-m5GmUgkP+opJ42Vpr6msyOrSs6IqlQ6ObKEZFPPoXVY="; };
 in stdenv.mkDerivation {
   pname = "history-with-sona";
-  version = "1.7.0";
+  version = "1.7.1";
   src = lib.cleanSource ./.;
   nativeBuildInputs = [ wrapGAppsHook3 gobject-introspection ];
   buildInputs = [ gjs gtk3 at-spi2-core gsettings-desktop-schemas gst_all_1.gstreamer gst_all_1.gst-plugins-base gst_all_1.gst-plugins-good ];

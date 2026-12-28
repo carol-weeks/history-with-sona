@@ -1,4 +1,6 @@
-# History With Sona
+# Amazing History
+
+This app was first called History With Sona. Your saved progress stays when you update.
 
 Every kind of history, for blind and sighted learners. 128 courses in 13 levels, from first grade through college, read aloud by Cristy and Marshall, the voices from Words with Cristy & Marshall.
 
@@ -30,11 +32,11 @@ The other courses, for fifth to twelfth grade: How Historians Work, Prehistory, 
 
 ## Install on Windows
 
-Download `HistoryWithSona-Setup.exe` from the releases page and open it. It needs 64-bit Windows 10 or 11, and no administrator password. Windows may say it does not know the program, because the program is not signed: choose More info, then Run anyway. If you do not want to install it, download `HistoryWithSona-Windows.zip`, unpack it, and open `HistoryWithSona.exe`. It works with screen readers such as NVDA, JAWS and Narrator as a web page does, but we have not tried them yet.
+Download `AmazingHistory-Setup.exe` from the releases page and open it. It needs 64-bit Windows 10 or 11, and no administrator password. Windows may say it does not know the program, because the program is not signed: choose More info, then Run anyway. If you do not want to install it, download `AmazingHistory-Windows.zip`, unpack it, and open `AmazingHistory.exe`. It works with screen readers such as NVDA, JAWS and Narrator as a web page does, but we have not tried them yet.
 
 ## Install on Android
 
-Download `HistoryWithSona.apk` from the releases page on your phone and open it. The phone will ask if it may install apps from there. It needs Android 8 or newer, and about 400 megabytes of free space. It works with TalkBack.
+Download `AmazingHistory.apk` from the releases page on your phone and open it. The phone will ask if it may install apps from there. It needs Android 8 or newer, and about 400 megabytes of free space. It works with TalkBack.
 
 ## Install on Linux
 
