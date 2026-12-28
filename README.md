@@ -28,11 +28,19 @@ Every level has Native American, American, Medieval, Renaissance, Scottish and I
 
 The other courses, for fifth to twelfth grade: How Historians Work, Prehistory, Ancient Civilizations, Ancient Greece and Rome, The Middle Ages, Renaissance to Exploration, Revolutions and Industry, The World Wars, The World Since 1945, American, Native American, African American, African, Asian, European, Latin American and Caribbean, Middle Eastern, Canada with Australia and the Pacific, Women's, Disability and Blind History, Religion, Science and Technology, Medicine, Art and Architecture, Music with Books and Film, Economic and Labor, Military, Law and Government, Everyday Life, the Sea, Travel and the Environment, Ideas and Education, and Family and Local History.
 
+## Install on Windows
+
+Download `HistoryWithSona-Setup.exe` from the releases page and open it. It needs 64-bit Windows 10 or 11, and no administrator password. Windows may say it does not know the program, because the program is not signed: choose More info, then Run anyway. If you do not want to install it, download `HistoryWithSona-Windows.zip`, unpack it, and open `HistoryWithSona.exe`. It works with screen readers such as NVDA, JAWS and Narrator as a web page does, but we have not tried them yet.
+
+## Install on Android
+
+Download `HistoryWithSona.apk` from the releases page on your phone and open it. The phone will ask if it may install apps from there. It needs Android 8 or newer, and about 400 megabytes of free space. It works with TalkBack.
+
 ## Install on Linux
 
 With Nix (Sona, NixOS): `nix-build`, then `result/bin/history-with-sona`.
 
-The voices run on your own computer, with no internet. If Piper is missing, eSpeak NG talks instead.
+The voices run on your own computer or phone, with no internet. On Linux, if Piper is missing, eSpeak NG talks instead.
 
 ## Keys
 
@@ -46,10 +54,14 @@ The courses are plain text files in `content`. The format is explained at the to
 
 ## Tests
 
-`node tests/test_content.js` checks every course. `python3 tests/reading_level.py` measures how hard each textbook is to read. `tests/check.sh BUILT_APP OUTPUT_FOLDER` opens the app on hidden screens with private folders.
+`node tests/test_content.js` checks every course. `python3 tests/reading_level.py` measures how hard each textbook is to read. `tests/check.sh BUILT_APP OUTPUT_FOLDER` opens the app on hidden screens with private folders. `tests/check_web.sh` does the same for the Windows app's own code, and `tests/check_android.js` tests the Android app in an emulator.
+
+## Building for Windows and Android
+
+`windows/build.sh` and `mobile/android/build.sh` build both on Linux. The first lines of each say how. The screens they share are in `www`.
 
 ## License
 
 Copyright (C) 2026 Carol and Josh (jhdrummer3). GNU Affero General Public License, version 3 or later. See LICENSE.
 
-The voices: Kristin (public domain) and Joe (CC0), from rhasspy/piper-voices.
+The voices: Kristin (public domain) and Joe (CC0), from rhasspy/piper-voices. VOICES.md lists the other free parts.

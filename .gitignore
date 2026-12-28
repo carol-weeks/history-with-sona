@@ -1,3 +1,9 @@
 result
 result-*
 __pycache__/
+tools/cache/
+windows/build/
+windows/cache/
+mobile/android/build/
+mobile/android/release.keystore
+mobile/android/release.keystore.password
