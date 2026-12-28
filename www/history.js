@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// History With Sona: the courses, textbooks, quizzes, exams, study guide and progress.
+// Amazing History: the courses, textbooks, quizzes, exams, study guide and progress.
 // Plain JavaScript with no screen code, so other versions of the app can share it.
 // Copyright (C) 2026 Carol and Josh (jhdrummer3).
-var APP_NAME = "History With Sona", VERSION = "1.7.0";
+var APP_NAME = "Amazing History", VERSION = "1.7.1";
 var PASS_QUIZ = 60, PASS_EXAM = 70;
 var COURSES = [];
 // Level 1 is first grade, 12 is twelfth grade, and 13 is college.
@@ -180,7 +180,7 @@ function sentences(t) {
 }
 
 var HELP_TEXT = [
-  H("Welcome"), P("History With Sona, version " + VERSION + ". Every kind of history, for blind and sighted learners. Cristy and Marshall, the voices from Words with Cristy and Marshall, read everything to you."),
+  H("Welcome"), P("Amazing History, version " + VERSION + ". Every kind of history, for blind and sighted learners. Cristy and Marshall, the voices from Words with Cristy and Marshall, read everything to you."),
   H("Your level"), P("There are thirteen levels, from first grade through college. Choose yours when you begin. The words, the chapters, the quizzes and the exams grow with the level. To choose another one, use the button Change my level, after the list of courses or in Settings. Your scores are kept. You can also show the courses of every level, and take any course you like. The History of Braille, The History of Helen Keller, The History of Ray Charles, The History of Chief Joseph and the Nez Perce, and The History of the Bible are for every level. You find them at the end of every list."),
   H("How a course works"), P("Choose a course. Each course has a textbook with one chapter for every lesson. Read the chapter, then the lesson, and then take the lesson quiz. Get 60 percent or more to pass. At the end of the course, study with the Study Guide, and take the final exam. It has 10 questions in first and second grade, 15 in third to fifth grade, 20 in sixth to twelfth grade, and 25 in college. The courses for every level have 20. You need 70 percent. You can try again as often as you like."),
   H("The tabs"), P("Courses has the courses of your level. Textbooks has the books by themselves. Study Guide has the words, dates and facts to remember, your own notes, and practice quizzes. My Progress has your scores and badges. Sign In and Save Progress keeps your progress under your name. Settings has the voices, the text size and the colors."),

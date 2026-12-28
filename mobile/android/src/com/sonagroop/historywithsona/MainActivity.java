@@ -1,5 +1,5 @@
 /*
- * History With Sona for Android. Shows the screens (assets/www) in a WebView, and makes the
+ * Amazing History for Android. Shows the screens (assets/www) in a WebView, and makes the
  * voices of Cristy and Marshall on the phone itself with sherpa-onnx. Never uses the internet.
  * SPDX-License-Identifier: AGPL-3.0-or-later
  * Copyright (C) 2026 Carol and Josh (jhdrummer3).

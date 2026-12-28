@@ -38,7 +38,7 @@ for i in $(seq 40); do grep -q . "$HISTORY_VOICE_LOG" 2>/dev/null && break; slee
 k() { for x in "$@"; do xdotool key "$x"; sleep 0.7; done; }
 shot() { sleep 0.5; import -window root "$OUT/$1.png"; }
 note() { echo "-- $1" >> "$HISTORY_VOICE_LOG"; }
-xdotool search --name "History With Sona" windowfocus; sleep 0.5
+xdotool search --name "Amazing History" windowfocus; sleep 0.5
 k Return; xdotool type --delay 40 "Pat"; k Tab Tab Tab Return; sleep 2; shot level-$PART
 [ $PART = quiz ] && k Tab Tab Tab Tab Tab     # sixth grade; the others stay in first grade
 k Return; sleep 1

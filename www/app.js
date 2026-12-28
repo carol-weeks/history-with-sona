@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
-// History With Sona for Windows and Android: the screens.
+// Amazing History for Windows and Android: the screens.
 // Copyright (C) 2026 Carol and Josh (jhdrummer3).
 // Keep in step with linux/main.js. The courses come from courses.js (made by
 // tools/make_www.sh), the quizzes and progress from history.js. The voices of Cristy and
