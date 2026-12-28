@@ -1,0 +1,25 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+:root { --size: 18px; --back: #fbf5e6; --ink: #2b2118; --card: #fffdf7; --edge: #7a4a1d; --title: #6b2f10; --now: #ffe08a; --open: #f2d9a6; --ring: #1a5fb4; --bar: #efe2c4; }
+.large { --size: 26px; }
+.contrast { --back: #000; --ink: #fff; --card: #000; --edge: #ff0; --title: #fff; --now: #003a8c; --open: #333; --ring: #0ff; --bar: #000; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--back); color: var(--ink); font: var(--size)/1.5 system-ui, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 60rem; margin: 0 auto; padding: 1rem 1rem 7rem; }
+h1 { font-size: 1.6em; color: var(--title); margin: .6rem 0; line-height: 1.25; }
+h2 { font-size: 1.2em; color: var(--title); margin: 1.2rem 0 .3rem; }
+p { margin: .5rem 0; white-space: pre-line; overflow-wrap: anywhere; }
+button { display: block; width: 100%; min-height: 48px; margin: .5rem 0; padding: .6rem .9rem; font: inherit; text-align: left; color: var(--ink); background: var(--card); border: 2px solid var(--edge); border-radius: 10px; }
+nav, .row { display: flex; flex-wrap: wrap; gap: .4rem; }
+nav button, .row button { width: auto; margin: 0; }
+nav button[aria-current] { background: var(--open); font-weight: bold; border-width: 4px; }
+.para { background: var(--card); padding: .7rem; border-radius: 8px; }
+.now { background: var(--now); }
+label { display: block; margin: .8rem 0 .2rem; }
+input[type=text], input[type=password], textarea { width: 100%; font: inherit; padding: .6rem; color: var(--ink); background: var(--card); border: 2px solid var(--edge); border-radius: 8px; }
+textarea { min-height: 7rem; }
+input[type=range] { width: 100%; height: 48px; }
+.pick { display: flex; align-items: center; gap: .7rem; min-height: 48px; margin: .2rem 0; }
+.pick input { width: 28px; height: 28px; flex: none; }
+:focus-visible, h1:focus, h2:focus { outline: 4px solid var(--ring); outline-offset: 2px; }
+#status { position: fixed; left: 0; right: 0; bottom: 0; margin: 0; padding: .5rem 1rem; max-height: 6.5rem; overflow: hidden; background: var(--bar); border-top: 2px solid var(--edge); }
+#live { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }

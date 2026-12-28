@@ -2,7 +2,7 @@
 // History With Sona: the courses, textbooks, quizzes, exams, study guide and progress.
 // Plain JavaScript with no screen code, so other versions of the app can share it.
 // Copyright (C) 2026 Carol and Josh (jhdrummer3).
-var APP_NAME = "History With Sona", VERSION = "1.6.1";
+var APP_NAME = "History With Sona", VERSION = "1.7.0";
 var PASS_QUIZ = 60, PASS_EXAM = 70;
 var COURSES = [];
 // Level 1 is first grade, 12 is twelfth grade, and 13 is college.
@@ -188,7 +188,8 @@ var HELP_TEXT = [
   H("Listening"), P("Pages are read aloud when they open. On a page with a list, such as the courses or the lessons, the voices say the whole list. Press Tab to stop the list and move to a choice. In a chapter or a lesson, F6 pauses, and F6 again goes on. F7 goes back one paragraph, and F8 goes forward one. If you leave a textbook chapter, it remembers your place. Escape stops the voice. Press Escape again to go back a page."),
   H("Quizzes and exams"), P("Press the number of an answer, 1 to 4, or 1 to 3 in the youngest grades, or move to an answer with Tab and press Enter. F5 says the question again. In a lesson quiz you hear at once if you were right, and why. In a final exam you hear your score at the end, with every question you missed and the right answer."),
   H("All the keys"), P("F1 is help. F2 turns the voices on or off. F3 turns sound effects on or off. F5 repeats. F6 pauses or goes on. F7 is back, and F8 is forward. Control with 1 to 6 opens a tab. Control S saves your progress. Control Q closes the app. Tab and Shift Tab move. Enter or Space chooses. Escape stops the voice, or goes back."),
-  H("With a screen reader"), P("Every page is made of real headings, text and buttons. If you would rather hear only your screen reader, press F2 to turn the voices off."),
+  H("With a screen reader"), P("Every page is made of real headings, text and buttons. If you would rather hear only your screen reader, press F2 to turn the voices off. On Windows and Android, if a screen reader is on, it says the menus and the buttons, and Cristy and Marshall read the textbooks, the lessons, the study guides, the quizzes and the exams. To hear them say the menus as well, go to Settings and turn on Say the buttons as I move."),
+  H("On a phone or tablet"), P("Touch Pause to stop the voice, and touch it again to go on. Touch any paragraph to hear it from there. The Back button of the phone goes back a page. When you leave the app, the reading waits for you."),
   H("About the textbooks"), P("The textbooks were written for this app in plain words, with help from Claude, an AI made by Anthropic. They are short introductions, and they have not been checked by a history teacher. The levels are our own, and do not follow the plan of any one school or state. If something matters for a school paper, check it in a second source, as good historians do."),
   H("License"), P("Copyright 2026 Carol and Josh, jhdrummer3. Free software under the GNU Affero General Public License, version 3 or later. The voices are Kristin, public domain, and Joe, CC0, made with Piper.")
 ];
